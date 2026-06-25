@@ -1,5 +1,86 @@
+$house15green: rgb(92, 130, 90);
+$house15rooftile: rgb(128, 68, 62);
+$house15windowframe: rgb(55, 65, 68);
+$house15windowpane: rgb(38, 48, 52);
+$house15chimney: rgb(82, 86, 87);
+
 #house15 {
   width: $house15width * $zoom;
 
   background-image: url('../images/house15.png');
+  background-size: 100%;
+
+  .roof {
+    top: 485px * $zoom;
+    width: 519px * $zoom;
+    height: 179px * $zoom;
+    background-color: $house15rooftile;
+    background-image: linear-gradient(
+        to right,
+        darken($house15rooftile, 20%) 0,
+        darken($house15rooftile, 20%) 3px * $zoom,
+        transparent 3px * $zoom,
+        transparent 18px * $zoom
+      ),
+      radial-gradient(
+        circle at top,
+        darken($house15rooftile, 10%) 0,
+        lighten($house15rooftile, 10%) 2px * $zoom,
+        darken($house15rooftile, 10%) 11px * $zoom,
+        darken($house15rooftile, 20%) 12px * $zoom,
+        darken($house15rooftile, 20%) 15px * $zoom,
+        transparent 15px * $zoom
+      );
+    background-size: 18px * $zoom 15px * $zoom;
+
+    .chimney {
+      top: -170px * $zoom;
+      left: 100px * $zoom;
+      width: 22px * $zoom;
+      height: 200px * $zoom;
+      background-color: $house15chimney;
+    }
+
+    .window {
+      width: 60px * $zoom;
+      height: 103px * $zoom;
+      top: 30px * $zoom;
+      background-color: $house15windowpane;
+      border: 6px * $zoom solid $house15windowframe;
+      background-image: linear-gradient(
+          to bottom,
+          transparent 45%,
+          $house15windowframe 45%,
+          $house15windowframe 55%,
+          transparent 55%
+        ),
+        linear-gradient(
+          to right,
+          transparent 45%,
+          $house15windowframe 45%,
+          $house15windowframe 55%,
+          transparent 55%
+        );
+
+      // gable above each dormer
+      &::before {
+        left: -12px * $zoom;
+        top: -75px * $zoom;
+        width: 0;
+        height: 0;
+        border: 60px * $zoom solid transparent;
+        border-bottom: 20px * $zoom solid $house15windowframe;
+      }
+
+      &:nth-child(1) { left: 125px * $zoom; }
+      &:nth-child(2) { left: 316px * $zoom; }
+    }
+  }
+
+  .wall {
+    top: 689px * $zoom;
+    width: 519px * $zoom;
+    height: 729px * $zoom;
+    background-color: $house15green;
+  }
 }

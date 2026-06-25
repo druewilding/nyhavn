@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Nyhavn in CSS",
   "scripts": {
-    "build": "sass scss:css --style compressed",
-    "dev": "concurrently \"sass --watch scss:css\" \"serve .\""
+    "build": "sass scss:css --style compressed --silence-deprecation=color-functions",
+    "dev": "concurrently \"sass --watch scss:css --silence-deprecation=color-functions\" \"serve .\""
   },
   "devDependencies": {
     "concurrently": "^10.0.3",
