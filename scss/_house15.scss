@@ -13,7 +13,7 @@ $house15chimney: rgb(82, 86, 87);
   .roof {
     top: 485px * $zoom;
     width: 519px * $zoom;
-    height: 179px * $zoom;
+    height: 180px * $zoom;
     border-top: 3px * $zoom solid darken($house15rooftile, 20%);
     background-color: $house15rooftile;
     background-image: linear-gradient(
