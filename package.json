@@ -1,0 +1,15 @@
+{
+  "name": "nyhavn",
+  "version": "1.0.0",
+  "description": "Nyhavn in CSS",
+  "scripts": {
+    "build": "sass scss:css --style compressed",
+    "dev": "concurrently \"sass --watch scss:css\" \"serve .\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3",
+    "sass": "^1.101.0",
+    "serve": "^14.2.6"
+  },
+  "private": true
+}

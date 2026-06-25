@@ -1,27 +1,17 @@
 # Nyhavn in pure CSS (well OK, SASS!)
 
-## Install SASS
+## Install dependencies
 
-    npm i -g sass
+    npm install
 
-## Watch SCSS directory and compile to CSS
+## Development
 
-    sass --watch scss:css
+Start the sass watcher and local server together:
 
-## If you want minimised CSS
+    npm run dev
 
-    sass --watch scss:css --style compressed
+Open web browser to http://localhost:3000/
 
-## Start a local webserver
+## Production build
 
-    python -m SimpleHTTPServer
-
-Open web browser to http://localhost:8000/
-
-## Auto refresh
-
-Add the following snippet in the `<head>` of index.html
-
-    <script type="text/javascript" src="https://livejs.com/live.js"></script>
-
-It will auto refresh with changes.
+    npm run build
