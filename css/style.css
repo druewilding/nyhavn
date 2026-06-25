@@ -97,27 +97,36 @@ body {
   background-size: 18px 15px;
 }
 #house15 .roof .chimney {
-  top: -170px;
-  left: 100px;
+  top: -150px;
+  left: 34px;
   width: 22px;
-  height: 200px;
+  height: 150px;
   background-color: rgb(82, 86, 87);
+  background-image: linear-gradient(to right, rgb(37.4579881657, 39.2852071006, 39.7420118343) 0%, rgb(69.6272189349, 73.0236686391, 73.8727810651) 25%, rgb(106.7455621302, 111.9526627219, 113.2544378698) 55%, rgb(52.3053254438, 54.8568047337, 55.4946745562) 100%);
+}
+#house15 .roof .chimney::before {
+  top: 0;
+  left: -5px;
+  width: 32px;
+  height: 30px;
+  background-color: rgb(82, 86, 87);
+  background-image: linear-gradient(to right, rgb(37.4579881657, 39.2852071006, 39.7420118343) 0%, rgb(69.6272189349, 73.0236686391, 73.8727810651) 20%, rgb(106.7455621302, 111.9526627219, 113.2544378698) 55%, rgb(52.3053254438, 54.8568047337, 55.4946745562) 100%);
 }
 #house15 .roof .window {
   width: 60px;
   height: 103px;
   top: 30px;
-  background-color: rgb(38, 48, 52);
-  border: 6px solid rgb(55, 65, 68);
-  background-image: linear-gradient(to bottom, transparent 45%, rgb(55, 65, 68) 45%, rgb(55, 65, 68) 55%, transparent 55%), linear-gradient(to right, transparent 45%, rgb(55, 65, 68) 45%, rgb(55, 65, 68) 55%, transparent 55%);
+  background-color: rgb(159, 169, 178);
+  border: 6px solid rgb(28, 45, 52);
+  background-image: linear-gradient(to bottom, transparent 32%, rgb(28, 45, 52) 32%, rgb(28, 45, 52) 41%, transparent 41%, transparent 70%, rgb(28, 45, 52) 70%, rgb(28, 45, 52) 72%, transparent 72%, transparent), linear-gradient(to right, transparent 44%, rgb(28, 45, 52) 44%, rgb(28, 45, 52) 56%, transparent 56%);
 }
 #house15 .roof .window::before {
-  left: -12px;
+  left: -20px;
   top: -75px;
   width: 0;
   height: 0;
-  border: 60px solid transparent;
-  border-bottom: 20px solid rgb(55, 65, 68);
+  border: 52px solid transparent;
+  border-bottom: 20px solid rgb(28, 45, 52);
 }
 #house15 .roof .window:nth-child(1) {
   left: 125px;

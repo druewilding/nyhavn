@@ -1,7 +1,7 @@
 $house15green: rgb(92, 130, 90);
 $house15rooftile: rgb(128, 68, 62);
-$house15windowframe: rgb(55, 65, 68);
-$house15windowpane: rgb(38, 48, 52);
+$house15windowframe: rgb(28 45 52);
+$house15windowpane: rgb(159 169 178);
 $house15chimney: rgb(82, 86, 87);
 
 #house15 {
@@ -11,6 +11,7 @@ $house15chimney: rgb(82, 86, 87);
   background-size: 100%;
 
   .roof {
+    // opacity: 0.7;
     top: 485px * $zoom;
     width: 519px * $zoom;
     height: 179px * $zoom;
@@ -34,11 +35,34 @@ $house15chimney: rgb(82, 86, 87);
     background-size: 18px * $zoom 15px * $zoom;
 
     .chimney {
-      top: -170px * $zoom;
-      left: 100px * $zoom;
+      top: -150px * $zoom;
+      left: 34px * $zoom;
       width: 22px * $zoom;
-      height: 200px * $zoom;
+      height: 150px * $zoom;
       background-color: $house15chimney;
+      background-image: linear-gradient(
+        to right,
+        darken($house15chimney, 18%) 0%,
+        darken($house15chimney, 5%) 25%,
+        lighten($house15chimney, 10%) 55%,
+        darken($house15chimney, 12%) 100%
+      );
+
+      // cap — wider than shaft, sits at the very top
+      &::before {
+        top: 0;
+        left: -5px * $zoom;
+        width: 32px * $zoom;
+        height: 30px * $zoom;
+        background-color: $house15chimney;
+        background-image: linear-gradient(
+          to right,
+          darken($house15chimney, 18%) 0%,
+          darken($house15chimney, 5%) 20%,
+          lighten($house15chimney, 10%) 55%,
+          darken($house15chimney, 12%) 100%
+        );
+      }
     }
 
     .window {
@@ -49,26 +73,31 @@ $house15chimney: rgb(82, 86, 87);
       border: 6px * $zoom solid $house15windowframe;
       background-image: linear-gradient(
           to bottom,
-          transparent 45%,
-          $house15windowframe 45%,
-          $house15windowframe 55%,
-          transparent 55%
+          transparent 32%,
+          $house15windowframe 32%,
+          $house15windowframe 41%,
+          transparent 41%,
+          transparent 70%,
+          $house15windowframe 70%,
+          $house15windowframe 72%,
+          transparent 72%,
+          transparent
         ),
         linear-gradient(
           to right,
-          transparent 45%,
-          $house15windowframe 45%,
-          $house15windowframe 55%,
-          transparent 55%
+          transparent 44%,
+          $house15windowframe 44%,
+          $house15windowframe 56%,
+          transparent 56%
         );
 
       // gable above each dormer
       &::before {
-        left: -12px * $zoom;
+        left: -20px * $zoom;
         top: -75px * $zoom;
         width: 0;
         height: 0;
-        border: 60px * $zoom solid transparent;
+        border: 52px * $zoom solid transparent;
         border-bottom: 20px * $zoom solid $house15windowframe;
       }
 
