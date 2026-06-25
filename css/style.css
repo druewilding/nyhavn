@@ -140,6 +140,13 @@ body {
   height: 11px;
   background-image: linear-gradient(to bottom, rgb(69, 69, 69), rgb(19, 18, 22));
 }
+#house15 .wall::before {
+  top: -15px;
+  width: 519px;
+  height: 13px;
+  background-image: linear-gradient(to bottom, rgb(47, 45, 44) 0%, rgb(86, 87, 87) 30%, rgb(142, 141, 136) 50%, rgb(156, 149, 157) 100%);
+  border-bottom: 2px solid rgb(75, 86, 88);
+}
 #house15 .wall {
   top: 689px;
   width: 519px;

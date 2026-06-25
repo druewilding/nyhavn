@@ -114,6 +114,20 @@ $house15chimney: rgb(82, 86, 87);
   }
 
   .wall {
+    &::before {
+      top: -15px * $zoom;
+      width: 519px * $zoom;
+      height: 13px * $zoom;
+      background-image: linear-gradient(
+        to bottom,
+        rgb(47, 45, 44) 0%,
+        rgb(86, 87, 87) 30%,
+        rgb(142, 141, 136) 50%,
+        rgb(156, 149, 157) 100%
+      );
+      border-bottom: 2px * $zoom solid rgb(75, 86, 88);
+    }
+
     top: 689px * $zoom;
     width: 519px * $zoom;
     height: 729px * $zoom;
