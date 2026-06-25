@@ -85,7 +85,6 @@ body {
 
 #house15 {
   width: 519px;
-  background-image: url("../images/house15.png");
   background-size: 100%;
 }
 #house15 .roof {
@@ -134,6 +133,12 @@ body {
 }
 #house15 .roof .window:nth-child(2) {
   left: 316px;
+}
+#house15 .gutter {
+  top: 667px;
+  width: 519px;
+  height: 11px;
+  background-image: linear-gradient(to bottom, rgb(69, 69, 69), rgb(19, 18, 22));
 }
 #house15 .wall {
   top: 689px;

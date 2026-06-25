@@ -7,7 +7,7 @@ $house15chimney: rgb(82, 86, 87);
 #house15 {
   width: $house15width * $zoom;
 
-  background-image: url('../images/house15.png');
+  // background-image: url('../images/house15.png');
   background-size: 100%;
 
   .roof {
@@ -104,6 +104,13 @@ $house15chimney: rgb(82, 86, 87);
       &:nth-child(1) { left: 125px * $zoom; }
       &:nth-child(2) { left: 316px * $zoom; }
     }
+  }
+
+  .gutter {
+    top: 667px * $zoom;
+    width: 519px * $zoom;
+    height: 11px * $zoom;
+    background-image: linear-gradient(to bottom, rgb(69, 69, 69), rgb(19, 18, 22));
   }
 
   .wall {
