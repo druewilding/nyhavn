@@ -725,44 +725,7 @@ $house13skyglass: rgb(166, 177, 187);
       width: 104px * $zoom;
       height: 217px * $zoom;
 
-      // Shade in the middle
-      &::before {
-        top: 14px * $zoom;
-        bottom: 0;
-        left: 21px * $zoom;
-        right: 21px * $zoom;
-        border-radius: 50% 50% 0 0 / 45% 45% 0 0;
-        background-color: rgb(36, 54, 34);
-      }
-
-      // Scattered leaves, spreading out further down and sticking out past the shade
-      &::after {
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        $leaves: ();
-        @for $i from 0 through 89 {
-          $down: $i * 0.0112;
-          $spread: if($down < 0.4, 14% + 60% * $down, 38%);
-          $x: 50% + $spread * ((($i * $i * $i + 9) % 23) * 0.0909 - 1);
-          $y: 4% + 95% * $down;
-          $color: nth(
-            (rgb(74, 98, 56), rgb(48, 72, 42), rgb(96, 118, 66), rgb(38, 58, 36)),
-            ($i * $i * 5 + $i * 3) % 11 % 4 + 1
-          );
-          $leaves: append(
-            $leaves,
-            radial-gradient(
-              ellipse ((8px + $i % 3 * 1.5) * $zoom) ((6px + $i % 4) * $zoom) at $x $y,
-              $color 82%,
-              transparent 92%
-            ),
-            comma
-          );
-        }
-        background-image: $leaves;
-      }
+      @include bush(rgb(36, 54, 34), (rgb(74, 98, 56), rgb(48, 72, 42), rgb(96, 118, 66), rgb(38, 58, 36)), 90, 21px);
 
       &.right {
         top: 768px * $zoom;
