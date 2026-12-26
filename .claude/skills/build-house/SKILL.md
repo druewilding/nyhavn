@@ -5,7 +5,7 @@ description: Build or improve a house in the CSS Nyhavn from its reference photo
 
 # Build a Nyhavn house
 
-Each house is drawn in plain HTML and SCSS, with no images, and measured from its photo in `images/house<N>.png`. Houses 9, 11, 13, 15 and 17 are finished: read `scss/_house9.scss`, `scss/_house11.scss`, `scss/_house13.scss`, `scss/_house15.scss`, `scss/_house17.scss` and their markup in `index.html` first, and match their style.
+Each house is drawn in plain HTML and SCSS, with no images, and measured from its photo in `images/house<N>.png`. Houses 7, 9, 11, 13, 15 and 17 are finished: read `scss/_house7.scss`, `scss/_house9.scss`, `scss/_house11.scss`, `scss/_house13.scss`, `scss/_house15.scss`, `scss/_house17.scss` and their markup in `index.html` first, and match their style.
 
 ## How things fit together
 
