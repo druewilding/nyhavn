@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <clipPath id="tile"><rect width="64" height="64" rx="4" /></clipPath>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#6aaeff" />
+
+    <!-- Red house -->
+    <path fill="#b04a34" d="M0 16h21v9H0z" />
+    <path fill="#a33a42" d="M0 24h21v28H0z" />
+    <path fill="#eef3f6" d="M4 28h5v7H4zm8 0h5v7h-5zM4 39h5v7H4zm8 0h5v7h-5z" />
+
+    <!-- Yellow house, taller, in the middle -->
+    <path fill="#8c3a2c" d="M21 6h22v10H21z" />
+    <path fill="#f0b840" d="M21 15h22v37H21z" />
+    <path fill="#22383e" d="M25 19h5v7h-5zm9 0h5v7h-5zM25 30h5v7h-5zm9 0h5v7h-5zM29 41h6v11h-6z" />
+
+    <!-- Blue house -->
+    <path fill="#b04a34" d="M43 20h21v9H43z" />
+    <path fill="#4a74b8" d="M43 28h21v24H43z" />
+    <path fill="#eef3f6" d="M47 32h5v6h-5zm8 0h5v6h-5zM47 42h5v6h-5zm8 0h5v6h-5z" />
+
+    <!-- The quay and the canal -->
+    <path fill="#6d7266" d="M0 50h64v4H0z" />
+    <path fill="#17384c" d="M0 54h64v10H0z" />
+    <path fill="#7fb2cc" d="M7 57h10v2H7zm20 3h11v2H27zm20-3h9v2h-9z" />
+  </g>
+</svg>
