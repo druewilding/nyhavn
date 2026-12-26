@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.0](https://github.com/druewilding/nyhavn/compare/v1.2.0...v1.3.0) (2026-12-26)
+
+
+### Features
+
+* Add a favicon and a link preview image ([#18](https://github.com/druewilding/nyhavn/issues/18)) ([16e79f3](https://github.com/druewilding/nyhavn/commit/16e79f3d60b33cac225e9b627e053452361347da))
+* Build house 1 and the bar next to it ([#15](https://github.com/druewilding/nyhavn/issues/15)) ([bdd9321](https://github.com/druewilding/nyhavn/commit/bdd93215f2ee860cf0a5b35de48ef323907766a1))
+* Build house 3 ([#14](https://github.com/druewilding/nyhavn/issues/14)) ([72f1a7c](https://github.com/druewilding/nyhavn/commit/72f1a7c52bac5197b425db9b1d0aacc51f4f50dc))
+* Build house 5 ([#13](https://github.com/druewilding/nyhavn/issues/13)) ([3867572](https://github.com/druewilding/nyhavn/commit/38675728827b46662d77773a400d753a3a7b5cc9))
+* Build house 7 ([#12](https://github.com/druewilding/nyhavn/issues/12)) ([2e64387](https://github.com/druewilding/nyhavn/commit/2e64387abb0fa1b82c694b21f9b3abf7cbda67da))
+* Polish the whole street ([#16](https://github.com/druewilding/nyhavn/issues/16)) ([26ca5a7](https://github.com/druewilding/nyhavn/commit/26ca5a717c14788f1b4ea902cee36e20a13f5106))
+
 ## [1.2.0](https://github.com/druewilding/nyhavn/compare/v1.1.0...v1.2.0) (2026-12-26)
 
 
