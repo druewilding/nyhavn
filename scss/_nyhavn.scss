@@ -11,7 +11,9 @@ $house17width: 1076px;
 $pagePadding: 8px;
 
 // The sky and canal are at least as wide as the houses, so they still reach them when scrolling sideways
-$pageMinWidth: calc(#{(50px + $house13width + $house15width + $house17width) * $zoom} + #{$pagePadding * 2});
+$pageMinWidth: calc(
+  #{(50px + $house11width + $house13width + $house15width + $house17width) * $zoom} + #{$pagePadding * 2}
+);
 
 body {
   // Fill the window, so that the canal can stretch down to the bottom of it
@@ -38,5 +40,5 @@ body {
   margin-left: 50px * $zoom;
   height: 1488px * $zoom;
   font-weight: bold;
-  width: ($house13width + $house15width + $house17width) * $zoom;
+  width: ($house11width + $house13width + $house15width + $house17width) * $zoom;
 }
