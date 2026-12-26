@@ -1,5 +1,727 @@
+$house3red: rgb(142, 62, 70);
+$house3lightred: rgb(166, 86, 91);
+$house3rooftile: rgb(164, 80, 64);
+$house3white: rgb(222, 226, 232);
+$house3green: rgb(30, 46, 46);
+$house3blue: rgb(44, 70, 120);
+$house3glass: rgb(142, 174, 200);
+$house3darkglass: rgb(36, 44, 54);
+$house3inside: rgb(20, 24, 32);
+$house3chimney: rgb(122, 122, 118);
+$house3lead: rgb(150, 156, 160);
+$house3iron: rgb(40, 44, 50);
+
 #house3 {
   width: $house3width * $zoom;
 
-  background-image: url("../images/house3.png");
+  // background-image: url("../images/house3.png");
+
+  .roof {
+    top: 414px * $zoom;
+    width: $house3width * $zoom;
+    height: 208px * $zoom;
+
+    // Tiles, sloping down on the left, with a darker edge of ridge tiles
+    .tiles {
+      top: -4px * $zoom;
+      left: 0;
+      width: 100%;
+      height: 212px * $zoom;
+      background-image: repeating-linear-gradient(
+        to right,
+        rgb(120, 76, 66) 0,
+        rgb(148, 92, 78) 24px * $zoom,
+        rgb(72, 48, 46) 26px * $zoom
+      );
+      @include shape(
+        ((0, 212), (0, 202), (60, 172), (136, 121), (174, 98), (208, 70), (268, 25), (316, 0), (815, 0), (815, 212))
+      );
+
+      &::before {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: $house3rooftile;
+        background-image:
+          linear-gradient(
+            to right,
+            darken($house3rooftile, 14%) 0,
+            darken($house3rooftile, 14%) 2px * $zoom,
+            transparent 2px * $zoom,
+            transparent 16px * $zoom
+          ),
+          radial-gradient(
+            circle at top,
+            darken($house3rooftile, 5%) 0,
+            lighten($house3rooftile, 5%) 2px * $zoom,
+            darken($house3rooftile, 4%) 10px * $zoom,
+            darken($house3rooftile, 20%) 11px * $zoom,
+            darken($house3rooftile, 20%) 13px * $zoom,
+            transparent 13px * $zoom
+          );
+        background-size: 16px * $zoom 14px * $zoom;
+        @include shape(
+          ((0, 212), (0, 210), (64, 179), (140, 128), (179, 105), (213, 77), (272, 33), (318, 8), (815, 8), (815, 212))
+        );
+      }
+    }
+
+    // Plastered chimney that gets narrower towards the top
+    .chimney {
+      top: -114px * $zoom;
+      left: 458px * $zoom;
+      width: 78px * $zoom;
+      height: 116px * $zoom;
+      background-color: $house3chimney;
+      background-image:
+        linear-gradient(to bottom, rgb(86, 88, 88) 5px * $zoom, transparent 5px * $zoom),
+        linear-gradient(to right, rgba(24, 26, 30, 0.3), transparent 30%, transparent 70%, rgba(24, 26, 30, 0.3));
+      @include shape(((10, 0), (68, 0), (72, 46), (78, 70), (78, 116), (0, 116), (0, 70), (6, 46)));
+    }
+
+    // Roof windows with a pointed gable
+    .window {
+      top: 50px * $zoom;
+      left: 257px * $zoom;
+      width: 100px * $zoom;
+      height: 128px * $zoom;
+
+      // Lead below it
+      background-image: repeating-linear-gradient(
+        to right,
+        darken($house3lead, 10%) 0,
+        lighten($house3lead, 10%) 6px * $zoom,
+        darken($house3lead, 10%) 12px * $zoom
+      );
+      background-size: 100% 14px * $zoom;
+      background-position: 0 100%;
+      background-repeat: no-repeat;
+
+      // The front, with the gable. The lines are the edge of the roof and the shadow below it
+      &::before {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 118px * $zoom;
+        background-color: $house3green;
+        background-image: linear-gradient(
+          to bottom,
+          transparent 23px * $zoom,
+          darken($house3green, 9%) 23px * $zoom,
+          lighten($house3green, 6%) 26px * $zoom,
+          transparent 29px * $zoom
+        );
+        @include shape(((0, 21), (50, 0), (100, 21), (100, 27), (96, 27), (96, 118), (4, 118), (4, 27), (0, 27)));
+      }
+
+      // Two windows with a thin white edge
+      &::after {
+        top: 32px * $zoom;
+        left: 14px * $zoom;
+        width: 72px * $zoom;
+        height: 78px * $zoom;
+        background-color: $house3glass;
+        background-image:
+          linear-gradient(
+            to right,
+            $house3white 2px * $zoom,
+            transparent 2px * $zoom,
+            transparent 30px * $zoom,
+            $house3white 30px * $zoom,
+            $house3white 32px * $zoom,
+            $house3green 32px * $zoom,
+            $house3green 35px * $zoom,
+            darken($house3green, 9%) 35px * $zoom,
+            darken($house3green, 9%) 37px * $zoom,
+            $house3green 37px * $zoom,
+            $house3green 40px * $zoom,
+            $house3white 40px * $zoom,
+            $house3white 42px * $zoom,
+            transparent 42px * $zoom,
+            transparent 70px * $zoom,
+            $house3white 70px * $zoom
+          ),
+          linear-gradient(
+            to bottom,
+            $house3white 2px * $zoom,
+            transparent 2px * $zoom,
+            transparent 38px * $zoom,
+            $house3green 38px * $zoom,
+            $house3green 40px * $zoom,
+            transparent 40px * $zoom,
+            transparent 76px * $zoom,
+            $house3white 76px * $zoom
+          );
+      }
+
+      &:nth-child(4) {
+        left: 523px * $zoom;
+      }
+    }
+  }
+
+  .gutter {
+    z-index: 1;
+    top: 620px * $zoom;
+    width: $house3width * $zoom;
+    height: 9px * $zoom;
+    background-image: linear-gradient(to bottom, rgb(92, 100, 108), rgb(56, 62, 70) 60%, rgb(28, 32, 38));
+  }
+
+  .wall {
+    top: 647px * $zoom;
+    width: $house3width * $zoom;
+    height: 771px * $zoom;
+    // Lighter red between the two white bands
+    background-image: linear-gradient(
+      to bottom,
+      $house3red 400px * $zoom,
+      $house3lightred 400px * $zoom,
+      $house3lightred 634px * $zoom,
+      $house3red 634px * $zoom
+    );
+
+    // Cornice
+    &::before {
+      top: -19px * $zoom;
+      left: 0;
+      width: 100%;
+      height: 19px * $zoom;
+      background-image: linear-gradient(
+        to bottom,
+        rgb(92, 98, 106) 0,
+        rgb(164, 170, 176) 3px * $zoom,
+        rgb(222, 226, 230) 7px * $zoom,
+        rgb(210, 214, 220) 14px * $zoom,
+        rgb(136, 140, 148) 15px * $zoom,
+        rgb(176, 180, 186) 19px * $zoom
+      );
+      box-shadow: 0 2px * $zoom 1px * $zoom rgba(50, 16, 24, 0.5);
+    }
+
+    .window {
+      $shade: darken($house3white, 22%);
+      top: 9px * $zoom;
+      width: 76px * $zoom;
+      height: 81px * $zoom;
+      border: 6px * $zoom solid $house3white;
+      box-shadow:
+        0 0 0 1px * $zoom darken($house3white, 32%),
+        0 (-2px * $zoom) 0 1px * $zoom rgb(78, 34, 42),
+        0 3px * $zoom 0 1px * $zoom rgba(60, 20, 28, 0.5);
+      background-color: $house3glass;
+      $post: linear-gradient(
+        to right,
+        transparent 32px * $zoom,
+        $house3white 32px * $zoom,
+        $house3white 37px * $zoom,
+        $shade 37px * $zoom,
+        $shade 39px * $zoom,
+        $house3white 39px * $zoom,
+        $house3white 44px * $zoom,
+        transparent 44px * $zoom
+      );
+      background-image:
+        $post,
+        linear-gradient(
+          to bottom,
+          transparent 39px * $zoom,
+          $house3white 39px * $zoom,
+          $house3white 41.5px * $zoom,
+          transparent 41.5px * $zoom
+        );
+
+      @for $i from 1 through 5 {
+        &:nth-child(5n + #{$i}) {
+          left: (136px + 137px * ($i - 1)) * $zoom;
+        }
+      }
+
+      // Taller, with a thick bar under the upper panes
+      &:nth-child(n + 6) {
+        top: 200px * $zoom;
+        height: 132px * $zoom;
+        background-color: $house3darkglass;
+        background-image:
+          $post,
+          linear-gradient(
+            to bottom,
+            transparent 40px * $zoom,
+            $house3white 40px * $zoom,
+            $house3white 44px * $zoom,
+            $shade 44px * $zoom,
+            $shade 46px * $zoom,
+            $house3white 46px * $zoom,
+            $house3white 51px * $zoom,
+            transparent 51px * $zoom,
+            transparent 90px * $zoom,
+            $house3white 90px * $zoom,
+            $house3white 92.5px * $zoom,
+            transparent 92.5px * $zoom
+          );
+      }
+    }
+
+    // White band above the ground floor
+    .band {
+      top: 391px * $zoom;
+      left: 0;
+      width: 100%;
+      height: 32px * $zoom;
+      background-image: linear-gradient(
+        to bottom,
+        rgb(236, 239, 243) 0,
+        rgb(222, 226, 232) 7px * $zoom,
+        rgb(140, 148, 160) 8px * $zoom,
+        rgb(198, 206, 216) 10px * $zoom,
+        rgb(224, 229, 235) 14px * $zoom,
+        rgb(212, 219, 227) 27px * $zoom,
+        rgb(168, 176, 188) 32px * $zoom
+      );
+      box-shadow: 0 2px * $zoom 1px * $zoom rgba(70, 24, 32, 0.5);
+    }
+
+    // Thin white line, with a gap for the door
+    .ledge {
+      top: 630px * $zoom;
+      left: 221px * $zoom;
+      width: 594px * $zoom;
+      height: 9px * $zoom;
+      background-image: linear-gradient(to bottom, rgb(234, 237, 241) 50%, rgb(186, 192, 200));
+      box-shadow: 0 1.5px * $zoom 0 rgba(70, 24, 32, 0.5);
+
+      &.left {
+        left: 0;
+        width: 136px * $zoom;
+      }
+    }
+
+    // Blue double door, with the house number above
+    .front-door {
+      top: 447px * $zoom;
+      left: 137px * $zoom;
+      width: 84px * $zoom;
+      height: 276px * $zoom;
+      background-color: $house3blue;
+      box-shadow:
+        0 0 0 1px * $zoom darken($house3blue, 14%),
+        inset 0 4px * $zoom 3px * $zoom rgba(10, 16, 36, 0.6);
+      $dark: darken($house3blue, 13%);
+      $light: lighten($house3blue, 8%);
+      background-image:
+        // Rail below the number, then the top of the doors
+        linear-gradient(
+          to bottom,
+          transparent 53px * $zoom,
+          $light 53px * $zoom,
+          $house3blue 56px * $zoom,
+          $dark 59px * $zoom,
+          $house3blue 60px * $zoom,
+          $house3blue 72px * $zoom,
+          $dark 72px * $zoom,
+          transparent 74px * $zoom
+        ),
+        // Where the doors meet
+        linear-gradient($dark, $dark),
+        linear-gradient($light, $light);
+      background-size:
+        auto,
+        2px * $zoom 204px * $zoom,
+        3px * $zoom 204px * $zoom;
+      background-position:
+        0 0,
+        41px * $zoom 72px * $zoom,
+        38px * $zoom 72px * $zoom;
+      background-repeat: no-repeat;
+
+      // Glass at the top of each door
+      &::before {
+        top: 82px * $zoom;
+        left: 9px * $zoom;
+        width: 23px * $zoom;
+        height: 74px * $zoom;
+        background-color: $house3inside;
+        box-shadow:
+          0 0 0 2px * $zoom $dark,
+          0 0 0 3.5px * $zoom $light,
+          43px * $zoom 0 0 0 $house3inside,
+          43px * $zoom 0 0 2px * $zoom $dark,
+          43px * $zoom 0 0 3.5px * $zoom $light;
+      }
+
+      // Panels: a low one and a tall one on each door
+      &::after {
+        top: 168px * $zoom;
+        left: 7px * $zoom;
+        width: 70px * $zoom;
+        height: 98px * $zoom;
+        $side: linear-gradient(
+          to right,
+          $dark 2px * $zoom,
+          transparent 2px * $zoom,
+          transparent 25px * $zoom,
+          $light 25px * $zoom,
+          $light 27px * $zoom,
+          transparent 27px * $zoom
+        );
+        background-image:
+          linear-gradient(
+            to right,
+            transparent 27px * $zoom,
+            $house3blue 27px * $zoom,
+            $house3blue 31px * $zoom,
+            $light 31px * $zoom,
+            $light 34px * $zoom,
+            $dark 34px * $zoom,
+            $dark 36px * $zoom,
+            $house3blue 36px * $zoom,
+            $house3blue 43px * $zoom,
+            transparent 43px * $zoom
+          ),
+          linear-gradient(
+            to bottom,
+            transparent 22px * $zoom,
+            $house3blue 22px * $zoom,
+            $house3blue 32px * $zoom,
+            transparent 32px * $zoom
+          ),
+          linear-gradient(
+            to bottom,
+            $dark 2px * $zoom,
+            transparent 2px * $zoom,
+            transparent 20px * $zoom,
+            $light 20px * $zoom,
+            $light 22px * $zoom,
+            transparent 22px * $zoom,
+            transparent 32px * $zoom,
+            $dark 32px * $zoom,
+            $dark 34px * $zoom,
+            transparent 34px * $zoom,
+            transparent 96px * $zoom,
+            $light 96px * $zoom
+          ),
+          $side;
+        background-size:
+          auto,
+          auto,
+          auto,
+          43px * $zoom 100%;
+      }
+
+      .number {
+        top: 8px * $zoom;
+        left: 0;
+        width: 100%;
+        color: rgb(232, 236, 240);
+        font-family: "Times New Roman", serif;
+        font-size: 38px * $zoom;
+        line-height: 40px * $zoom;
+        text-align: center;
+      }
+    }
+
+    .steps {
+      top: 723px * $zoom;
+      left: 122px * $zoom;
+      @include steps(86px, 3);
+    }
+
+    // Blue sash windows
+    .shop-window {
+      top: 446px * $zoom;
+      left: 271px * $zoom;
+      width: 72px * $zoom;
+      height: 168px * $zoom;
+      border: 8px * $zoom solid $house3blue;
+      box-shadow:
+        0 0 0 1px * $zoom darken($house3blue, 14%),
+        inset 0 0 0 1.5px * $zoom darken($house3blue, 14%);
+      background-color: $house3inside;
+      background-image: linear-gradient(
+        to bottom,
+        transparent 80px * $zoom,
+        lighten($house3blue, 14%) 80px * $zoom,
+        $house3blue 82px * $zoom,
+        $house3blue 86px * $zoom,
+        darken($house3blue, 14%) 87px * $zoom,
+        transparent 88px * $zoom
+      );
+
+      &.second {
+        left: 410px * $zoom;
+      }
+      &.third {
+        left: 548px * $zoom;
+      }
+      &.fourth {
+        left: 682px * $zoom;
+      }
+    }
+
+    // Windows down by the pavement
+    .low-window {
+      top: 645px * $zoom;
+      left: 271px * $zoom;
+      width: 74px * $zoom;
+      height: 92px * $zoom;
+      border: 7px * $zoom solid $house3blue;
+      box-shadow: 0 0 0 1px * $zoom darken($house3blue, 14%);
+      background-color: $house3inside;
+
+      &.second {
+        left: 548px * $zoom;
+      }
+      &.third {
+        left: 682px * $zoom;
+      }
+
+      // Bottles on a shelf: the neck of each one, then the rest of it
+      .bottles {
+        bottom: 26px * $zoom;
+        left: 4px * $zoom;
+        width: 66px * $zoom;
+        height: 30px * $zoom;
+        border-bottom: 3px * $zoom solid rgb(122, 86, 58);
+        background-image:
+          linear-gradient(
+            to right,
+            transparent 4px * $zoom,
+            rgb(148, 160, 158) 4px * $zoom,
+            rgb(148, 160, 158) 7px * $zoom,
+            transparent 7px * $zoom,
+            transparent 15px * $zoom,
+            rgb(84, 116, 92) 15px * $zoom,
+            rgb(84, 116, 92) 18px * $zoom,
+            transparent 18px * $zoom
+          ),
+          linear-gradient(
+            to right,
+            transparent 1px * $zoom,
+            rgb(172, 182, 180) 1px * $zoom,
+            rgb(128, 140, 142) 10px * $zoom,
+            transparent 10px * $zoom,
+            transparent 12px * $zoom,
+            rgb(96, 130, 104) 12px * $zoom,
+            rgb(60, 86, 70) 21px * $zoom,
+            transparent 21px * $zoom
+          );
+        background-size:
+          22px * $zoom 11px * $zoom,
+          22px * $zoom 19px * $zoom;
+        background-position:
+          0 0,
+          0 11px * $zoom;
+        background-repeat: repeat-x;
+      }
+    }
+
+    // The way down to the cellar
+    .cellar-door {
+      top: 645px * $zoom;
+      left: 410px * $zoom;
+      width: 88px * $zoom;
+      height: 126px * $zoom;
+      box-shadow: 0 0 0 1px * $zoom darken($house3blue, 14%);
+      $door: darken($house3blue, 10%);
+      background-color: $door;
+      background-image:
+        linear-gradient(to bottom, rgba(8, 12, 26, 0.75), transparent 34px * $zoom),
+        linear-gradient(
+          to right,
+          $house3blue 6px * $zoom,
+          transparent 6px * $zoom,
+          transparent 43px * $zoom,
+          darken($door, 9%) 43px * $zoom,
+          darken($door, 9%) 45px * $zoom,
+          transparent 45px * $zoom,
+          transparent 82px * $zoom,
+          $house3blue 82px * $zoom
+        );
+
+      // Glass in each door
+      &::before {
+        top: 20px * $zoom;
+        left: 13px * $zoom;
+        width: 24px * $zoom;
+        height: 56px * $zoom;
+        background-color: $house3inside;
+        box-shadow:
+          0 0 0 1.5px * $zoom darken($door, 9%),
+          38px * $zoom 0 0 0 $house3inside,
+          38px * $zoom 0 0 1.5px * $zoom darken($door, 9%);
+      }
+    }
+
+    // Menus in white frames
+    .menu {
+      top: 646px * $zoom;
+      left: 371px * $zoom;
+      width: 20px * $zoom;
+      height: 28px * $zoom;
+      border: 2px * $zoom solid rgb(150, 152, 152);
+      background-color: rgb(226, 226, 220);
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 4px * $zoom,
+        rgb(150, 150, 150) 4px * $zoom,
+        rgb(150, 150, 150) 5px * $zoom
+      );
+      background-size: 12px * $zoom 22px * $zoom;
+      background-position: 50% 0;
+      background-repeat: no-repeat;
+      box-shadow: 0 2px * $zoom 2px * $zoom rgba(50, 16, 24, 0.5);
+
+      &.right {
+        left: 501px * $zoom;
+      }
+    }
+
+    .drainpipe {
+      z-index: 1;
+      top: -20px * $zoom;
+      left: 2px * $zoom;
+      width: 7px * $zoom;
+      height: 791px * $zoom;
+      background-image: linear-gradient(to right, rgb(70, 78, 88), rgb(130, 138, 146) 45%, rgb(60, 66, 74));
+
+      // Clamps
+      &::before {
+        top: 90px * $zoom;
+        left: -1.5px * $zoom;
+        width: 10px * $zoom;
+        height: 3px * $zoom;
+        background-color: rgb(150, 156, 162);
+        box-shadow:
+          0 250px * $zoom 0 rgb(150, 156, 162),
+          0 500px * $zoom 0 rgb(150, 156, 162);
+      }
+
+      &.right {
+        left: 806px * $zoom;
+      }
+    }
+
+    // Rainbow flags on a string
+    .bunting {
+      z-index: 1;
+      top: 323px * $zoom;
+      left: 6px * $zoom;
+      width: 244px * $zoom;
+      height: 38px * $zoom;
+
+      &::before {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        box-sizing: border-box;
+        border-bottom: 2px * $zoom solid rgb(214, 196, 192);
+        border-bottom-left-radius: 100% 100%;
+      }
+
+      .flag {
+        width: 17px * $zoom;
+        height: 54px * $zoom;
+        background-image:
+          linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)),
+          linear-gradient(
+            to right,
+            rgb(112, 62, 140) 17%,
+            rgb(52, 92, 168) 17%,
+            rgb(52, 92, 168) 33%,
+            rgb(62, 140, 82) 33%,
+            rgb(62, 140, 82) 50%,
+            rgb(238, 206, 74) 50%,
+            rgb(238, 206, 74) 67%,
+            rgb(230, 126, 50) 67%,
+            rgb(230, 126, 50) 83%,
+            rgb(208, 50, 54) 83%
+          );
+        box-shadow: 1px * $zoom 2px * $zoom 2px * $zoom rgba(50, 14, 24, 0.35);
+        transform-origin: top;
+
+        // Blowing a little to the left, more so further along
+        @each $n, $x, $y, $lean in (1, 8, 14, 0deg), (2, 36, 22, 2deg), (3, 66, 28, -10deg), (4, 96, 31, -14deg),
+          (5, 126, 34, -4deg), (6, 165, 35, -18deg), (7, 194, 36, -20deg)
+        {
+          &:nth-child(#{$n}) {
+            top: $y * 1px * $zoom;
+            left: $x * 1px * $zoom;
+            transform: skewX($lean);
+          }
+        }
+      }
+
+      // The last flag, rolled up where the string is tied to the wall
+      .ball {
+        top: 30px * $zoom;
+        left: 238px * $zoom;
+        width: 17px * $zoom;
+        height: 17px * $zoom;
+        border-radius: 45% 50% 55% 50%;
+        background-image: linear-gradient(
+          115deg,
+          rgb(112, 62, 140) 22%,
+          rgb(52, 92, 168) 22%,
+          rgb(52, 92, 168) 58%,
+          rgb(238, 206, 74) 58%,
+          rgb(238, 206, 74) 70%,
+          rgb(208, 50, 54) 70%
+        );
+      }
+    }
+
+    .street-lamp {
+      z-index: 2;
+      top: 410px * $zoom;
+      left: 509px * $zoom;
+      @include street-lamp(rgb(82, 132, 114));
+    }
+  }
+
+  // A pigeon walking on the pavement
+  .pigeon {
+    z-index: 2;
+    top: 1446px * $zoom;
+    left: 326px * $zoom;
+    width: 30px * $zoom;
+    height: 26px * $zoom;
+    background-image: linear-gradient(
+      to right,
+      rgb(84, 134, 122) 26%,
+      rgb(172, 178, 190) 42%,
+      rgb(140, 146, 160) 70%,
+      rgb(62, 66, 78)
+    );
+    @include shape(
+      (
+        (0, 7),
+        (3, 5),
+        (4, 2),
+        (7, 0),
+        (10, 2),
+        (11, 7),
+        (17, 9),
+        (24, 13),
+        (30, 18),
+        (29, 20),
+        (22, 19),
+        (17, 21),
+        (17, 25),
+        (19, 26),
+        (14, 26),
+        (15, 21),
+        (12, 21),
+        (12, 25),
+        (13, 26),
+        (9, 26),
+        (10, 20),
+        (6, 17),
+        (5, 11),
+        (4, 7)
+      )
+    );
+  }
 }
