@@ -1,12 +1,8 @@
-@use "sass:math";
-
 $house5blue: rgb(92, 119, 163);
 $house5lightblue: rgb(107, 161, 227);
 $house5rooftile: rgb(170, 82, 62);
 $house5white: rgb(222, 226, 232);
 $house5green: rgb(28, 46, 46);
-$house5glass: rgb(142, 174, 200);
-$house5darkglass: rgb(48, 60, 72);
 $house5inside: rgb(18, 24, 34);
 $house5chimney: rgb(112, 106, 98);
 $house5lead: rgb(142, 150, 156);
@@ -41,30 +37,6 @@ $house5copper: rgb(74, 122, 104);
   }
   clip-path: path("#{$path}");
 }
-
-// Parts of a flag, given as left, right, top and bottom, all waving in the same way.
-// $phase goes from 0 to 1 as one wave moves along the flag
-@mixin waving($phase, $parts...) {
-  $path: "";
-  @each $left, $right, $top, $bottom in $parts {
-    $there: "";
-    $back: "";
-    @for $i from 0 through 10 {
-      $x: $left + ($right - $left) * $i * 0.1;
-      // Smaller next to the pole, where the flag is held
-      $height: 4 * math.min(1, 0.15 + $x * 0.03);
-      $wave: 5 - $height * math.sin(360deg * ($x * 0.0167 - $phase));
-      $px: math.round($x * $zoom * 100) * 0.01;
-      $there: "#{$there}#{if($i == 0, 'M', 'L')}#{$px} #{math.round(($top + $wave) * $zoom * 100) * 0.01}";
-      $back: "L#{$px} #{math.round(($bottom + $wave) * $zoom * 100) * 0.01}#{$back}";
-    }
-    $path: "#{$path}#{$there}#{$back}Z";
-  }
-  clip-path: path("#{$path}");
-}
-
-$house5flag: (0, 60, 0, 45);
-$house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 45);
 
 #house5 {
   width: $house5width * $zoom;
@@ -186,7 +158,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
             transparent 77px * $zoom,
             $house5white 77px * $zoom
           ),
-          linear-gradient($house5glass, $house5glass);
+          linear-gradient($glassHigh, $glassHigh);
         $line: linear-gradient(darken($house5green, 8%), darken($house5green, 8%));
         background-image: $sash, $sash, $sash, $line, $line;
         background-size:
@@ -456,7 +428,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
       box-shadow:
         0 0 0 1px * $zoom darken($house5white, 28%),
         0 (-2px * $zoom) 0 1px * $zoom rgb(52, 62, 84);
-      background-color: $house5glass;
+      background-color: $glassHigh;
       background-image:
         linear-gradient(
           to right,
@@ -525,7 +497,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
       // The windows above the light blue have no sills, just the white band
       &:nth-child(n + 11) {
         top: 436px * $zoom;
-        background-color: $house5darkglass;
+        background-color: $glassMiddle;
 
         &::after {
           display: none;
@@ -561,7 +533,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
         width: 25px * $zoom;
         height: 61px * $zoom;
         border: 5px * $zoom solid $house5white;
-        background-color: $house5darkglass;
+        background-color: lighten($glassMiddle, 6%);
         background-image: linear-gradient(
           to bottom,
           transparent 29px * $zoom,
@@ -789,7 +761,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
       height: 176px * $zoom;
       border: 5px * $zoom solid $house5green;
       box-shadow: 0 0 0 1px * $zoom darken($house5green, 9%);
-      background-color: $house5inside;
+      background-color: $glassLow;
       background-image: linear-gradient(
         to bottom,
         transparent 14px * $zoom,
@@ -859,10 +831,10 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
       height: 106px * $zoom;
       border: 5px * $zoom solid $house5green;
       box-shadow: 0 0 0 1px * $zoom darken($house5green, 9%);
-      background-color: $house5inside;
+      background-color: $glassStreet;
       background-image: linear-gradient(
         to bottom,
-        rgb(52, 62, 72) 26px * $zoom,
+        lighten($glassStreet, 7%) 26px * $zoom,
         $house5green 26px * $zoom,
         $house5green 30px * $zoom,
         transparent 30px * $zoom
@@ -1050,35 +1022,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
     .flag {
       top: 1px * $zoom;
       left: 4px * $zoom;
-      width: 60px * $zoom;
-      height: 55px * $zoom;
-      filter: drop-shadow((1px * $zoom) (2px * $zoom) (1.5px * $zoom) rgba(20, 26, 44, 0.4));
-
-      // White, with the four red parts on top, so that the cross shows between them
-      &::before,
-      &::after {
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        $shade: rgba(40, 10, 30, 0.28);
-        background-image: linear-gradient(to right, transparent 20%, $shade 50%, transparent 80%);
-        animation: 4s linear infinite;
-
-        @media (prefers-reduced-motion: reduce) {
-          animation: none;
-        }
-      }
-      &::before {
-        background-color: rgb(248, 248, 246);
-        @include waving(0, $house5flag);
-        animation-name: flag, flag-shade;
-      }
-      &::after {
-        background-color: rgb(204, 22, 46);
-        @include waving(0, $house5flagred...);
-        animation-name: flag-red, flag-shade;
-      }
+      @include danish-flag;
     }
   }
 
@@ -1090,28 +1034,5 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
     width: 62px * $zoom;
     height: 114px * $zoom;
     @include bush(rgb(44, 64, 42), (rgb(84, 108, 64), rgb(58, 82, 50), rgb(112, 132, 80), rgb(46, 68, 42)), 42, 13px);
-  }
-}
-
-// The wave moves from the pole to the end of the flag, and the shading moves along with it
-@keyframes flag {
-  @for $i from 0 through 8 {
-    #{$i * 12.5%} {
-      @include waving($i * 0.125, $house5flag);
-    }
-  }
-}
-
-@keyframes flag-red {
-  @for $i from 0 through 8 {
-    #{$i * 12.5%} {
-      @include waving($i * 0.125, $house5flagred...);
-    }
-  }
-}
-
-@keyframes flag-shade {
-  to {
-    background-position: 60px * $zoom 0;
   }
 }

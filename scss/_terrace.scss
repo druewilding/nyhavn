@@ -1,0 +1,316 @@
+$canvas: rgb(238, 235, 226);
+$rattan: rgb(206, 170, 112);
+
+// A table and two chairs by a parasol, 250 wide and standing on the pavement
+.terrace {
+  z-index: 3;
+  top: 1182px * $zoom;
+  width: 250px * $zoom;
+  height: 270px * $zoom;
+
+  // The middle of each parasol. They are close to where they stand in the photos, but moved a little
+  // so that they don't hide the signs, lamps and doors
+  $middles: (
+    1: 245px 565px,
+    3: 360px 676px,
+    5: 247px 500px,
+    7: 139px,
+    9: 203px 450px,
+    11: 174px 432px,
+    13: 105px 371px,
+    15: 130px 390px,
+    17: 280px 630px 949px,
+  );
+  @each $house, $list in $middles {
+    @for $i from 1 through length($list) {
+      #house#{$house} &.t#{$i} {
+        left: (nth($list, $i) - 125px) * $zoom;
+      }
+    }
+  }
+
+  .parasol {
+    top: 0;
+    left: 0;
+    width: 250px * $zoom;
+    height: 270px * $zoom;
+    // Pole, and the heavy foot it stands in
+    background-image:
+      linear-gradient(to right, rgb(150, 140, 124), rgb(206, 198, 182) 40%, rgb(122, 112, 98)),
+      linear-gradient(to bottom, rgb(112, 114, 116), rgb(66, 68, 72));
+    background-size:
+      7px * $zoom 200px * $zoom,
+      50px * $zoom 9px * $zoom;
+    background-position:
+      50% (60px * $zoom),
+      50% 100%;
+    background-repeat: no-repeat;
+
+    // The canvas: three panels that meet at the top, and a strip hanging down along the edge
+    &::before {
+      top: 0;
+      left: 0;
+      width: 250px * $zoom;
+      height: 84px * $zoom;
+      background-image:
+        linear-gradient(
+          to bottom,
+          transparent 62px * $zoom,
+          rgba(110, 104, 92, 0.4) 62px * $zoom,
+          rgba(110, 104, 92, 0.12) 65px * $zoom,
+          rgba(110, 104, 92, 0.24)
+        ),
+        conic-gradient(
+          from 90deg at 50% (2px * $zoom),
+          darken($canvas, 13%) 40deg,
+          darken($canvas, 24%) 40deg 41deg,
+          $canvas 42deg 138deg,
+          darken($canvas, 24%) 139deg 140deg,
+          darken($canvas, 7%) 140deg
+        );
+      @include shape(
+        (
+          (117, 3),
+          (125, 0),
+          (133, 3),
+          (190, 30),
+          (250, 62),
+          (249, 80),
+          (222, 83),
+          (196, 80),
+          (193, 80),
+          (125, 84),
+          (57, 80),
+          (54, 80),
+          (28, 83),
+          (1, 80),
+          (0, 62),
+          (60, 30)
+        )
+      );
+    }
+
+    // Folded up, so that the house can be seen
+    &.closed::before {
+      left: 109px * $zoom;
+      width: 32px * $zoom;
+      height: 176px * $zoom;
+      background-image:
+        // The strap around it
+
+        linear-gradient(
+          to bottom,
+          transparent 118px * $zoom,
+          darken($canvas, 34%) 118px * $zoom,
+          darken($canvas, 34%) 123px * $zoom,
+          transparent 123px * $zoom
+        ),
+        linear-gradient(
+          to right,
+          darken($canvas, 14%),
+          $canvas 22%,
+          darken($canvas, 12%) 38%,
+          $canvas 42%,
+          darken($canvas, 3%) 62%,
+          darken($canvas, 18%) 66%,
+          darken($canvas, 6%) 72%,
+          darken($canvas, 24%)
+        );
+      @include shape(
+        (
+          (13, 2),
+          (16, 0),
+          (19, 2),
+          (25, 60),
+          (26, 118),
+          (32, 172),
+          (25, 176),
+          (20, 170),
+          (14, 176),
+          (8, 170),
+          (0, 173),
+          (6, 118),
+          (7, 60)
+        )
+      );
+    }
+  }
+
+  // Fairy lights hanging under the edge, some lower than others
+  .lights::after {
+    top: 81px * $zoom;
+    left: 0;
+    width: 250px * $zoom;
+    height: 36px * $zoom;
+    $images: ();
+    $positions: ();
+    $sizes: ();
+    @each $x, $y in (16px 7px, 45px 13px, 74px 8px, 101px 14px, 149px 9px, 176px 14px, 205px 8px, 234px 12px) {
+      // The bulb, its glow, and the wire it hangs from
+      $images: append(
+        $images,
+        radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%),
+        comma
+      );
+      $images: append($images, linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), comma);
+      $images: append(
+        $images,
+        radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%),
+        comma
+      );
+      $positions: append($positions, (($x - 5px) * $zoom) ($y * $zoom), comma);
+      $positions: append($positions, (($x - 1px) * $zoom) 0, comma);
+      $positions: append($positions, (($x - 13px) * $zoom) (($y - 7px) * $zoom), comma);
+      $sizes: append($sizes, (10px * $zoom) (13px * $zoom), comma);
+      $sizes: append($sizes, (2px * $zoom) (($y + 3px) * $zoom), comma);
+      $sizes: append($sizes, (26px * $zoom) (26px * $zoom), comma);
+    }
+    background-image: $images;
+    background-position: $positions;
+    background-size: $sizes;
+    background-repeat: no-repeat;
+  }
+
+  // Round table with a dark top
+  .table {
+    top: 190px * $zoom;
+    left: 90px * $zoom;
+    width: 70px * $zoom;
+    height: 82px * $zoom;
+    background-image:
+      linear-gradient(to bottom, rgb(132, 94, 66), rgb(78, 52, 38)),
+      linear-gradient(to right, rgb(52, 54, 58), rgb(112, 114, 118) 40%, rgb(40, 42, 46)),
+      linear-gradient(to bottom, rgb(88, 90, 94), rgb(40, 42, 46));
+    background-size:
+      100% (6px * $zoom),
+      6px * $zoom 70px * $zoom,
+      38px * $zoom 5px * $zoom;
+    background-position:
+      0 0,
+      50% (6px * $zoom),
+      50% 100%;
+    background-repeat: no-repeat;
+  }
+
+  // A pot of flowers on the table, next to the parasol's pole
+  .flowers {
+    --petal: rgb(226, 110, 146);
+    --shade: rgb(190, 70, 112);
+    top: -30px * $zoom;
+    left: 4px * $zoom;
+    width: 24px * $zoom;
+    height: 30px * $zoom;
+
+    // Leaves, with the flowers on top
+    &::before {
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 20px * $zoom;
+      $images: ();
+      @each $x, $y in (12px 4px, 5px 8px, 19px 8px, 12px 11px, 7px 14px, 18px 14px) {
+        $at: ($x * $zoom) ($y * $zoom);
+        $images: append(
+          $images,
+          radial-gradient(
+            circle (3.8px * $zoom) at $at,
+            rgb(250, 224, 130) 22%,
+            var(--petal) 32%,
+            var(--shade) 84%,
+            transparent
+          ),
+          comma
+        );
+      }
+      background-image:
+        $images, radial-gradient(ellipse at 50% 65%, rgb(72, 108, 58) 45%, rgb(52, 84, 46) 66%, transparent 70%);
+    }
+
+    // The pot
+    &::after {
+      top: 16px * $zoom;
+      left: 3px * $zoom;
+      width: 18px * $zoom;
+      height: 14px * $zoom;
+      background-image:
+        linear-gradient(to bottom, transparent 28%, rgba(70, 24, 12, 0.35) 28%, transparent 44%),
+        linear-gradient(to right, rgb(168, 88, 60), rgb(206, 122, 88) 40%, rgb(142, 70, 48));
+      @include shape(((0, 0), (18, 0), (18, 4), (16, 4), (14, 14), (4, 14), (2, 4), (0, 4)));
+    }
+
+    &.right {
+      left: 42px * $zoom;
+    }
+    &.yellow {
+      --petal: rgb(246, 208, 84);
+      --shade: rgb(222, 164, 48);
+    }
+    &.white {
+      --petal: rgb(248, 246, 240);
+      --shade: rgb(208, 210, 222);
+    }
+  }
+
+  // Rattan armchair with a pale cushion, seen from the side
+  .chair {
+    top: 176px * $zoom;
+    left: 18px * $zoom;
+    width: 62px * $zoom;
+    height: 92px * $zoom;
+    background-image:
+      // Cushion, the edge of the seat, and the bar between the legs
+
+      linear-gradient(to bottom, rgb(242, 236, 220), rgb(208, 198, 176)),
+      linear-gradient(to bottom, lighten($rattan, 6%), darken($rattan, 16%)),
+      linear-gradient(to bottom, $rattan, darken($rattan, 20%));
+    background-size:
+      42px * $zoom 9px * $zoom,
+      48px * $zoom 5px * $zoom,
+      42px * $zoom 3px * $zoom;
+    background-position:
+      10px * $zoom 45px * $zoom,
+      8px * $zoom 54px * $zoom,
+      8px * $zoom 74px * $zoom;
+    background-repeat: no-repeat;
+
+    // Woven back, leaning away, and the back leg
+    &::before {
+      top: 0;
+      left: 0;
+      width: 16px * $zoom;
+      height: 92px * $zoom;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        lighten($rattan, 6%) 0,
+        $rattan 3px * $zoom,
+        darken($rattan, 18%) 5px * $zoom
+      );
+      @include shape(((0, 2), (3, 0), (7, 2), (15, 54), (12, 60), (7, 92), (2, 92), (8, 56)));
+    }
+
+    // The arm, bending down into the front leg
+    &::after {
+      top: 24px * $zoom;
+      left: 7px * $zoom;
+      width: 46px * $zoom;
+      height: 64px * $zoom;
+      border: 4.5px * $zoom solid $rattan;
+      border-left: 0;
+      border-bottom: 0;
+      border-top-right-radius: 16px * $zoom;
+      border-right-color: darken($rattan, 8%);
+    }
+
+    &.right {
+      left: 170px * $zoom;
+      transform: scaleX(-1);
+    }
+  }
+
+  // Resting on top of the parasol
+  .pigeon {
+    top: 9px * $zoom;
+    left: 158px * $zoom;
+    @include pigeon;
+  }
+}

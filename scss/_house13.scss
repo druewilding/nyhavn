@@ -7,7 +7,6 @@ $house13chimney: rgb(98, 104, 106);
 $house13green: rgb(34, 62, 58);
 $house13inside: rgb(18, 22, 29);
 $house13copper: rgb(82, 132, 114);
-$house13skyglass: rgb(166, 177, 187);
 
 #house13 {
   width: $house13width * $zoom;
@@ -119,7 +118,7 @@ $house13skyglass: rgb(166, 177, 187);
       box-shadow:
         0 0 0 1px * $zoom darken($house13white, 30%),
         0 0 0 4px * $zoom rgb(48, 40, 44);
-      background-color: rgb(124, 153, 178);
+      background-color: $glassHigh;
       background-image:
         linear-gradient(to right, transparent 43%, $house13white 43%, $house13white 57%, transparent 57%),
         linear-gradient(to bottom, transparent 49%, $house13white 49%, $house13white 53%, transparent 53%);
@@ -348,18 +347,18 @@ $house13skyglass: rgb(166, 177, 187);
         left: 461px * $zoom;
       }
 
-      // Top row, reflecting the clouds
+      // Top row
       &:nth-child(-n + 4) {
         top: 2px * $zoom;
         height: 104px * $zoom;
-        background-color: $house13skyglass;
+        background-color: $glassHigh;
       }
 
-      // Second row, reflecting the blue sky
+      // Second row
       &:nth-child(n + 5):nth-child(-n + 8) {
         top: 205px * $zoom;
         height: 110px * $zoom;
-        background-color: rgb(116, 153, 188);
+        background-color: $glassHigh;
 
         // Sills
         &::after {
@@ -375,7 +374,7 @@ $house13skyglass: rgb(166, 177, 187);
       &:nth-child(n + 9):nth-child(-n + 12) {
         top: 410px * $zoom;
         height: 116px * $zoom;
-        background-color: rgb(98, 112, 115);
+        background-color: $glassMiddle;
       }
 
       // The slanted joints above the second and third rows
@@ -399,7 +398,7 @@ $house13skyglass: rgb(166, 177, 187);
         width: 78px * $zoom;
         height: 122px * $zoom;
         margin-left: -2px * $zoom;
-        background-color: rgb(60, 67, 70);
+        background-color: $glassLow;
       }
 
       // Smaller window above the front door
@@ -439,7 +438,7 @@ $house13skyglass: rgb(166, 177, 187);
       width: 28px * $zoom;
       height: 62px * $zoom;
       border: 5px * $zoom solid $house13white;
-      background-color: rgb(74, 86, 90);
+      background-color: lighten($glassMiddle, 6%);
       background-image: linear-gradient(
         to bottom,
         transparent 48%,
@@ -599,11 +598,11 @@ $house13skyglass: rgb(166, 177, 187);
         rgb(58, 63, 72) 34%,
         rgb(92, 98, 104) 34%,
         rgb(92, 98, 104) 36%,
-        $house13inside 36%,
-        $house13inside 60%,
+        $glassStreet 36%,
+        $glassStreet 60%,
         rgb(54, 60, 66) 60%,
         rgb(54, 60, 66) 63%,
-        $house13inside 63%
+        $glassStreet 63%
       );
 
       &.right {
@@ -754,6 +753,77 @@ $house13skyglass: rgb(166, 177, 187);
       top: 614px * $zoom;
       left: 139px * $zoom;
       @include street-lamp($house13copper);
+    }
+  }
+
+  // Rainbow flags on a string, from a hook on the wall up to a tall post by the canal
+  .bunting {
+    $width: 200px;
+    $drop: -133px;
+    $sag: 8px;
+    z-index: 3;
+    top: 1006px * $zoom;
+    left: 328px * $zoom;
+
+    // Hook
+    &::before {
+      top: -4px * $zoom;
+      left: -4px * $zoom;
+      width: 6px * $zoom;
+      height: 8px * $zoom;
+      border-radius: 2px * $zoom;
+      background-color: rgb(40, 38, 40);
+    }
+
+    &::after {
+      @include string($width, $drop, $sag, rgb(214, 206, 196));
+    }
+
+    .flag {
+      width: 17px * $zoom;
+      height: 54px * $zoom;
+      background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), rainbow(to right);
+
+      // Blowing to the right, some more than others
+      @for $i from 1 through 9 {
+        $x: 4px + 21px * ($i - 1);
+        &:nth-child(#{$i}) {
+          top: string-y($x / $width, $drop, $sag) * $zoom;
+          left: $x * $zoom;
+          @include sway($i, $tilt: -30deg, $lean: 18deg + 3deg * ($i * 2 % 5), $swing: 5deg);
+          transform-origin: top left;
+        }
+      }
+    }
+  }
+
+  // Closer to us than the houses
+  .post {
+    z-index: 4;
+    top: 853px * $zoom;
+    left: 526px * $zoom;
+    width: 9px * $zoom;
+    height: 621px * $zoom;
+    background-image: linear-gradient(to right, rgb(74, 42, 38), rgb(122, 76, 68) 40%, rgb(62, 36, 34));
+    box-shadow: 0 2px * $zoom 3px * $zoom rgba(10, 12, 16, 0.5);
+  }
+
+  // Danish flag on the pavement, in front of the bush and the edge of house 15's parasol
+  .flagpole {
+    top: 1194px * $zoom;
+    left: 568px * $zoom;
+    @include flagpole(262px);
+    z-index: 4;
+
+    // Red knob
+    &::before {
+      background-image: radial-gradient(circle at 35% 35%, rgb(226, 84, 92), rgb(160, 24, 42));
+    }
+
+    .flag {
+      top: 4px * $zoom;
+      left: 7px * $zoom;
+      @include danish-flag("flag-hanging", -1.7s);
     }
   }
 }

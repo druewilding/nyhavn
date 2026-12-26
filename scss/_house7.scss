@@ -2,7 +2,6 @@ $house7yellow: rgb(212, 179, 114);
 $house7rooftile: rgb(138, 76, 66);
 $house7green: rgb(32, 45, 47);
 $house7navy: rgb(32, 43, 59);
-$house7glass: rgb(142, 174, 200);
 $house7inside: rgb(16, 20, 26);
 $house7lead: rgb(142, 150, 156);
 $house7chimney: rgb(112, 108, 100);
@@ -100,7 +99,7 @@ $house7aerial: rgb(66, 62, 76);
         border-bottom-width: 9px * $zoom;
         border-top-left-radius: 50% 24px * $zoom;
         border-top-right-radius: 50% 24px * $zoom;
-        background-color: $house7glass;
+        background-color: $glassHigh;
         background-image:
           linear-gradient(
             to right,
@@ -168,7 +167,7 @@ $house7aerial: rgb(66, 62, 76);
         height: 68px * $zoom;
         border: 3px * $zoom solid lighten($house7green, 5%);
         border-right: 3px * $zoom solid rgb(186, 192, 192);
-        background-color: $house7glass;
+        background-color: $glassHigh;
         background-image: linear-gradient(
           to bottom,
           transparent 21px * $zoom,
@@ -456,7 +455,7 @@ $house7aerial: rgb(66, 62, 76);
       top: 21px * $zoom;
       border: 6px * $zoom solid $house7green;
       box-shadow: 0 0 0 1px * $zoom darken($house7green, 9%);
-      background-color: $house7glass;
+      background-color: $glassHigh;
       background-image:
         linear-gradient(
           to right,
@@ -553,7 +552,7 @@ $house7aerial: rgb(66, 62, 76);
         width: 29px * $zoom;
         height: 65px * $zoom;
         border: 4px * $zoom solid lighten($house7green, 4%);
-        background-color: $house7glass;
+        background-color: $glassHigh;
         background-image: linear-gradient(
           to bottom,
           transparent 31px * $zoom,
@@ -933,7 +932,7 @@ $house7aerial: rgb(66, 62, 76);
       box-shadow:
         0 0 0 1px * $zoom darken($house7green, 9%),
         0 3px * $zoom 0 1px * $zoom lighten($house7yellow, 8%);
-      background-image: linear-gradient(to bottom, darken($house7navy, 7%), $house7navy 7px * $zoom);
+      background-image: linear-gradient(to bottom, darken($glassStreet, 8%), $glassStreet 7px * $zoom);
 
       &.second {
         left: 382px * $zoom;

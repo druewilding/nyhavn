@@ -68,8 +68,10 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 - Draw every house straight on, as if seen from directly in front. The photos show some sides, chimneys, blinds and window frames at an angle: make those straight and even.
 - Keep each house to its own plot. Leave out the sides and roofs of the houses next door and behind, even where the photo shows them.
 - Keep walls and roofs clean: no blotches, stains or worn paint.
-- Leave out people, umbrellas, boats and parked things.
-- Keep the glass in each row of windows the same colour, even where the photo has curtains or reflections. An open window is the exception.
+- Leave out people, boats and parked things. Parasols, tables and chairs are in `scss/_terrace.scss`, about as many as in the photos, but placed so they don't hide signs or lamps. No food or drinks on the tables, only a pot of flowers on some of them.
+- A string of flags needs something to hold it at both ends: use the `flagpole()` mixin where the photo doesn't show the other end.
+- Keep the glass in each row of windows the same colour, even where the photo has curtains or reflections. Use the shared colours in `scss/_house.scss`: `$glassHigh`, `$glassMiddle`, `$glassLow` and `$glassStreet`, from the top of the house to the pavement. An open window is the exception.
+- For a roller blind, put `$blind` last in the window's `background-image`, and set `--blind` to how far down it is. Let it end in the middle of a pane, never on a bar or all the way down, even if the photo does.
 - Where something is hidden, estimate it from what is visible, and tell the user which parts are guesses. Don't make up lettering you can't read.
 - Add the small characterful details. They are what make a house look like the real one.
 

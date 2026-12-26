@@ -8,7 +8,6 @@ $house11lead: rgb(142, 152, 160);
 $house11chimney: rgb(108, 114, 114);
 $house11gold: rgb(212, 176, 96);
 $house11door: rgb(98, 114, 130);
-$house11inside: rgb(22, 29, 40);
 
 #house11 {
   width: $house11width * $zoom;
@@ -59,7 +58,7 @@ $house11inside: rgb(22, 29, 40);
       height: 68px * $zoom;
       border: 4px * $zoom solid $house11white;
       box-shadow: 0 0 0 9px * $zoom $house11dormer;
-      background-color: rgb(128, 156, 180);
+      background-color: $glassHigh;
       background-image:
         linear-gradient(to right, transparent 42%, $house11white 42%, $house11white 58%, transparent 58%),
         linear-gradient(to bottom, transparent 48%, $house11white 48%, $house11white 51%, transparent 51%);
@@ -397,18 +396,18 @@ $house11inside: rgb(22, 29, 40);
         left: 613px * $zoom;
       }
 
-      // Top row, reflecting the clouds
+      // Top row
       &:nth-child(-n + 5) {
         top: 3px * $zoom;
         height: 118px * $zoom;
-        background-color: rgb(166, 177, 178);
+        background-color: $glassHigh;
       }
 
-      // Second row, reflecting the sky
+      // Second row
       &:nth-child(n + 6):nth-child(-n + 10) {
         top: 219px * $zoom;
         height: 130px * $zoom;
-        background-color: rgb(148, 174, 192);
+        background-color: $glassHigh;
       }
 
       // Dark sills under the top two rows
@@ -424,7 +423,7 @@ $house11inside: rgb(22, 29, 40);
       &:nth-child(n + 11):nth-child(-n + 15) {
         top: 446px * $zoom;
         height: 130px * $zoom;
-        background-color: $house11inside;
+        background-color: $glassMiddle;
 
         &::before {
           bottom: 2px * $zoom;
@@ -466,7 +465,7 @@ $house11inside: rgb(22, 29, 40);
         top: 694px * $zoom;
         height: 128px * $zoom;
         margin-left: -2px * $zoom;
-        background-color: $house11inside;
+        background-color: $glassLow;
         // Rolled-up blinds
         background-image:
           $post, $bar, linear-gradient(to bottom, rgb(178, 184, 186) 6px * $zoom, transparent 6px * $zoom);
@@ -501,7 +500,7 @@ $house11inside: rgb(22, 29, 40);
       width: 28px * $zoom;
       height: 68px * $zoom;
       border: 5px * $zoom solid $house11white;
-      background-color: rgb(64, 74, 86);
+      background-color: lighten($glassMiddle, 6%);
       box-shadow: 0 0 0 1px * $zoom darken($house11white, 30%);
       transform-origin: right center;
       transform: perspective(260px * $zoom) rotateY(62deg);
@@ -1059,7 +1058,7 @@ $house11inside: rgb(22, 29, 40);
       height: 76px * $zoom;
       border: 6px * $zoom solid $house11white;
       box-shadow: 0 0 0 1px * $zoom rgba(40, 20, 28, 0.55);
-      background-color: $house11inside;
+      background-color: $glassStreet;
       background-image:
         linear-gradient(
           to right,
