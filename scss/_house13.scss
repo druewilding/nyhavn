@@ -167,7 +167,7 @@ $house13skyglass: rgb(166, 177, 187);
       }
     }
 
-    // Two old brick chimneys
+    // Old brick chimney
     .chimney {
       $mortar: rgba(20, 24, 26, 0.3);
       top: -62px * $zoom;
@@ -199,23 +199,6 @@ $house13skyglass: rgb(166, 177, 187);
         0 0,
         0 0,
         8px * $zoom 7px * $zoom;
-
-      // The one at the end of the roof is wider at the bottom
-      &.left {
-        top: -23px * $zoom;
-        left: 0;
-        width: 62px * $zoom;
-        height: 80px * $zoom;
-        clip-path: polygon(
-          (5px * $zoom) 0,
-          (52px * $zoom) 0,
-          (62px * $zoom) (18px * $zoom),
-          (62px * $zoom) 100%,
-          0 100%,
-          0 (44px * $zoom),
-          (5px * $zoom) (38px * $zoom)
-        );
-      }
     }
 
     // The pigeon on top of the chimney

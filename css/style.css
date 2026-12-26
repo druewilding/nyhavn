@@ -246,13 +246,6 @@ body {
   background-size: auto, auto, auto, 8px 7px, 8px 7px;
   background-position: 0 0, 0 0, 0 0, 0 0, 4px 3.5px;
 }
-#house13 .roof .chimney.left {
-  top: -11.5px;
-  left: 0;
-  width: 31px;
-  height: 40px;
-  clip-path: polygon(2.5px 0, 26px 0, 31px 9px, 31px 100%, 0 100%, 0 22px, 2.5px 19px);
-}
 #house13 .roof .pigeon {
   top: -41px;
   left: 198px;
