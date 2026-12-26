@@ -5,8 +5,6 @@ $house5lightblue: rgb(107, 161, 227);
 $house5rooftile: rgb(170, 82, 62);
 $house5white: rgb(222, 226, 232);
 $house5green: rgb(28, 46, 46);
-$house5glass: rgb(142, 174, 200);
-$house5darkglass: rgb(48, 60, 72);
 $house5inside: rgb(18, 24, 34);
 $house5chimney: rgb(112, 106, 98);
 $house5lead: rgb(142, 150, 156);
@@ -186,7 +184,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
             transparent 77px * $zoom,
             $house5white 77px * $zoom
           ),
-          linear-gradient($house5glass, $house5glass);
+          linear-gradient($glassHigh, $glassHigh);
         $line: linear-gradient(darken($house5green, 8%), darken($house5green, 8%));
         background-image: $sash, $sash, $sash, $line, $line;
         background-size:
@@ -456,7 +454,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
       box-shadow:
         0 0 0 1px * $zoom darken($house5white, 28%),
         0 (-2px * $zoom) 0 1px * $zoom rgb(52, 62, 84);
-      background-color: $house5glass;
+      background-color: $glassHigh;
       background-image:
         linear-gradient(
           to right,
@@ -525,7 +523,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
       // The windows above the light blue have no sills, just the white band
       &:nth-child(n + 11) {
         top: 436px * $zoom;
-        background-color: $house5darkglass;
+        background-color: $glassMiddle;
 
         &::after {
           display: none;
@@ -561,7 +559,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
         width: 25px * $zoom;
         height: 61px * $zoom;
         border: 5px * $zoom solid $house5white;
-        background-color: $house5darkglass;
+        background-color: lighten($glassMiddle, 6%);
         background-image: linear-gradient(
           to bottom,
           transparent 29px * $zoom,
@@ -789,7 +787,7 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
       height: 176px * $zoom;
       border: 5px * $zoom solid $house5green;
       box-shadow: 0 0 0 1px * $zoom darken($house5green, 9%);
-      background-color: $house5inside;
+      background-color: $glassLow;
       background-image: linear-gradient(
         to bottom,
         transparent 14px * $zoom,
@@ -859,10 +857,10 @@ $house5flagred: (0, 19, 0, 19), (26, 60, 0, 19), (0, 19, 26, 45), (26, 60, 26, 4
       height: 106px * $zoom;
       border: 5px * $zoom solid $house5green;
       box-shadow: 0 0 0 1px * $zoom darken($house5green, 9%);
-      background-color: $house5inside;
+      background-color: $glassStreet;
       background-image: linear-gradient(
         to bottom,
-        rgb(52, 62, 72) 26px * $zoom,
+        lighten($glassStreet, 7%) 26px * $zoom,
         $house5green 26px * $zoom,
         $house5green 30px * $zoom,
         transparent 30px * $zoom

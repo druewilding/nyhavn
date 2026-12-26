@@ -3,7 +3,6 @@ $house9rooftile: rgb(158, 82, 64);
 $house9white: rgb(222, 227, 230);
 $house9iron: rgb(34, 38, 48);
 $house9chimney: rgb(82, 84, 82);
-$house9glass: rgb(146, 170, 187);
 $house9inside: rgb(24, 29, 38);
 $house9cloth: rgb(188, 194, 198);
 
@@ -196,7 +195,7 @@ $house9cloth: rgb(188, 194, 198);
       box-shadow:
         0 0 0 1px * $zoom darken($house9white, 28%),
         0 (-2px * $zoom) 0 1px * $zoom rgb(58, 68, 92);
-      background-color: $house9glass;
+      background-color: $glassHigh;
       $post: linear-gradient(
         to right,
         transparent 40%,
@@ -278,7 +277,7 @@ $house9cloth: rgb(188, 194, 198);
         top: 538px * $zoom;
         width: 75px * $zoom;
         height: 106px * $zoom;
-        background-color: rgb(54, 64, 75);
+        background-color: $glassMiddle;
         background-image:
           $post,
           linear-gradient(
@@ -291,7 +290,8 @@ $house9cloth: rgb(188, 194, 198);
             $house9white 36%,
             $house9white 41%,
             transparent 41%
-          );
+          ),
+          $blind;
       }
       &:nth-child(6) {
         left: 84px * $zoom;
@@ -299,10 +299,13 @@ $house9cloth: rgb(188, 194, 198);
       &:nth-child(7) {
         left: 211px * $zoom;
       }
+      // The last two have their blinds partly down
       &:nth-child(8) {
+        --blind: #{82px * $zoom};
         left: 336px * $zoom;
       }
       &:nth-child(9) {
+        --blind: #{64px * $zoom};
         left: 461px * $zoom;
       }
     }
@@ -866,7 +869,7 @@ $house9cloth: rgb(188, 194, 198);
         ),
         // Something light reflected in the glass
         linear-gradient(160deg, transparent 72%, rgba(140, 150, 160, 0.28) 73%, transparent 84%),
-        linear-gradient($house9inside, $house9inside);
+        linear-gradient($glassLow, $glassLow);
       background-size:
         74px * $zoom 100%,
         74px * $zoom 100%,
@@ -1022,7 +1025,7 @@ $house9cloth: rgb(188, 194, 198);
       background-color: $house9white;
       background-image:
         linear-gradient(to bottom, transparent 44%, $house9white 44%, $house9white 50%, transparent 50%),
-        linear-gradient($house9inside, $house9inside), linear-gradient($house9inside, $house9inside);
+        linear-gradient($glassStreet, $glassStreet), linear-gradient($glassStreet, $glassStreet);
       background-size:
         100% 76px * $zoom,
         34px * $zoom 76px * $zoom,
@@ -1189,8 +1192,16 @@ $house9cloth: rgb(188, 194, 198);
           top: $y * 1px * $zoom;
           left: $x * 1px * $zoom;
           background-color: $color;
+          @include sway($n);
         }
       }
     }
+  }
+
+  // The string is tied to the top of it
+  .pole {
+    top: 964px * $zoom;
+    left: 625px * $zoom;
+    @include flagpole(486px);
   }
 }

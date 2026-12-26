@@ -4,8 +4,6 @@ $house1rooftile: rgb(178, 86, 66);
 $house1white: rgb(226, 231, 232);
 $house1dormer: rgb(86, 92, 92);
 $house1iron: rgb(40, 44, 48);
-$house1glass: rgb(142, 174, 200);
-$house1darkglass: rgb(52, 60, 68);
 $house1inside: rgb(22, 26, 32);
 $house1chimney: rgb(124, 126, 124);
 $house1lead: rgb(146, 152, 154);
@@ -170,7 +168,7 @@ $house1front: 725px;
         border-top-left-radius: 50% 22px * $zoom;
         border-top-right-radius: 50% 22px * $zoom;
         box-shadow: 0 5px * $zoom 0 rgb(66, 72, 72);
-        background-color: $house1glass;
+        background-color: $glassHigh;
         $bar: rgb(58, 66, 72);
         background-image:
           linear-gradient(
@@ -258,7 +256,7 @@ $house1front: 725px;
       box-shadow:
         0 0 0 1px * $zoom darken($house1white, 34%),
         0 3px * $zoom 0 1px * $zoom darken($house1grey, 14%);
-      background-color: $house1glass;
+      background-color: $glassHigh;
       background-image:
         linear-gradient(
           to right,
@@ -297,7 +295,7 @@ $house1front: 725px;
       &:nth-child(n + 5) {
         top: 218px * $zoom;
         height: 117px * $zoom;
-        background-color: $house1darkglass;
+        background-color: $glassMiddle;
 
         &::before {
           z-index: -1;
@@ -480,7 +478,7 @@ $house1front: 725px;
       &::after {
         left: 11px * $zoom;
         width: 76px * $zoom;
-        background-color: $house1inside;
+        background-color: $glassLow;
       }
       &::before {
         top: 10px * $zoom;
@@ -535,7 +533,7 @@ $house1front: 725px;
         left: 11px * $zoom;
         width: 34px * $zoom;
         height: 134px * $zoom;
-        background-color: $house1inside;
+        background-color: $glassLow;
         background-image:
           linear-gradient(to right, transparent 45.5%, $house1white 45.5%, $house1white 54.5%, transparent 54.5%),
           repeating-linear-gradient(

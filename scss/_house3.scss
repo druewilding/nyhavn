@@ -4,12 +4,8 @@ $house3rooftile: rgb(164, 80, 64);
 $house3white: rgb(222, 226, 232);
 $house3green: rgb(30, 46, 46);
 $house3blue: rgb(44, 70, 120);
-$house3glass: rgb(142, 174, 200);
-$house3darkglass: rgb(36, 44, 54);
-$house3inside: rgb(20, 24, 32);
 $house3chimney: rgb(122, 122, 118);
 $house3lead: rgb(150, 156, 160);
-$house3iron: rgb(40, 44, 50);
 
 #house3 {
   width: $house3width * $zoom;
@@ -121,7 +117,7 @@ $house3iron: rgb(40, 44, 50);
         left: 14px * $zoom;
         width: 72px * $zoom;
         height: 78px * $zoom;
-        background-color: $house3glass;
+        background-color: $glassHigh;
         background-image:
           linear-gradient(
             to right,
@@ -210,7 +206,7 @@ $house3iron: rgb(40, 44, 50);
         0 0 0 1px * $zoom darken($house3white, 32%),
         0 (-2px * $zoom) 0 1px * $zoom rgb(78, 34, 42),
         0 3px * $zoom 0 1px * $zoom rgba(60, 20, 28, 0.5);
-      background-color: $house3glass;
+      background-color: $glassHigh;
       $post: linear-gradient(
         to right,
         transparent 32px * $zoom,
@@ -242,7 +238,7 @@ $house3iron: rgb(40, 44, 50);
       &:nth-child(n + 6) {
         top: 200px * $zoom;
         height: 132px * $zoom;
-        background-color: $house3darkglass;
+        background-color: $glassMiddle;
         background-image:
           $post,
           linear-gradient(
@@ -259,7 +255,15 @@ $house3iron: rgb(40, 44, 50);
             $house3white 90px * $zoom,
             $house3white 92.5px * $zoom,
             transparent 92.5px * $zoom
-          );
+          ),
+          $blind;
+      }
+
+      // Blinds, each pulled down a different way
+      @each $n, $down in (6, 76px), (7, 22px), (8, 66px), (9, 12px), (10, 26px) {
+        &:nth-child(#{$n}) {
+          --blind: #{$down * $zoom};
+        }
       }
     }
 
@@ -341,11 +345,11 @@ $house3iron: rgb(40, 44, 50);
         left: 9px * $zoom;
         width: 23px * $zoom;
         height: 74px * $zoom;
-        background-color: $house3inside;
+        background-color: $glassLow;
         box-shadow:
           0 0 0 2px * $zoom $dark,
           0 0 0 3.5px * $zoom $light,
-          43px * $zoom 0 0 0 $house3inside,
+          43px * $zoom 0 0 0 $glassLow,
           43px * $zoom 0 0 2px * $zoom $dark,
           43px * $zoom 0 0 3.5px * $zoom $light;
       }
@@ -437,7 +441,7 @@ $house3iron: rgb(40, 44, 50);
       box-shadow:
         0 0 0 1px * $zoom darken($house3blue, 14%),
         inset 0 0 0 1.5px * $zoom darken($house3blue, 14%);
-      background-color: $house3inside;
+      background-color: $glassLow;
       background-image: linear-gradient(
         to bottom,
         transparent 80px * $zoom,
@@ -467,7 +471,7 @@ $house3iron: rgb(40, 44, 50);
       height: 92px * $zoom;
       border: 7px * $zoom solid $house3blue;
       box-shadow: 0 0 0 1px * $zoom darken($house3blue, 14%);
-      background-color: $house3inside;
+      background-color: $glassStreet;
 
       &.second {
         left: 548px * $zoom;
@@ -545,10 +549,10 @@ $house3iron: rgb(40, 44, 50);
         left: 13px * $zoom;
         width: 24px * $zoom;
         height: 56px * $zoom;
-        background-color: $house3inside;
+        background-color: $glassStreet;
         box-shadow:
           0 0 0 1.5px * $zoom darken($door, 9%),
-          38px * $zoom 0 0 0 $house3inside,
+          38px * $zoom 0 0 0 $glassStreet,
           38px * $zoom 0 0 1.5px * $zoom darken($door, 9%);
       }
     }
@@ -603,76 +607,6 @@ $house3iron: rgb(40, 44, 50);
       }
     }
 
-    // Rainbow flags on a string
-    .bunting {
-      z-index: 1;
-      top: 323px * $zoom;
-      left: 6px * $zoom;
-      width: 244px * $zoom;
-      height: 38px * $zoom;
-
-      &::before {
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        border-bottom: 2px * $zoom solid rgb(214, 196, 192);
-        border-bottom-left-radius: 100% 100%;
-      }
-
-      .flag {
-        width: 17px * $zoom;
-        height: 54px * $zoom;
-        background-image:
-          linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)),
-          linear-gradient(
-            to right,
-            rgb(112, 62, 140) 17%,
-            rgb(52, 92, 168) 17%,
-            rgb(52, 92, 168) 33%,
-            rgb(62, 140, 82) 33%,
-            rgb(62, 140, 82) 50%,
-            rgb(238, 206, 74) 50%,
-            rgb(238, 206, 74) 67%,
-            rgb(230, 126, 50) 67%,
-            rgb(230, 126, 50) 83%,
-            rgb(208, 50, 54) 83%
-          );
-        box-shadow: 1px * $zoom 2px * $zoom 2px * $zoom rgba(50, 14, 24, 0.35);
-        transform-origin: top;
-
-        // Blowing a little to the left, more so further along
-        @each $n, $x, $y, $lean in (1, 8, 14, 0deg), (2, 36, 22, 2deg), (3, 66, 28, -10deg), (4, 96, 31, -14deg),
-          (5, 126, 34, -4deg), (6, 165, 35, -18deg), (7, 194, 36, -20deg)
-        {
-          &:nth-child(#{$n}) {
-            top: $y * 1px * $zoom;
-            left: $x * 1px * $zoom;
-            transform: skewX($lean);
-          }
-        }
-      }
-
-      // The last flag, rolled up where the string is tied to the wall
-      .ball {
-        top: 30px * $zoom;
-        left: 238px * $zoom;
-        width: 17px * $zoom;
-        height: 17px * $zoom;
-        border-radius: 45% 50% 55% 50%;
-        background-image: linear-gradient(
-          115deg,
-          rgb(112, 62, 140) 22%,
-          rgb(52, 92, 168) 22%,
-          rgb(52, 92, 168) 58%,
-          rgb(238, 206, 74) 58%,
-          rgb(238, 206, 74) 70%,
-          rgb(208, 50, 54) 70%
-        );
-      }
-    }
-
     .street-lamp {
       z-index: 2;
       top: 410px * $zoom;
@@ -681,47 +615,93 @@ $house3iron: rgb(40, 44, 50);
     }
   }
 
+  // Rainbow flags on a string, from a lamppost by the canal, in front of the bar, to the
+  // wall between the door and the first window
+  .bunting {
+    $width: 308px;
+    $drop: -72px;
+    $sag: 20px;
+    z-index: 4;
+    top: 1080px * $zoom;
+    left: -62px * $zoom;
+
+    &::after {
+      @include string($width, $drop, $sag, rgb(214, 196, 192));
+    }
+
+    .flag {
+      width: 17px * $zoom;
+      height: 54px * $zoom;
+      background-image:
+        linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)),
+        linear-gradient(
+          to right,
+          rgb(112, 62, 140) 17%,
+          rgb(52, 92, 168) 17%,
+          rgb(52, 92, 168) 33%,
+          rgb(62, 140, 82) 33%,
+          rgb(62, 140, 82) 50%,
+          rgb(238, 206, 74) 50%,
+          rgb(238, 206, 74) 67%,
+          rgb(230, 126, 50) 67%,
+          rgb(230, 126, 50) 83%,
+          rgb(208, 50, 54) 83%
+        );
+      box-shadow: 1px * $zoom 2px * $zoom 2px * $zoom rgba(50, 14, 24, 0.35);
+
+      // Blowing a little to the left, some more than others
+      $leans:
+        -8deg,
+        -14deg,
+        -4deg,
+        -11deg,
+        -18deg,
+        -6deg,
+        -13deg;
+      @for $i from 1 through 8 {
+        $x: 26px + 34px * ($i - 1);
+        &:nth-child(#{$i}) {
+          top: string-y(($x + 8px) / $width, $drop, $sag) * $zoom;
+          left: $x * $zoom;
+          @include sway($i, $lean: nth($leans, $i % 7 + 1));
+        }
+      }
+    }
+
+    // The last flag, rolled up where the string is tied to the wall
+    .ball {
+      top: ($drop - 6px) * $zoom;
+      left: ($width - 9px) * $zoom;
+      width: 17px * $zoom;
+      height: 17px * $zoom;
+      border-radius: 45% 50% 55% 50%;
+      background-image: linear-gradient(
+        115deg,
+        rgb(112, 62, 140) 22%,
+        rgb(52, 92, 168) 22%,
+        rgb(52, 92, 168) 58%,
+        rgb(238, 206, 74) 58%,
+        rgb(238, 206, 74) 70%,
+        rgb(208, 50, 54) 70%
+      );
+    }
+  }
+
+  // On the other side of the street, so it is closer to us and looks bigger
+  .lamppost {
+    z-index: 3;
+    top: 1083px * $zoom;
+    left: -82px * $zoom;
+    @include street-lamp(rgb(82, 132, 114), 411px);
+    transform: scale(1.3);
+    transform-origin: bottom;
+  }
+
   // A pigeon walking on the pavement
   .pigeon {
     z-index: 2;
     top: 1446px * $zoom;
-    left: 326px * $zoom;
-    width: 30px * $zoom;
-    height: 26px * $zoom;
-    background-image: linear-gradient(
-      to right,
-      rgb(84, 134, 122) 26%,
-      rgb(172, 178, 190) 42%,
-      rgb(140, 146, 160) 70%,
-      rgb(62, 66, 78)
-    );
-    @include shape(
-      (
-        (0, 7),
-        (3, 5),
-        (4, 2),
-        (7, 0),
-        (10, 2),
-        (11, 7),
-        (17, 9),
-        (24, 13),
-        (30, 18),
-        (29, 20),
-        (22, 19),
-        (17, 21),
-        (17, 25),
-        (19, 26),
-        (14, 26),
-        (15, 21),
-        (12, 21),
-        (12, 25),
-        (13, 26),
-        (9, 26),
-        (10, 20),
-        (6, 17),
-        (5, 11),
-        (4, 7)
-      )
-    );
+    left: 62px * $zoom;
+    @include pigeon;
   }
 }

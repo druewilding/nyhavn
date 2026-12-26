@@ -6,7 +6,9 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 8px 8px 0;
-  background-image: linear-gradient(to bottom, rgb(89, 152, 254), rgb(135, 205, 246) 713px, rgb(46, 48, 50) 713px, rgb(69, 75, 81) 728px, rgb(89, 95, 101) 752px);
+  background-image: linear-gradient(to right, rgba(14, 16, 20, 0.34) 1px, transparent 1px), linear-gradient(to bottom, rgba(214, 220, 226, 0.1) 1px, transparent 1px, transparent calc(100% - 1px), rgba(14, 16, 20, 0.34) 0), linear-gradient(to right, rgba(14, 16, 20, 0.34) 1px, transparent 1px), linear-gradient(to bottom, rgba(214, 220, 226, 0.1) 1px, transparent 1px, transparent calc(100% - 1px), rgba(14, 16, 20, 0.34) 0), linear-gradient(to right, rgba(14, 16, 20, 0.34) 1px, transparent 1px), linear-gradient(to bottom, rgba(214, 220, 226, 0.1) 1px, transparent 1px, transparent calc(100% - 1px), rgba(14, 16, 20, 0.34) 0), linear-gradient(to right, rgba(14, 16, 20, 0.34) 1px, transparent 1px), linear-gradient(to bottom, rgba(214, 220, 226, 0.1) 1px, transparent 1px, transparent calc(100% - 1px), rgba(14, 16, 20, 0.34) 0), linear-gradient(to right, rgba(14, 16, 20, 0.34) 1px, transparent 1px), linear-gradient(to bottom, rgba(214, 220, 226, 0.1) 1px, transparent 1px, transparent calc(100% - 1px), rgba(14, 16, 20, 0.34) 0), linear-gradient(to right, rgba(14, 16, 20, 0.34) 1px, transparent 1px), linear-gradient(to bottom, rgba(214, 220, 226, 0.1) 1px, transparent 1px, transparent calc(100% - 1px), rgba(14, 16, 20, 0.34) 0), linear-gradient(to bottom, rgb(89, 152, 254), rgb(135, 205, 246) 713px, rgb(46, 48, 50) 713px, rgb(69, 75, 81) 728px, rgb(89, 95, 101) 752px);
+  background-size: 8.5px 4px, 100% 4px, 10.5px 5px, 100% 5px, 12.5px 6px, 100% 6px, 15px 7.5px, 100% 7.5px, 18px 9px, 100% 9px, 21.5px 10.5px, 100% 10.5px, auto;
+  background-position: 1.5px 717px, 0 717px, 6px 721px, 0 721px, 2.5px 726px, 0 726px, 8.5px 732px, 0 732px, 4px 739.5px, 0 739.5px, 13px 748.5px, 0 748.5px, 0 0;
   background-repeat: repeat-x;
 }
 
@@ -129,6 +131,14 @@ body {
   content: "";
 }
 
+@keyframes sway {
+  from {
+    transform: rotate(var(--tilt)) skewX(calc(var(--lean) - 8deg));
+  }
+  to {
+    transform: rotate(var(--tilt)) skewX(calc(var(--lean) + 8deg)) scaleY(0.95);
+  }
+}
 #house1 {
   width: 497.5px;
 }
@@ -265,7 +275,7 @@ body {
 #house1 .wall .window:nth-child(n+5) {
   top: 109px;
   height: 58.5px;
-  background-color: rgb(52, 60, 68);
+  background-color: rgb(118, 147, 171);
 }
 #house1 .wall .window:nth-child(n+5)::before {
   z-index: -1;
@@ -376,7 +386,7 @@ body {
 #house1 .wall .front-door::before, #house1 .wall .front-door::after {
   left: 5.5px;
   width: 38px;
-  background-color: rgb(22, 26, 32);
+  background-color: rgb(92, 116, 138);
 }
 #house1 .wall .front-door::before {
   top: 5px;
@@ -414,7 +424,7 @@ body {
   left: 5.5px;
   width: 17px;
   height: 67px;
-  background-color: rgb(22, 26, 32);
+  background-color: rgb(92, 116, 138);
   background-image: linear-gradient(to right, transparent 45.5%, rgb(226, 231, 232) 45.5%, rgb(226, 231, 232) 54.5%, transparent 54.5%), repeating-linear-gradient(to bottom, transparent 0, transparent 8.3px, rgb(226, 231, 232) 8.3px, rgb(226, 231, 232) 9.785px);
 }
 #house1 .wall .big-window::after {
@@ -875,8 +885,23 @@ body {
 #house3 .wall .window:nth-child(n+6) {
   top: 100px;
   height: 66px;
-  background-color: rgb(36, 44, 54);
-  background-image: linear-gradient(to right, transparent 16px, rgb(222, 226, 232) 16px, rgb(222, 226, 232) 18.5px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 18.5px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 19.5px, rgb(222, 226, 232) 19.5px, rgb(222, 226, 232) 22px, transparent 22px), linear-gradient(to bottom, transparent 20px, rgb(222, 226, 232) 20px, rgb(222, 226, 232) 22px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 22px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 23px, rgb(222, 226, 232) 23px, rgb(222, 226, 232) 25.5px, transparent 25.5px, transparent 45px, rgb(222, 226, 232) 45px, rgb(222, 226, 232) 46.25px, transparent 46.25px);
+  background-color: rgb(118, 147, 171);
+  background-image: linear-gradient(to right, transparent 16px, rgb(222, 226, 232) 16px, rgb(222, 226, 232) 18.5px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 18.5px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 19.5px, rgb(222, 226, 232) 19.5px, rgb(222, 226, 232) 22px, transparent 22px), linear-gradient(to bottom, transparent 20px, rgb(222, 226, 232) 20px, rgb(222, 226, 232) 22px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 22px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 23px, rgb(222, 226, 232) 23px, rgb(222, 226, 232) 25.5px, transparent 25.5px, transparent 45px, rgb(222, 226, 232) 45px, rgb(222, 226, 232) 46.25px, transparent 46.25px), linear-gradient(to bottom, rgb(182, 194, 199) calc(var(--blind, 0px) - 2px), rgb(138, 150, 158) calc(var(--blind, 0px) - 2px), rgb(138, 150, 158) var(--blind, 0px), transparent var(--blind, 0px));
+}
+#house3 .wall .window:nth-child(6) {
+  --blind: 38px;
+}
+#house3 .wall .window:nth-child(7) {
+  --blind: 11px;
+}
+#house3 .wall .window:nth-child(8) {
+  --blind: 33px;
+}
+#house3 .wall .window:nth-child(9) {
+  --blind: 6px;
+}
+#house3 .wall .window:nth-child(10) {
+  --blind: 13px;
 }
 #house3 .wall .band {
   top: 195.5px;
@@ -915,8 +940,8 @@ body {
   left: 4.5px;
   width: 11.5px;
   height: 37px;
-  background-color: rgb(20, 24, 32);
-  box-shadow: 0 0 0 1px rgb(26.212195122, 41.7012195122, 71.487804878), 0 0 0 1.75px rgb(54.9463414634, 87.4146341463, 149.8536585366), 21.5px 0 0 0 rgb(20, 24, 32), 21.5px 0 0 1px rgb(26.212195122, 41.7012195122, 71.487804878), 21.5px 0 0 1.75px rgb(54.9463414634, 87.4146341463, 149.8536585366);
+  background-color: rgb(92, 116, 138);
+  box-shadow: 0 0 0 1px rgb(26.212195122, 41.7012195122, 71.487804878), 0 0 0 1.75px rgb(54.9463414634, 87.4146341463, 149.8536585366), 21.5px 0 0 0 rgb(92, 116, 138), 21.5px 0 0 1px rgb(26.212195122, 41.7012195122, 71.487804878), 21.5px 0 0 1.75px rgb(54.9463414634, 87.4146341463, 149.8536585366);
 }
 #house3 .wall .front-door::after {
   top: 84px;
@@ -954,7 +979,7 @@ body {
   height: 84px;
   border: 4px solid rgb(44, 70, 120);
   box-shadow: 0 0 0 0.5px rgb(24.843902439, 39.5243902439, 67.756097561), inset 0 0 0 0.75px rgb(24.843902439, 39.5243902439, 67.756097561);
-  background-color: rgb(20, 24, 32);
+  background-color: rgb(92, 116, 138);
   background-image: linear-gradient(to bottom, transparent 40px, rgb(63.156097561, 100.4756097561, 172.243902439) 40px, rgb(44, 70, 120) 41px, rgb(44, 70, 120) 43px, rgb(24.843902439, 39.5243902439, 67.756097561) 43.5px, transparent 44px);
 }
 #house3 .wall .shop-window.second {
@@ -973,7 +998,7 @@ body {
   height: 46px;
   border: 3.5px solid rgb(44, 70, 120);
   box-shadow: 0 0 0 0.5px rgb(24.843902439, 39.5243902439, 67.756097561);
-  background-color: rgb(20, 24, 32);
+  background-color: rgb(58, 74, 91);
 }
 #house3 .wall .low-window.second {
   left: 274px;
@@ -1006,8 +1031,8 @@ body {
   left: 6.5px;
   width: 12px;
   height: 28px;
-  background-color: rgb(20, 24, 32);
-  box-shadow: 0 0 0 0.75px rgb(18.0024390244, 28.6402439024, 49.0975609756), 19px 0 0 0 rgb(20, 24, 32), 19px 0 0 0.75px rgb(18.0024390244, 28.6402439024, 49.0975609756);
+  background-color: rgb(58, 74, 91);
+  box-shadow: 0 0 0 0.75px rgb(18.0024390244, 28.6402439024, 49.0975609756), 19px 0 0 0 rgb(58, 74, 91), 19px 0 0 0.75px rgb(18.0024390244, 28.6402439024, 49.0975609756);
 }
 #house3 .wall .menu {
   top: 323px;
@@ -1044,72 +1069,6 @@ body {
 #house3 .wall .drainpipe.right {
   left: 403px;
 }
-#house3 .wall .bunting {
-  z-index: 1;
-  top: 161.5px;
-  left: 3px;
-  width: 122px;
-  height: 19px;
-}
-#house3 .wall .bunting::before {
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  box-sizing: border-box;
-  border-bottom: 1px solid rgb(214, 196, 192);
-  border-bottom-left-radius: 100% 100%;
-}
-#house3 .wall .bunting .flag {
-  width: 8.5px;
-  height: 27px;
-  background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), linear-gradient(to right, rgb(112, 62, 140) 17%, rgb(52, 92, 168) 17%, rgb(52, 92, 168) 33%, rgb(62, 140, 82) 33%, rgb(62, 140, 82) 50%, rgb(238, 206, 74) 50%, rgb(238, 206, 74) 67%, rgb(230, 126, 50) 67%, rgb(230, 126, 50) 83%, rgb(208, 50, 54) 83%);
-  box-shadow: 0.5px 1px 1px rgba(50, 14, 24, 0.35);
-  transform-origin: top;
-}
-#house3 .wall .bunting .flag:nth-child(1) {
-  top: 7px;
-  left: 4px;
-  transform: skewX(0deg);
-}
-#house3 .wall .bunting .flag:nth-child(2) {
-  top: 11px;
-  left: 18px;
-  transform: skewX(2deg);
-}
-#house3 .wall .bunting .flag:nth-child(3) {
-  top: 14px;
-  left: 33px;
-  transform: skewX(-10deg);
-}
-#house3 .wall .bunting .flag:nth-child(4) {
-  top: 15.5px;
-  left: 48px;
-  transform: skewX(-14deg);
-}
-#house3 .wall .bunting .flag:nth-child(5) {
-  top: 17px;
-  left: 63px;
-  transform: skewX(-4deg);
-}
-#house3 .wall .bunting .flag:nth-child(6) {
-  top: 17.5px;
-  left: 82.5px;
-  transform: skewX(-18deg);
-}
-#house3 .wall .bunting .flag:nth-child(7) {
-  top: 18px;
-  left: 97px;
-  transform: skewX(-20deg);
-}
-#house3 .wall .bunting .ball {
-  top: 15px;
-  left: 119px;
-  width: 8.5px;
-  height: 8.5px;
-  border-radius: 45% 50% 55% 50%;
-  background-image: linear-gradient(115deg, rgb(112, 62, 140) 22%, rgb(52, 92, 168) 22%, rgb(52, 92, 168) 58%, rgb(238, 206, 74) 58%, rgb(238, 206, 74) 70%, rgb(208, 50, 54) 70%);
-}
 #house3 .wall .street-lamp {
   z-index: 2;
   top: 205px;
@@ -1137,10 +1096,180 @@ body {
   background-image: linear-gradient(to bottom, transparent 90%, rgb(36, 38, 42) 90%), linear-gradient(to right, rgb(36, 38, 42) 14%, transparent 22%, transparent 78%, rgb(36, 38, 42) 86%), radial-gradient(ellipse at 50% 40%, rgb(248, 226, 178), rgb(196, 186, 168) 70%);
   clip-path: polygon(0 0, 100% 0, 80% 100%, 20% 100%);
 }
+#house3 .bunting {
+  z-index: 4;
+  top: 540px;
+  left: -31px;
+}
+#house3 .bunting::after {
+  top: -36px;
+  left: 0;
+  width: 154px;
+  height: 47px;
+  background-color: rgb(214, 196, 192);
+  clip-path: polygon(0px 36px, 9.625px 36.09375px, 19.25px 35.875px, 28.875px 35.34375px, 38.5px 34.5px, 48.125px 33.34375px, 57.75px 31.875px, 67.375px 30.09375px, 77px 28px, 86.625px 25.59375px, 96.25px 22.875px, 105.875px 19.84375px, 115.5px 16.5px, 125.125px 12.84375px, 134.75px 8.875px, 144.375px 4.59375px, 154px 0px, 154px 1px, 144.375px 5.59375px, 134.75px 9.875px, 125.125px 13.84375px, 115.5px 17.5px, 105.875px 20.84375px, 96.25px 23.875px, 86.625px 26.59375px, 77px 29px, 67.375px 31.09375px, 57.75px 32.875px, 48.125px 34.34375px, 38.5px 35.5px, 28.875px 36.34375px, 19.25px 36.875px, 9.625px 37.09375px, 0px 37px);
+}
+#house3 .bunting .flag {
+  width: 8.5px;
+  height: 27px;
+  background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), linear-gradient(to right, rgb(112, 62, 140) 17%, rgb(52, 92, 168) 17%, rgb(52, 92, 168) 33%, rgb(62, 140, 82) 33%, rgb(62, 140, 82) 50%, rgb(238, 206, 74) 50%, rgb(238, 206, 74) 67%, rgb(230, 126, 50) 67%, rgb(230, 126, 50) 83%, rgb(208, 50, 54) 83%);
+  box-shadow: 0.5px 1px 1px rgba(50, 14, 24, 0.35);
+}
+#house3 .bunting .flag:nth-child(1) {
+  top: -0.0458762017px;
+  left: 13px;
+  --tilt: 0deg;
+  --lean: -14deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.91s ease-in-out -0.45s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house3 .bunting .flag:nth-child(1) {
+    animation: none;
+  }
+}
+#house3 .bunting .flag:nth-child(2) {
+  top: -1.06662169px;
+  left: 30px;
+  --tilt: 0deg;
+  --lean: -4deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.57s ease-in-out -0.9s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house3 .bunting .flag:nth-child(2) {
+    animation: none;
+  }
+}
+#house3 .bunting .flag:nth-child(3) {
+  top: -3.0622364648px;
+  left: 47px;
+  --tilt: 0deg;
+  --lean: -11deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 3.08s ease-in-out -1.35s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house3 .bunting .flag:nth-child(3) {
+    animation: none;
+  }
+}
+#house3 .bunting .flag:nth-child(4) {
+  top: -6.0327205262px;
+  left: 64px;
+  --tilt: 0deg;
+  --lean: -18deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.74s ease-in-out -1.8s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house3 .bunting .flag:nth-child(4) {
+    animation: none;
+  }
+}
+#house3 .bunting .flag:nth-child(5) {
+  top: -9.9780738742px;
+  left: 81px;
+  --tilt: 0deg;
+  --lean: -6deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.4s ease-in-out -2.25s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house3 .bunting .flag:nth-child(5) {
+    animation: none;
+  }
+}
+#house3 .bunting .flag:nth-child(6) {
+  top: -14.8982965087px;
+  left: 98px;
+  --tilt: 0deg;
+  --lean: -13deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.91s ease-in-out -2.7s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house3 .bunting .flag:nth-child(6) {
+    animation: none;
+  }
+}
+#house3 .bunting .flag:nth-child(7) {
+  top: -20.7933884298px;
+  left: 115px;
+  --tilt: 0deg;
+  --lean: -8deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.57s ease-in-out -3.15s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house3 .bunting .flag:nth-child(7) {
+    animation: none;
+  }
+}
+#house3 .bunting .flag:nth-child(8) {
+  top: -27.6633496374px;
+  left: 132px;
+  --tilt: 0deg;
+  --lean: -14deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 3.08s ease-in-out -3.6s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house3 .bunting .flag:nth-child(8) {
+    animation: none;
+  }
+}
+#house3 .bunting .ball {
+  top: -39px;
+  left: 149.5px;
+  width: 8.5px;
+  height: 8.5px;
+  border-radius: 45% 50% 55% 50%;
+  background-image: linear-gradient(115deg, rgb(112, 62, 140) 22%, rgb(52, 92, 168) 22%, rgb(52, 92, 168) 58%, rgb(238, 206, 74) 58%, rgb(238, 206, 74) 70%, rgb(208, 50, 54) 70%);
+}
+#house3 .lamppost {
+  z-index: 3;
+  top: 541.5px;
+  left: -41px;
+  width: 20px;
+  height: 205.5px;
+  background-image: linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40)), linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40)), linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40));
+  background-size: 2.5px 170px, 5.5px 2.5px, 5.5px 37px;
+  background-position: 50% 100%, 50% 45px, 50% 100%;
+  background-repeat: no-repeat;
+}
+#house3 .lamppost::before {
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 21px;
+  background-image: linear-gradient(to right, rgb(54.6411214953, 87.9588785047, 75.9644859813), rgb(97.6336448598, 157.1663551402, 135.7345794393) 45%, rgb(50.7327102804, 81.6672897196, 70.5308411215));
+  clip-path: polygon(46% 0, 54% 0, 57% 6%, 53% 12%, 54% 26%, 64% 34%, 60% 42%, 63% 62%, 84% 78%, 100% 92%, 94% 100%, 6% 100%, 0 92%, 16% 78%, 37% 62%, 40% 42%, 36% 34%, 46% 26%, 47% 12%, 43% 6%);
+}
+#house3 .lamppost::after {
+  top: 21px;
+  left: 1.5px;
+  width: 17px;
+  height: 16px;
+  background-image: linear-gradient(to bottom, transparent 90%, rgb(36, 38, 42) 90%), linear-gradient(to right, rgb(36, 38, 42) 14%, transparent 22%, transparent 78%, rgb(36, 38, 42) 86%), radial-gradient(ellipse at 50% 40%, rgb(248, 226, 178), rgb(196, 186, 168) 70%);
+  clip-path: polygon(0 0, 100% 0, 80% 100%, 20% 100%);
+}
+#house3 .lamppost {
+  transform: scale(1.3);
+  transform-origin: bottom;
+}
 #house3 .pigeon {
   z-index: 2;
   top: 723px;
-  left: 163px;
+  left: 31px;
   width: 15px;
   height: 13px;
   background-image: linear-gradient(to right, rgb(84, 134, 122) 26%, rgb(172, 178, 190) 42%, rgb(140, 146, 160) 70%, rgb(62, 66, 78));
@@ -1350,7 +1479,7 @@ body {
 }
 #house5 .wall .window:nth-child(n+11) {
   top: 218px;
-  background-color: rgb(48, 60, 72);
+  background-color: rgb(118, 147, 171);
 }
 #house5 .wall .window:nth-child(n+11)::after {
   display: none;
@@ -1377,7 +1506,7 @@ body {
   width: 12.5px;
   height: 30.5px;
   border: 2.5px solid rgb(222, 226, 232);
-  background-color: rgb(48, 60, 72);
+  background-color: rgb(136.9692307692, 161.9538461538, 182.6307692308);
   background-image: linear-gradient(to bottom, transparent 14.5px, rgb(222, 226, 232) 14.5px, rgb(222, 226, 232) 16px, transparent 16px);
   transform-origin: left;
   transform: perspective(150px) rotateY(-42deg);
@@ -1586,7 +1715,7 @@ body {
   height: 88px;
   border: 2.5px solid rgb(28, 46, 46);
   box-shadow: 0 0 0 0.5px rgb(10.6324324324, 17.4675675676, 17.4675675676);
-  background-color: rgb(18, 24, 34);
+  background-color: rgb(92, 116, 138);
   background-image: linear-gradient(to bottom, transparent 7px, rgb(47.2972972973, 77.7027027027, 77.7027027027) 7px, rgb(28, 46, 46) 9px, transparent 9px);
 }
 #house5 .wall .tall-window::after {
@@ -1649,8 +1778,8 @@ body {
   height: 53px;
   border: 2.5px solid rgb(28, 46, 46);
   box-shadow: 0 0 0 0.5px rgb(10.6324324324, 17.4675675676, 17.4675675676);
-  background-color: rgb(18, 24, 34);
-  background-image: linear-gradient(to bottom, rgb(52, 62, 72) 13px, rgb(28, 46, 46) 13px, rgb(28, 46, 46) 15px, transparent 15px);
+  background-color: rgb(58, 74, 91);
+  background-image: linear-gradient(to bottom, rgb(71.8966442953, 91.7302013423, 112.8033557047) 13px, rgb(28, 46, 46) 13px, rgb(28, 46, 46) 15px, transparent 15px);
 }
 #house5 .wall .low-window:nth-child(34) {
   left: 139px;
@@ -2348,7 +2477,7 @@ body {
   height: 95px;
   border: 2.5px solid rgb(32, 45, 47);
   box-shadow: 0 0 0 0.5px rgb(13.4075949367, 18.8544303797, 19.6924050633), 0 1.5px 0 0.5px rgb(221.5347826087, 195.852173913, 145.2652173913);
-  background-image: linear-gradient(to bottom, rgb(19.4461538462, 26.1307692308, 35.8538461538), rgb(32, 43, 59) 3.5px);
+  background-image: linear-gradient(to bottom, rgb(42.1181208054, 53.7369127517, 66.0818791946), rgb(58, 74, 91) 3.5px);
 }
 #house7 .wall .tall-window.second {
   left: 191px;
@@ -2627,7 +2756,7 @@ body {
   height: 37px;
   border: 4px solid rgb(222, 227, 230);
   box-shadow: 0 0 0 0.5px rgb(140.7517241379, 158.0620689655, 168.4482758621), 0 -1px 0 0.5px rgb(58, 68, 92);
-  background-color: rgb(146, 170, 187);
+  background-color: rgb(142, 174, 200);
   background-image: linear-gradient(to right, transparent 40%, rgb(222, 227, 230) 40%, rgb(222, 227, 230) 49%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 49%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 51%, rgb(222, 227, 230) 51%, rgb(222, 227, 230) 60%, transparent 60%), linear-gradient(to bottom, transparent 33%, rgb(222, 227, 230) 33%, rgb(222, 227, 230) 37%, transparent 37%, transparent 67%, rgb(222, 227, 230) 67%, rgb(222, 227, 230) 71%, transparent 71%);
 }
 #house9 .wall .window:nth-child(1) {
@@ -2675,8 +2804,8 @@ body {
   top: 269px;
   width: 37.5px;
   height: 53px;
-  background-color: rgb(54, 64, 75);
-  background-image: linear-gradient(to right, transparent 40%, rgb(222, 227, 230) 40%, rgb(222, 227, 230) 49%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 49%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 51%, rgb(222, 227, 230) 51%, rgb(222, 227, 230) 60%, transparent 60%), linear-gradient(to bottom, transparent 29%, rgb(222, 227, 230) 29%, rgb(222, 227, 230) 34%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 34%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 36%, rgb(222, 227, 230) 36%, rgb(222, 227, 230) 41%, transparent 41%);
+  background-color: rgb(118, 147, 171);
+  background-image: linear-gradient(to right, transparent 40%, rgb(222, 227, 230) 40%, rgb(222, 227, 230) 49%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 49%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 51%, rgb(222, 227, 230) 51%, rgb(222, 227, 230) 60%, transparent 60%), linear-gradient(to bottom, transparent 29%, rgb(222, 227, 230) 29%, rgb(222, 227, 230) 34%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 34%, rgb(149.4568965517, 165.4482758621, 175.0431034483) 36%, rgb(222, 227, 230) 36%, rgb(222, 227, 230) 41%, transparent 41%), linear-gradient(to bottom, rgb(182, 194, 199) calc(var(--blind, 0px) - 2px), rgb(138, 150, 158) calc(var(--blind, 0px) - 2px), rgb(138, 150, 158) var(--blind, 0px), transparent var(--blind, 0px));
 }
 #house9 .wall .window:nth-child(6) {
   left: 42px;
@@ -2685,9 +2814,11 @@ body {
   left: 105.5px;
 }
 #house9 .wall .window:nth-child(8) {
+  --blind: 41px;
   left: 168px;
 }
 #house9 .wall .window:nth-child(9) {
+  --blind: 32px;
   left: 230.5px;
 }
 #house9 .wall .table-lamp {
@@ -3076,7 +3207,7 @@ body {
   width: 45.5px;
   height: 90px;
   background-color: rgb(222, 227, 230);
-  background-image: linear-gradient(to right, transparent 45%, rgb(222, 227, 230) 45%, rgb(222, 227, 230) 50%, transparent 50%), linear-gradient(to bottom, transparent 58px, rgb(222, 227, 230) 58px, rgb(222, 227, 230) 60.5px, transparent 60.5px), linear-gradient(160deg, transparent 72%, rgba(140, 150, 160, 0.28) 73%, transparent 84%), linear-gradient(rgb(24, 29, 38), rgb(24, 29, 38));
+  background-image: linear-gradient(to right, transparent 45%, rgb(222, 227, 230) 45%, rgb(222, 227, 230) 50%, transparent 50%), linear-gradient(to bottom, transparent 58px, rgb(222, 227, 230) 58px, rgb(222, 227, 230) 60.5px, transparent 60.5px), linear-gradient(160deg, transparent 72%, rgba(140, 150, 160, 0.28) 73%, transparent 84%), linear-gradient(rgb(92, 116, 138), rgb(92, 116, 138));
   background-size: 37px 100%, 37px 100%, 37px 49px, 37px 49px;
   background-position: 4.5px 0, 4.5px 0, 4.5px 38.5px, 4.5px 38.5px;
   background-repeat: no-repeat;
@@ -3156,7 +3287,7 @@ body {
   width: 45.5px;
   height: 44.5px;
   background-color: rgb(222, 227, 230);
-  background-image: linear-gradient(to bottom, transparent 44%, rgb(222, 227, 230) 44%, rgb(222, 227, 230) 50%, transparent 50%), linear-gradient(rgb(24, 29, 38), rgb(24, 29, 38)), linear-gradient(rgb(24, 29, 38), rgb(24, 29, 38));
+  background-image: linear-gradient(to bottom, transparent 44%, rgb(222, 227, 230) 44%, rgb(222, 227, 230) 50%, transparent 50%), linear-gradient(rgb(58, 74, 91), rgb(58, 74, 91)), linear-gradient(rgb(58, 74, 91), rgb(58, 74, 91));
   background-size: 100% 38px, 17px 38px, 17px 38px;
   background-position: 0 3px, 4px 3px, 24.5px 3px;
   background-repeat: no-repeat;
@@ -3308,41 +3439,146 @@ body {
   top: 2px;
   left: 1px;
   background-color: rgb(98, 82, 156);
+  --tilt: 0deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.91s ease-in-out -0.45s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house9 .bunting .flag:nth-child(1) {
+    animation: none;
+  }
 }
 #house9 .bunting .flag:nth-child(2) {
   top: 15px;
   left: 1.5px;
   background-color: rgb(116, 88, 168);
+  --tilt: 0deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.57s ease-in-out -0.9s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house9 .bunting .flag:nth-child(2) {
+    animation: none;
+  }
 }
 #house9 .bunting .flag:nth-child(3) {
   top: 27px;
   left: 3.5px;
   background-color: rgb(204, 74, 96);
+  --tilt: 0deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 3.08s ease-in-out -1.35s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house9 .bunting .flag:nth-child(3) {
+    animation: none;
+  }
 }
 #house9 .bunting .flag:nth-child(4) {
   top: 38px;
   left: 7.5px;
   background-color: rgb(208, 104, 82);
+  --tilt: 0deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.74s ease-in-out -1.8s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house9 .bunting .flag:nth-child(4) {
+    animation: none;
+  }
 }
 #house9 .bunting .flag:nth-child(5) {
   top: 45px;
   left: 13.5px;
   background-color: rgb(200, 62, 78);
+  --tilt: 0deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.4s ease-in-out -2.25s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house9 .bunting .flag:nth-child(5) {
+    animation: none;
+  }
 }
 #house9 .bunting .flag:nth-child(6) {
   top: 48px;
   left: 18.5px;
   background-color: rgb(120, 86, 160);
+  --tilt: 0deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.91s ease-in-out -2.7s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house9 .bunting .flag:nth-child(6) {
+    animation: none;
+  }
 }
 #house9 .bunting .flag:nth-child(7) {
   top: 49.5px;
   left: 23.5px;
   background-color: rgb(214, 172, 98);
+  --tilt: 0deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.57s ease-in-out -3.15s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house9 .bunting .flag:nth-child(7) {
+    animation: none;
+  }
 }
 #house9 .bunting .flag:nth-child(8) {
   top: 48px;
   left: 28.5px;
   background-color: rgb(206, 72, 70);
+  --tilt: 0deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 3.08s ease-in-out -3.6s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house9 .bunting .flag:nth-child(8) {
+    animation: none;
+  }
+}
+#house9 .pole {
+  top: 482px;
+  left: 312.5px;
+  z-index: 2;
+  width: 4px;
+  height: 243px;
+  background-image: linear-gradient(to right, rgb(206, 210, 214), rgb(250, 250, 248) 40%, rgb(160, 166, 174));
+}
+#house9 .pole::before {
+  top: -4.5px;
+  left: -0.5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-image: radial-gradient(circle at 35% 35%, rgb(244, 214, 130), rgb(176, 130, 48));
+}
+#house9 .pole::after {
+  bottom: 0;
+  left: -2px;
+  width: 8px;
+  height: 6px;
+  border-radius: 1.5px 1.5px 0 0;
+  background-image: linear-gradient(to right, rgb(70, 74, 80), rgb(128, 132, 138) 40%, rgb(52, 56, 62));
+  box-shadow: 0 1px 1.5px rgba(10, 12, 16, 0.5);
 }
 
 #house11 {
@@ -3369,7 +3605,7 @@ body {
   height: 34px;
   border: 2px solid rgb(222, 227, 229);
   box-shadow: 0 0 0 4.5px rgb(66, 60, 66);
-  background-color: rgb(128, 156, 180);
+  background-color: rgb(142, 174, 200);
   background-image: linear-gradient(to right, transparent 42%, rgb(222, 227, 229) 42%, rgb(222, 227, 229) 58%, transparent 58%), linear-gradient(to bottom, transparent 48%, rgb(222, 227, 229) 48%, rgb(222, 227, 229) 51%, transparent 51%);
 }
 #house11 .roof .window::before {
@@ -3506,12 +3742,12 @@ body {
 #house11 .wall .window:nth-child(-n+5) {
   top: 1.5px;
   height: 59px;
-  background-color: rgb(166, 177, 178);
+  background-color: rgb(142, 174, 200);
 }
 #house11 .wall .window:nth-child(n+6):nth-child(-n+10) {
   top: 109.5px;
   height: 65px;
-  background-color: rgb(148, 174, 192);
+  background-color: rgb(142, 174, 200);
 }
 #house11 .wall .window:nth-child(-n+10)::before {
   bottom: -6.5px;
@@ -3523,7 +3759,7 @@ body {
 #house11 .wall .window:nth-child(n+11):nth-child(-n+15) {
   top: 223px;
   height: 65px;
-  background-color: rgb(22, 29, 40);
+  background-color: rgb(118, 147, 171);
 }
 #house11 .wall .window:nth-child(n+11):nth-child(-n+15)::before {
   bottom: 1px;
@@ -3551,7 +3787,7 @@ body {
   top: 347px;
   height: 64px;
   margin-left: -1px;
-  background-color: rgb(22, 29, 40);
+  background-color: rgb(92, 116, 138);
   background-image: linear-gradient(to right, transparent 43%, rgb(222, 227, 229) 43%, rgb(222, 227, 229) 49%, rgb(150.686440678, 166.4915254237, 172.813559322) 49%, rgb(150.686440678, 166.4915254237, 172.813559322) 51%, rgb(222, 227, 229) 51%, rgb(222, 227, 229) 57%, transparent 57%), linear-gradient(to bottom, transparent 31%, rgb(222, 227, 229) 31%, rgb(222, 227, 229) 35%, rgb(142.1288135593, 159.2305084746, 166.0711864407) 35%, rgb(142.1288135593, 159.2305084746, 166.0711864407) 37%, rgb(222, 227, 229) 37%, rgb(222, 227, 229) 41%, transparent 41%), linear-gradient(to bottom, rgb(178, 184, 186) 3px, transparent 3px);
 }
 #house11 .wall .shade {
@@ -3578,7 +3814,7 @@ body {
   width: 14px;
   height: 34px;
   border: 2.5px solid rgb(222, 227, 229);
-  background-color: rgb(64, 74, 86);
+  background-color: rgb(136.9692307692, 161.9538461538, 182.6307692308);
   box-shadow: 0 0 0 0.5px rgb(136.4237288136, 154.3898305085, 161.5762711864);
   transform-origin: right center;
   transform: perspective(130px) rotateY(62deg);
@@ -3913,7 +4149,7 @@ body {
   height: 38px;
   border: 3px solid rgb(222, 227, 229);
   box-shadow: 0 0 0 0.5px rgba(40, 20, 28, 0.55);
-  background-color: rgb(22, 29, 40);
+  background-color: rgb(58, 74, 91);
   background-image: linear-gradient(to right, transparent 43%, rgb(222, 227, 229) 43%, rgb(222, 227, 229) 49%, rgb(150.686440678, 166.4915254237, 172.813559322) 49%, rgb(150.686440678, 166.4915254237, 172.813559322) 51%, rgb(222, 227, 229) 51%, rgb(222, 227, 229) 57%, transparent 57%), linear-gradient(to bottom, transparent 19.5px, rgb(222, 227, 229) 19.5px, rgb(222, 227, 229) 21.5px, rgb(142.1288135593, 159.2305084746, 166.0711864407) 21.5px, rgb(142.1288135593, 159.2305084746, 166.0711864407) 22.5px, rgb(222, 227, 229) 22.5px, rgb(222, 227, 229) 24.5px, transparent 24.5px);
 }
 #house11 .wall .cellar-window.right {
@@ -4043,7 +4279,7 @@ body {
   border-top-width: 5px;
   border-bottom-width: 3px;
   box-shadow: 0 0 0 0.5px rgb(134.9482758621, 149.5, 164.0517241379), 0 0 0 2px rgb(48, 40, 44);
-  background-color: rgb(124, 153, 178);
+  background-color: rgb(142, 174, 200);
   background-image: linear-gradient(to right, transparent 43%, rgb(222, 226, 230) 43%, rgb(222, 226, 230) 57%, transparent 57%), linear-gradient(to bottom, transparent 49%, rgb(222, 226, 230) 49%, rgb(222, 226, 230) 53%, transparent 53%);
 }
 #house13 .roof .window::before {
@@ -4143,12 +4379,12 @@ body {
 #house13 .wall .window:nth-child(-n+4) {
   top: 1px;
   height: 52px;
-  background-color: rgb(166, 177, 187);
+  background-color: rgb(142, 174, 200);
 }
 #house13 .wall .window:nth-child(n+5):nth-child(-n+8) {
   top: 102.5px;
   height: 55px;
-  background-color: rgb(116, 153, 188);
+  background-color: rgb(142, 174, 200);
 }
 #house13 .wall .window:nth-child(n+5):nth-child(-n+8)::after {
   top: 58.5px;
@@ -4160,7 +4396,7 @@ body {
 #house13 .wall .window:nth-child(n+9):nth-child(-n+12) {
   top: 205px;
   height: 58px;
-  background-color: rgb(98, 112, 115);
+  background-color: rgb(118, 147, 171);
 }
 #house13 .wall .window:nth-child(n+5):nth-child(-n+12)::before {
   top: -18px;
@@ -4179,7 +4415,7 @@ body {
   width: 39px;
   height: 61px;
   margin-left: -1px;
-  background-color: rgb(60, 67, 70);
+  background-color: rgb(92, 116, 138);
 }
 #house13 .wall .window:nth-child(16) {
   width: 40px;
@@ -4200,7 +4436,7 @@ body {
   width: 14px;
   height: 31px;
   border: 2.5px solid rgb(222, 226, 230);
-  background-color: rgb(74, 86, 90);
+  background-color: rgb(136.9692307692, 161.9538461538, 182.6307692308);
   background-image: linear-gradient(to bottom, transparent 48%, rgb(222, 226, 230) 48%, rgb(222, 226, 230) 52%, transparent 52%);
   box-shadow: 0 0 0 0.5px rgb(140.7517241379, 154.6, 168.4482758621);
   transform-origin: left center;
@@ -4294,7 +4530,7 @@ body {
   width: 35px;
   height: 46px;
   border: 2px solid rgb(36, 42, 48);
-  background-image: linear-gradient(to bottom, rgb(58, 63, 72) 34%, rgb(92, 98, 104) 34%, rgb(92, 98, 104) 36%, rgb(18, 22, 29) 36%, rgb(18, 22, 29) 60%, rgb(54, 60, 66) 60%, rgb(54, 60, 66) 63%, rgb(18, 22, 29) 63%);
+  background-image: linear-gradient(to bottom, rgb(58, 63, 72) 34%, rgb(92, 98, 104) 34%, rgb(92, 98, 104) 36%, rgb(58, 74, 91) 36%, rgb(58, 74, 91) 60%, rgb(54, 60, 66) 60%, rgb(54, 60, 66) 63%, rgb(58, 74, 91) 63%);
 }
 #house13 .wall .shop-window.right {
   left: 167px;
@@ -4483,7 +4719,7 @@ body {
   width: 30px;
   height: 51.5px;
   top: 15px;
-  background-color: rgb(159, 169, 178);
+  background-color: rgb(142, 174, 200);
   border: 3px solid rgb(28, 45, 52);
   background-image: linear-gradient(to bottom, transparent 32%, rgb(28, 45, 52) 32%, rgb(28, 45, 52) 41%, transparent 41%, transparent 70%, rgb(28, 45, 52) 70%, rgb(28, 45, 52) 72%, transparent 72%, transparent), linear-gradient(to right, transparent 44%, rgb(28, 45, 52) 44%, rgb(28, 45, 52) 56%, transparent 56%);
 }
@@ -4524,10 +4760,10 @@ body {
   width: 31px;
   height: 49px;
   top: 96px;
-  background-color: rgb(24, 27, 32);
+  background-color: rgb(118, 147, 171);
   border: 3px solid rgb(226, 231, 234);
   box-shadow: 0 0 0 0.5px rgb(66.4072727273, 93.8363636364, 64.9636363636);
-  background-image: linear-gradient(to bottom, transparent 31%, rgb(226, 231, 234) 31%, rgb(226, 231, 234) 41%, transparent 41%, transparent 70%, rgb(226, 231, 234) 70%, rgb(226, 231, 234) 72%, transparent 72%), linear-gradient(to right, transparent 40%, rgb(226, 231, 234) 40%, rgb(226, 231, 234) 60%, transparent 60%);
+  background-image: linear-gradient(to bottom, transparent 31%, rgb(226, 231, 234) 31%, rgb(226, 231, 234) 41%, transparent 41%, transparent 70%, rgb(226, 231, 234) 70%, rgb(226, 231, 234) 72%, transparent 72%), linear-gradient(to right, transparent 40%, rgb(226, 231, 234) 40%, rgb(226, 231, 234) 60%, transparent 60%), linear-gradient(to bottom, rgb(182, 194, 199) calc(var(--blind, 0px) - 2px), rgb(138, 150, 158) calc(var(--blind, 0px) - 2px), rgb(138, 150, 158) var(--blind, 0px), transparent var(--blind, 0px));
 }
 #house15 .wall .window:nth-child(5n+1) {
   left: 13.5px;
@@ -4547,7 +4783,7 @@ body {
 #house15 .wall .window:nth-child(-n+5) {
   top: 4px;
   height: 42px;
-  background-color: rgb(159, 169, 178);
+  background-color: rgb(142, 174, 200);
   background-image: linear-gradient(to bottom, transparent 32%, rgb(226, 231, 234) 32%, rgb(226, 231, 234) 34%, transparent 34%, transparent 66%, rgb(226, 231, 234) 66%, rgb(226, 231, 234) 68%, transparent 68%), linear-gradient(to right, transparent 38%, rgb(226, 231, 234) 38%, rgb(226, 231, 234) 62%, transparent 62%);
 }
 #house15 .wall .window:nth-child(n+6):nth-child(-n+10)::after {
@@ -4557,8 +4793,12 @@ body {
   height: 3px;
   background-image: linear-gradient(to bottom, rgb(104.7963636364, 148.0818181818, 102.5181818182), rgb(62.1418181818, 87.8090909091, 60.7909090909));
 }
+#house15 .wall .window:nth-child(6) {
+  --blind: 27.5px;
+}
 #house15 .wall .window:nth-child(n+11) {
   top: 193.5px;
+  background-color: rgb(92, 116, 138);
 }
 #house15 .wall .window:nth-child(7)::before {
   top: 20px;
@@ -4573,7 +4813,7 @@ body {
   width: 11px;
   height: 27px;
   border: 2px solid rgb(226, 231, 234);
-  background-color: rgb(70, 82, 84);
+  background-color: rgb(136.9692307692, 161.9538461538, 182.6307692308);
   background-image: linear-gradient(to bottom, transparent 50%, rgb(226, 231, 234) 50%, rgb(226, 231, 234) 54%, transparent 54%);
   box-shadow: 0 0 0 0.5px rgb(152.05, 169.8, 180.45);
   transform-origin: left center;
@@ -4622,7 +4862,7 @@ body {
   top: 287px;
   width: 32px;
   height: 56px;
-  background-color: rgb(24, 27, 32);
+  background-color: rgb(58, 74, 91);
   border: 2.5px solid rgb(28, 45, 52);
   background-image: linear-gradient(to bottom, transparent 30%, rgb(28, 45, 52) 30%, rgb(28, 45, 52) 34%, transparent 34%);
 }
@@ -4655,7 +4895,7 @@ body {
   left: 109.5px;
   width: 29px;
   height: 74.5px;
-  background-color: rgb(24, 27, 32);
+  background-color: rgb(58, 74, 91);
   border: 3px solid rgb(28, 45, 52);
   border-bottom: 0;
   background-image: linear-gradient(to bottom, transparent 13%, rgb(28, 45, 52) 13%, rgb(28, 45, 52) 17%, transparent 17%);
@@ -4708,7 +4948,7 @@ body {
 #house17 .roof .window {
   width: 52.5px;
   height: 46.5px;
-  background-color: rgb(150, 159, 162);
+  background-color: rgb(142, 174, 200);
   top: 52.5px;
   border: 3px solid rgb(33.1067961165, 39.1262135922, 44.3932038835);
   border-bottom: 1.5px solid rgb(33.1067961165, 39.1262135922, 44.3932038835);
@@ -4803,9 +5043,9 @@ body {
 #house17 .wall .window {
   width: 31.5px;
   height: 47px;
-  background-color: rgb(94, 112, 125);
+  background-color: rgb(142, 174, 200);
   border: 4px solid rgb(44, 52, 59);
-  background-image: linear-gradient(to bottom, transparent 0, transparent 29%, rgb(44, 52, 59) 29%, rgb(44, 52, 59) 37%, transparent 37%, transparent 66%, rgb(44, 52, 59) 66%, rgb(44, 52, 59) 71%, transparent 71%, transparent), linear-gradient(to right, transparent 0, transparent 43%, rgb(44, 52, 59) 43%, rgb(44, 52, 59) 57%, transparent 57%, transparent);
+  background-image: linear-gradient(to bottom, transparent 0, transparent 29%, rgb(44, 52, 59) 29%, rgb(44, 52, 59) 37%, transparent 37%, transparent 66%, rgb(44, 52, 59) 66%, rgb(44, 52, 59) 71%, transparent 71%, transparent), linear-gradient(to right, transparent 0, transparent 43%, rgb(44, 52, 59) 43%, rgb(44, 52, 59) 57%, transparent 57%, transparent), linear-gradient(to bottom, rgb(182, 194, 199) calc(var(--blind, 0px) - 2px), rgb(138, 150, 158) calc(var(--blind, 0px) - 2px), rgb(138, 150, 158) var(--blind, 0px), transparent var(--blind, 0px));
 }
 #house17 .wall .window:nth-child(1), #house17 .wall .window:nth-child(2), #house17 .wall .window:nth-child(3), #house17 .wall .window:nth-child(4), #house17 .wall .window:nth-child(5), #house17 .wall .window:nth-child(6) {
   top: 9px;
@@ -4829,14 +5069,20 @@ body {
   left: 322.5px;
 }
 #house17 .wall .window:nth-child(7), #house17 .wall .window:nth-child(8), #house17 .wall .window:nth-child(9), #house17 .wall .window:nth-child(10), #house17 .wall .window:nth-child(11), #house17 .wall .window:nth-child(12), #house17 .wall .window:nth-child(13), #house17 .wall .window:nth-child(14), #house17 .wall .window:nth-child(15), #house17 .wall .window:nth-child(16), #house17 .wall .window:nth-child(17), #house17 .wall .window:nth-child(18) {
-  background-color: rgb(72, 78, 80);
+  background-color: rgb(118, 147, 171);
   top: 103.5px;
   height: 55.5px;
 }
 #house17 .wall .window:nth-child(13), #house17 .wall .window:nth-child(14), #house17 .wall .window:nth-child(15), #house17 .wall .window:nth-child(16), #house17 .wall .window:nth-child(17) {
   top: 221.5px;
-  background-color: rgb(18, 19, 21);
+  background-color: rgb(92, 116, 138);
   height: 65.5px;
+}
+#house17 .wall .window:nth-child(7) {
+  --blind: 9px;
+}
+#house17 .wall .window:nth-child(9) {
+  --blind: 28.5px;
 }
 #house17 .wall .sign {
   font-family: "Times New Roman", Times, serif;
@@ -4853,9 +5099,9 @@ body {
   top: -29px;
   width: 43px;
   height: 21px;
-  background-color: rgb(18, 19, 21);
+  background-color: rgb(92, 116, 138);
   border: 4px solid rgb(44, 52, 59);
-  background-image: radial-gradient(circle at center, rgb(18, 19, 21) 0, rgb(18, 19, 21) 20%, rgb(44, 52, 59) 20%, rgb(44, 52, 59) 24%, transparent 24%, transparent), linear-gradient(to bottom, transparent 0, transparent 48%, rgb(44, 52, 59) 48%, rgb(44, 52, 59) 52%, transparent 52%, transparent), linear-gradient(to right, transparent 0, transparent 49%, rgb(44, 52, 59) 49%, rgb(44, 52, 59) 51%, transparent 51%, transparent);
+  background-image: radial-gradient(circle at center, rgb(92, 116, 138) 0, rgb(92, 116, 138) 20%, rgb(44, 52, 59) 20%, rgb(44, 52, 59) 24%, transparent 24%, transparent), linear-gradient(to bottom, transparent 0, transparent 48%, rgb(44, 52, 59) 48%, rgb(44, 52, 59) 52%, transparent 52%, transparent), linear-gradient(to right, transparent 0, transparent 49%, rgb(44, 52, 59) 49%, rgb(44, 52, 59) 51%, transparent 51%, transparent);
 }
 #house17 .wall .door {
   z-index: 1;
@@ -4935,7 +5181,7 @@ body {
   width: 11.5px;
   height: 12.5px;
   border: 1.5px solid rgb(61.4291262136, 72.5980582524, 82.3708737864);
-  background-color: rgb(122, 138, 148);
+  background-color: rgb(162.5821428571, 188.7535714286, 210.0178571429);
   transform-origin: right center;
   transform: perspective(80px) rotateY(48deg);
 }
@@ -5040,40 +5286,353 @@ body {
 #house17 .wall .drainpipe.right {
   left: 385.5px;
 }
-#house17 .wall .bunting {
-  z-index: 1;
-  top: 168.5px;
-  left: 260px;
-  width: 127px;
-  height: 0.5px;
-  background-color: rgb(60, 50, 40);
-  transform-origin: left top;
-  transform: rotate(3deg);
+#house17 .wall .street-lamp {
+  z-index: 2;
+  top: 214px;
+  left: 62.5px;
+  width: 20px;
+  height: 180.5px;
+  background-image: linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40)), linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40)), linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40));
+  background-size: 2.5px 145px, 5.5px 2.5px, 5.5px 37px;
+  background-position: 50% 100%, 50% 45px, 50% 100%;
+  background-repeat: no-repeat;
 }
-#house17 .wall .bunting .flag {
+#house17 .wall .street-lamp::before {
   top: 0;
-  width: 12px;
-  height: 9px;
+  left: 0;
+  width: 20px;
+  height: 21px;
+  background-image: linear-gradient(to right, rgb(54.6411214953, 87.9588785047, 75.9644859813), rgb(97.6336448598, 157.1663551402, 135.7345794393) 45%, rgb(50.7327102804, 81.6672897196, 70.5308411215));
+  clip-path: polygon(46% 0, 54% 0, 57% 6%, 53% 12%, 54% 26%, 64% 34%, 60% 42%, 63% 62%, 84% 78%, 100% 92%, 94% 100%, 6% 100%, 0 92%, 16% 78%, 37% 62%, 40% 42%, 36% 34%, 46% 26%, 47% 12%, 43% 6%);
+}
+#house17 .wall .street-lamp::after {
+  top: 21px;
+  left: 1.5px;
+  width: 17px;
+  height: 16px;
+  background-image: linear-gradient(to bottom, transparent 90%, rgb(36, 38, 42) 90%), linear-gradient(to right, rgb(36, 38, 42) 14%, transparent 22%, transparent 78%, rgb(36, 38, 42) 86%), radial-gradient(ellipse at 50% 40%, rgb(248, 226, 178), rgb(196, 186, 168) 70%);
+  clip-path: polygon(0 0, 100% 0, 80% 100%, 20% 100%);
+}
+#house17 .bunting {
+  z-index: 4;
+  top: 507px;
+  left: 260px;
+}
+#house17 .bunting::before {
+  top: -2px;
+  left: -2px;
+  width: 3px;
+  height: 4px;
+  border-radius: 1px;
+  background-color: rgb(40, 38, 40);
+}
+#house17 .bunting::after {
+  top: -32px;
+  left: 0;
+  width: 146px;
+  height: 41px;
+  background-color: rgb(70, 58, 46);
+  clip-path: polygon(0px 32px, 9.125px 31.875px, 18.25px 31.5px, 27.375px 30.875px, 36.5px 30px, 45.625px 28.875px, 54.75px 27.5px, 63.875px 25.875px, 73px 24px, 82.125px 21.875px, 91.25px 19.5px, 100.375px 16.875px, 109.5px 14px, 118.625px 10.875px, 127.75px 7.5px, 136.875px 3.875px, 146px 0px, 146px 1px, 136.875px 4.875px, 127.75px 8.5px, 118.625px 11.875px, 109.5px 15px, 100.375px 17.875px, 91.25px 20.5px, 82.125px 22.875px, 73px 25px, 63.875px 26.875px, 54.75px 28.5px, 45.625px 29.875px, 36.5px 31px, 27.375px 31.875px, 18.25px 32.5px, 9.125px 32.875px, 0px 33px);
+}
+#house17 .bunting .flag {
+  width: 18px;
+  height: 16.5px;
   clip-path: polygon(0 0, 100% 0, 50% 100%);
   background-image: linear-gradient(to bottom, rgb(208, 50, 54) 17%, rgb(230, 126, 50) 17%, rgb(230, 126, 50) 33%, rgb(238, 206, 74) 33%, rgb(238, 206, 74) 50%, rgb(62, 140, 82) 50%, rgb(62, 140, 82) 67%, rgb(52, 92, 168) 67%, rgb(52, 92, 168) 83%, rgb(112, 62, 140) 83%);
 }
-#house17 .wall .bunting .flag:nth-child(1) {
+#house17 .bunting .flag:nth-child(1) {
+  top: -0.22231112px;
+  left: 3.1691px;
+  --tilt: -2.0910848deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.91s ease-in-out -0.45s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house17 .bunting .flag:nth-child(1) {
+    animation: none;
+  }
+}
+#house17 .bunting .flag:nth-child(2) {
+  top: -2.00080008px;
+  left: 27.5073px;
+  --tilt: -6.2732544deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.57s ease-in-out -0.9s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house17 .bunting .flag:nth-child(2) {
+    animation: none;
+  }
+}
+#house17 .bunting .flag:nth-child(3) {
+  top: -5.557778px;
+  left: 51.8455px;
+  --tilt: -10.455424deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 3.08s ease-in-out -1.35s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house17 .bunting .flag:nth-child(3) {
+    animation: none;
+  }
+}
+#house17 .bunting .flag:nth-child(4) {
+  top: -10.89324488px;
+  left: 76.1837px;
+  --tilt: -14.6375936deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.74s ease-in-out -1.8s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house17 .bunting .flag:nth-child(4) {
+    animation: none;
+  }
+}
+#house17 .bunting .flag:nth-child(5) {
+  top: -18.00720072px;
+  left: 100.5219px;
+  --tilt: -18.8197632deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.4s ease-in-out -2.25s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house17 .bunting .flag:nth-child(5) {
+    animation: none;
+  }
+}
+#house17 .bunting .flag:nth-child(6) {
+  top: -26.89964552px;
+  left: 124.8601px;
+  --tilt: -23.0019328deg;
+  --lean: 0deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.91s ease-in-out -2.7s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house17 .bunting .flag:nth-child(6) {
+    animation: none;
+  }
+}
+#house17 .pole {
+  top: 534px;
+  left: 404px;
+  z-index: 2;
+  width: 4px;
+  height: 213px;
+  background-image: linear-gradient(to right, rgb(206, 210, 214), rgb(250, 250, 248) 40%, rgb(160, 166, 174));
+}
+#house17 .pole::before {
+  top: -4.5px;
+  left: -0.5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-image: radial-gradient(circle at 35% 35%, rgb(244, 214, 130), rgb(176, 130, 48));
+}
+#house17 .pole::after {
+  bottom: 0;
+  left: -2px;
+  width: 8px;
+  height: 6px;
+  border-radius: 1.5px 1.5px 0 0;
+  background-image: linear-gradient(to right, rgb(70, 74, 80), rgb(128, 132, 138) 40%, rgb(52, 56, 62));
+  box-shadow: 0 1px 1.5px rgba(10, 12, 16, 0.5);
+}
+#house17 .pole {
+  z-index: 4;
+  transform: scale(1.3);
+  transform-origin: bottom;
+}
+#house17 .bush {
+  z-index: 1;
+  top: 613px;
+  left: 388px;
+  width: 39px;
+  height: 96px;
+}
+#house17 .bush::before {
+  top: 7px;
+  bottom: 0;
   left: 6px;
+  right: 6px;
+  border-radius: 50% 50% 0 0/45% 45% 0 0;
+  background-color: rgb(38, 56, 40);
 }
-#house17 .wall .bunting .flag:nth-child(2) {
-  left: 26.5px;
+#house17 .bush::after {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(ellipse 4px 3px at 47.4534% 4%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 48.647376% 5.368%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 58.5764784% 6.736%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 53.0147664% 8.104%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 38.8910016% 9.472%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 63.320472% 10.84%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 62.2048608% 12.208%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 42.7085424% 13.576%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 57.601512% 14.944%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 32.1828768% 16.312%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 68.51952% 17.68%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 39.3150816% 19.048%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 52.2126144% 20.416%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 72.9333648% 21.784%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 61.8580224% 23.152%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 30.391992% 24.52%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 49.9972176% 25.888%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 21.312% 27.256%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 79.5460896% 28.624%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 58.2914016% 29.992%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 32.93676% 31.36%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 20.7778896% 32.728%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 40.9954176% 34.096%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 43.8386832% 35.464%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 46.839024% 36.832%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 69.41268% 38.2%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 56.6255088% 39.568%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 26.2444608% 40.936%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 77.6298% 42.304%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 74.1756% 43.672%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 36.1794% 45.04%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 63.813% 46.408%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 18.9084% 47.776%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 81.084% 49.144%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 32.7252% 50.512%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 53.4504% 51.88%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 84.5382% 53.248%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 67.2672% 54.616%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 22.3626% 55.984%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 49.9962% 57.352%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 12% 58.72%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 87.9924% 60.088%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 60.3588% 61.456%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 29.271% 62.824%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 15.4542% 64.192%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 39.6336% 65.56%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 43.0878% 66.928%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 46.542% 68.296%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 70.7214% 69.664%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 56.9046% 71.032%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 25.8168% 72.4%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 77.6298% 73.768%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 74.1756% 75.136%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 36.1794% 76.504%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 63.813% 77.872%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 18.9084% 79.24%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 81.084% 80.608%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 32.7252% 81.976%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 53.4504% 83.344%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 84.5382% 84.712%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 67.2672% 86.08%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 22.3626% 87.448%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 49.9962% 88.816%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 12% 90.184%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 87.9924% 91.552%, rgb(40, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 60.3588% 92.92%, rgb(96, 118, 72) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 29.271% 94.288%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 15.4542% 95.656%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 39.6336% 97.024%, rgb(72, 98, 60) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 43.0878% 98.392%, rgb(96, 118, 72) 82%, transparent 92%);
 }
-#house17 .wall .bunting .flag:nth-child(3) {
-  left: 47px;
+#house17 .bush.right {
+  top: 646px;
+  left: 416px;
+  width: 36px;
+  height: 63px;
 }
-#house17 .wall .bunting .flag:nth-child(4) {
-  left: 67.5px;
+#house17 .bush.right::before {
+  top: 7px;
+  bottom: 0;
+  left: 6px;
+  right: 6px;
+  border-radius: 50% 50% 0 0/45% 45% 0 0;
+  background-color: rgb(44, 64, 42);
 }
-#house17 .wall .bunting .flag:nth-child(5) {
-  left: 88px;
+#house17 .bush.right::after {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(ellipse 4px 3px at 47.4534% 4%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 48.6063547826% 6.0817391304%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 59.068101913% 8.1634782609%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 53.260488% 10.2452173913%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 37.7434893913% 12.3269565217%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 64.9592921739% 14.4086956522%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 63.9255881739% 16.4904347826%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 41.5608949565% 18.572173913%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 58.9123878261% 20.6539130435%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 28.8634038261% 22.7356521739%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 72.2069217391% 24.8173913043%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 37.060898087% 26.8991304348%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 52.7037871304% 28.9808695652%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 78.2596768696% 31.0626086957%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 64.7257210435% 33.1443478261%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 25.4741791304% 35.2260869565%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 49.9964963478% 37.307826087%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 13.6486956522% 39.3895652174%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 87.6585537391% 41.4713043478%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 60.3588% 43.5530434783%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 29.271% 45.6347826087%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 15.4542% 47.7165217391%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 39.6336% 49.7982608696%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 43.0878% 51.88%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 46.542% 53.9617391304%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 70.7214% 56.0434782609%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 56.9046% 58.1252173913%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 25.8168% 60.2069565217%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 77.6298% 62.2886956522%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 74.1756% 64.3704347826%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 36.1794% 66.452173913%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 63.813% 68.5339130435%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 18.9084% 70.6156521739%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 81.084% 72.6973913043%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 32.7252% 74.7791304348%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 53.4504% 76.8608695652%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 84.5382% 78.9426086957%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 67.2672% 81.0243478261%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 22.3626% 83.1060869565%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 49.9962% 85.187826087%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 12% 87.2695652174%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 87.9924% 89.3513043478%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 60.3588% 91.4330434783%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 29.271% 93.5147826087%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 15.4542% 95.5965217391%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 39.6336% 97.6782608696%, rgb(84, 108, 64) 82%, transparent 92%);
 }
-#house17 .wall .bunting .flag:nth-child(6) {
-  left: 108.5px;
+
+.terrace {
+  z-index: 3;
+  top: 591px;
+  width: 125px;
+  height: 135px;
+}
+#house1 .terrace.t1 {
+  left: 60px;
+}
+#house1 .terrace.t2 {
+  left: 220px;
+}
+#house3 .terrace.t1 {
+  left: 117.5px;
+}
+#house3 .terrace.t2 {
+  left: 275.5px;
+}
+#house5 .terrace.t1 {
+  left: 61px;
+}
+#house5 .terrace.t2 {
+  left: 187.5px;
+}
+#house7 .terrace.t1 {
+  left: 7px;
+}
+#house9 .terrace.t1 {
+  left: 39px;
+}
+#house9 .terrace.t2 {
+  left: 162.5px;
+}
+#house11 .terrace.t1 {
+  left: 24.5px;
+}
+#house11 .terrace.t2 {
+  left: 153.5px;
+}
+#house13 .terrace.t1 {
+  left: -10px;
+}
+#house13 .terrace.t2 {
+  left: 123px;
+}
+#house15 .terrace.t1 {
+  left: 2.5px;
+}
+#house15 .terrace.t2 {
+  left: 132.5px;
+}
+#house17 .terrace.t1 {
+  left: 77.5px;
+}
+#house17 .terrace.t2 {
+  left: 252.5px;
+}
+#house17 .terrace.t3 {
+  left: 412px;
+}
+.terrace .parasol {
+  top: 0;
+  left: 0;
+  width: 125px;
+  height: 135px;
+  background-image: linear-gradient(to right, rgb(150, 140, 124), rgb(206, 198, 182) 40%, rgb(122, 112, 98)), linear-gradient(to bottom, rgb(112, 114, 116), rgb(66, 68, 72));
+  background-size: 3.5px 100px, 25px 4.5px;
+  background-position: 50% 30px, 50% 100%;
+  background-repeat: no-repeat;
+}
+.terrace .parasol::before {
+  top: 0;
+  left: 0;
+  width: 125px;
+  height: 42px;
+  background-image: linear-gradient(to bottom, transparent 31px, rgba(110, 104, 92, 0.4) 31px, rgba(110, 104, 92, 0.12) 32.5px, rgba(110, 104, 92, 0.24)), conic-gradient(from 90deg at 50% 1px, rgb(213.497826087, 206.1739130435, 184.202173913) 40deg, rgb(192.7652173913, 181.7826086957, 148.8347826087) 40deg 41deg, rgb(238, 235, 226) 42deg 138deg, rgb(192.7652173913, 181.7826086957, 148.8347826087) 139deg 140deg, rgb(224.8065217391, 219.4782608696, 203.4934782609) 140deg);
+  clip-path: polygon(evenodd, 58.5px 1.5px, 62.5px 0px, 66.5px 1.5px, 95px 15px, 125px 31px, 124.5px 40px, 111px 41.5px, 98px 40px, 96.5px 40px, 62.5px 42px, 28.5px 40px, 27px 40px, 14px 41.5px, 0.5px 40px, 0px 31px, 30px 15px);
+}
+.terrace .parasol.closed::before {
+  left: 54.5px;
+  width: 16px;
+  height: 88px;
+  background-image: linear-gradient(to bottom, transparent 59px, rgb(173.9173913043, 159.6086956522, 116.6826086957) 59px, rgb(173.9173913043, 159.6086956522, 116.6826086957) 61.5px, transparent 61.5px), linear-gradient(to right, rgb(211.6130434783, 203.9565217391, 180.9869565217), rgb(238, 235, 226) 22%, rgb(215.3826086957, 208.3913043478, 187.4173913043) 38%, rgb(238, 235, 226) 42%, rgb(232.3456521739, 228.347826087, 216.3543478261) 62%, rgb(204.0739130435, 195.0869565217, 168.1260869565) 66%, rgb(226.6913043478, 221.6956521739, 206.7086956522) 72%, rgb(192.7652173913, 181.7826086957, 148.8347826087));
+  clip-path: polygon(evenodd, 6.5px 1px, 8px 0px, 9.5px 1px, 12.5px 30px, 13px 59px, 16px 86px, 12.5px 88px, 10px 85px, 7px 88px, 4px 85px, 0px 86.5px, 3px 59px, 3.5px 30px);
+}
+.terrace .table {
+  top: 95px;
+  left: 45px;
+  width: 35px;
+  height: 41px;
+  background-image: linear-gradient(to bottom, rgb(132, 94, 66), rgb(78, 52, 38)), linear-gradient(to right, rgb(52, 54, 58), rgb(112, 114, 118) 40%, rgb(40, 42, 46)), linear-gradient(to bottom, rgb(88, 90, 94), rgb(40, 42, 46));
+  background-size: 100% 3px, 3px 35px, 19px 2.5px;
+  background-position: 0 0, 50% 3px, 50% 100%;
+  background-repeat: no-repeat;
+}
+.terrace .chair {
+  top: 88px;
+  left: 9px;
+  width: 31px;
+  height: 46px;
+  background-image: linear-gradient(to bottom, rgb(242, 236, 220), rgb(208, 198, 176)), linear-gradient(to bottom, rgb(213.809375, 183.546875, 134.790625), rgb(176.06875, 131.74375, 60.33125)), linear-gradient(to bottom, rgb(206, 170, 112), rgb(160.875, 120.375, 55.125));
+  background-size: 21px 4.5px, 24px 2.5px, 21px 1.5px;
+  background-position: 5px 22.5px, 4px 27px, 4px 37px;
+  background-repeat: no-repeat;
+}
+.terrace .chair::before {
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 46px;
+  background-image: repeating-linear-gradient(to bottom, rgb(213.809375, 183.546875, 134.790625) 0, rgb(206, 170, 112) 1.5px, rgb(168.471875, 126.059375, 57.728125) 2.5px);
+  clip-path: polygon(evenodd, 0px 1px, 1.5px 0px, 3.5px 1px, 7.5px 27px, 6px 30px, 3.5px 46px, 1px 46px, 4px 28px);
+}
+.terrace .chair::after {
+  top: 12px;
+  left: 3.5px;
+  width: 23px;
+  height: 32px;
+  border: 2.25px solid rgb(206, 170, 112);
+  border-left: 0;
+  border-bottom: 0;
+  border-top-right-radius: 8px;
+  border-right-color: rgb(195.5875, 151.9375, 81.6125);
+}
+.terrace .chair.right {
+  left: 85px;
+  transform: scaleX(-1);
+}
+.terrace .pigeon {
+  top: 4.5px;
+  left: 79px;
+  width: 15px;
+  height: 13px;
+  background-image: linear-gradient(to right, rgb(84, 134, 122) 26%, rgb(172, 178, 190) 42%, rgb(140, 146, 160) 70%, rgb(62, 66, 78));
+  clip-path: polygon(evenodd, 0px 3.5px, 1.5px 2.5px, 2px 1px, 3.5px 0px, 5px 1px, 5.5px 3.5px, 8.5px 4.5px, 12px 6.5px, 15px 9px, 14.5px 10px, 11px 9.5px, 8.5px 10.5px, 8.5px 12.5px, 9.5px 13px, 7px 13px, 7.5px 10.5px, 6px 10.5px, 6px 12.5px, 6.5px 13px, 4.5px 13px, 5px 10px, 3px 8.5px, 2.5px 5.5px, 2px 3.5px);
 }
 
 .quay {
@@ -5101,7 +5660,59 @@ body {
   background-image: linear-gradient(to bottom, rgb(153.9, 157.6444444444, 150.1555555556) 0, rgb(123.3, 127.8666666667, 118.7333333333) 3px, rgb(87.6, 90.8444444444, 84.3555555556) 16px, transparent 16px, transparent 25px, rgb(128.4, 133.0888888889, 123.7111111111) 25px, rgb(92.7, 96.1333333333, 89.2666666667) 39px, rgba(26, 28, 30, 0.6) 39px, transparent 46px, transparent 118px, rgb(118.2, 122.5777777778, 113.8222222222) 118px, rgb(67.2, 69.6888888889, 64.7111111111) 140px, rgb(6, 9, 12) 140px);
 }
 
+.bollard {
+  position: absolute;
+  z-index: 2;
+  top: -17px;
+  left: 280px;
+  width: 17px;
+  height: 20px;
+  background-image: linear-gradient(to right, rgb(34, 36, 42), rgb(104, 108, 116) 35%, rgb(28, 30, 34));
+  clip-path: polygon(evenodd, 1.5px 0px, 15.5px 0px, 17px 2px, 17px 5px, 15px 7px, 13px 8px, 13px 16px, 16px 18px, 16px 20px, 1px 20px, 1px 18px, 4px 16px, 4px 8px, 2px 7px, 0px 5px, 0px 2px);
+}
+.bollard:nth-child(2) {
+  left: 1265px;
+}
+.bollard:nth-child(3) {
+  left: 2145px;
+}
+.bollard:nth-child(4) {
+  left: 3080px;
+}
+
+.ladder {
+  position: absolute;
+  z-index: 1;
+  top: 3px;
+  left: 956.5px;
+  width: 24px;
+  height: 147px;
+  background-image: linear-gradient(to right, rgb(150, 156, 158) 2.5px, rgb(74.4306930693, 79.0346534653, 80.5693069307) 3.5px, transparent 3.5px, transparent 20.5px, rgb(150, 156, 158) 20.5px, rgb(74.4306930693, 79.0346534653, 80.5693069307) 24px), repeating-linear-gradient(to bottom, transparent 0, transparent 13px, rgb(171.2079207921, 175.996039604, 177.5920792079) 13px, rgb(86.6757425743, 92.0371287129, 93.8242574257) 15.5px);
+  filter: drop-shadow(1.5px 1.5px 1px rgba(10, 12, 16, 0.6));
+}
+.ladder.right {
+  left: 2692.5px;
+}
+
+.lifebuoy {
+  position: absolute;
+  z-index: 1;
+  top: 59px;
+  left: 1508.5px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-image: radial-gradient(circle closest-side, rgba(30, 10, 10, 0.4) 60%, rgba(255, 255, 255, 0.25) 78%, rgba(30, 10, 10, 0.35) 100%), repeating-conic-gradient(from 32deg, rgb(206, 54, 44) 0 64deg, rgb(238, 236, 228) 64deg 90deg);
+  mask-image: radial-gradient(circle closest-side, transparent 58%, black 61%);
+  filter: drop-shadow(1px 2px 1.5px rgba(10, 12, 16, 0.6));
+}
+.lifebuoy.right {
+  left: 3120.5px;
+}
+
 .canal {
+  container-type: inline-size;
+  isolation: isolate;
   position: relative;
   overflow: hidden;
   flex: 1 0 auto;
@@ -5147,6 +5758,202 @@ body {
   }
   to {
     transform: translateX(17.5px);
+  }
+}
+.swan,
+.duck {
+  position: absolute;
+  left: 0;
+  translate: var(--start) 0;
+  animation: swim linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .swan,
+  .duck {
+    animation: none;
+  }
+}
+.swan::before, .swan::after,
+.duck::before,
+.duck::after {
+  position: absolute;
+  content: "";
+}
+.swan::before,
+.duck::before {
+  animation: bob 2.6s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .swan::before,
+  .duck::before {
+    animation: none;
+  }
+}
+.swan::after,
+.duck::after {
+  bottom: -2.5px;
+  left: 4%;
+  width: 92%;
+  height: 4.5px;
+  border-radius: 50%;
+  background-image: radial-gradient(ellipse, rgba(176, 202, 216, 0.55), transparent 70%);
+}
+
+.swan {
+  z-index: 238;
+  top: 75px;
+  --start: 31cqw;
+  animation-duration: 460s;
+  animation-delay: -317.4s;
+  width: 60px;
+  height: 44px;
+}
+.swan::before {
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 43px;
+  background-image: linear-gradient(rgb(224, 122, 44), rgb(224, 122, 44)), linear-gradient(to bottom, rgb(252, 252, 250) 45%, rgb(196, 208, 220));
+  background-size: 5px 12px, auto;
+  background-repeat: no-repeat;
+  clip-path: polygon(evenodd, 0px 8.5px, 4.5px 5px, 7px 1.5px, 10.5px 0px, 14.5px 1px, 17px 4.5px, 17px 9px, 14.5px 15px, 12.5px 20px, 12.5px 24.5px, 15px 26px, 21px 21.5px, 29px 18px, 38px 17px, 47px 19px, 60px 17px, 56px 25px, 56.5px 30px, 53px 37px, 46px 42px, 35px 43px, 20px 42.5px, 11px 39px, 6.5px 33px, 6px 26px, 8px 19px, 11px 13px, 12px 9px, 10.5px 6.5px, 7px 7.5px);
+}
+
+.duck {
+  width: 31px;
+  height: 20px;
+  scale: calc(var(--size) * var(--flip, 1)) var(--size);
+}
+.duck.d1 {
+  z-index: 236;
+  top: 98px;
+  --size: 1.0352;
+  --start: 14cqw;
+  animation-duration: 185s;
+  animation-delay: -159.1s;
+}
+.duck.d1::before {
+  animation-duration: 1.9s;
+}
+.duck.d2 {
+  z-index: 252;
+  top: 106px;
+  --size: 1.0544;
+  --start: 17cqw;
+  animation-duration: 205s;
+  animation-delay: -170.15s;
+}
+.duck.d2::before {
+  animation-duration: 2.3s;
+}
+.duck.d3 {
+  z-index: 332;
+  top: 146px;
+  --size: 1.1504;
+  --start: 30cqw;
+  animation-duration: 160s;
+  --flip: -1;
+  animation-direction: reverse;
+  animation-delay: -48s;
+}
+.duck.d3::before {
+  animation-duration: 1.7s;
+}
+.duck.d4 {
+  z-index: 168;
+  top: 64px;
+  --size: 0.9536;
+  --start: 6cqw;
+  animation-duration: 320s;
+  --flip: -1;
+  animation-direction: reverse;
+  animation-delay: -19.2s;
+}
+.duck.d4::before {
+  animation-duration: 2.1s;
+}
+.duck.d5 {
+  z-index: 296;
+  top: 128px;
+  --size: 1.1072;
+  --start: 46cqw;
+  animation-duration: 240s;
+  animation-delay: -129.6s;
+}
+.duck.d5::before {
+  animation-duration: 1.5s;
+}
+.duck.d6 {
+  z-index: 212;
+  top: 86px;
+  --size: 1.0064;
+  --start: 55cqw;
+  animation-duration: 280s;
+  --flip: -1;
+  animation-direction: reverse;
+  animation-delay: -154s;
+}
+.duck.d6::before {
+  animation-duration: 1.9s;
+}
+.duck.d7 {
+  z-index: 370;
+  top: 165px;
+  --size: 1.196;
+  --start: 72cqw;
+  animation-duration: 140s;
+  animation-delay: -39.2s;
+}
+.duck.d7::before {
+  animation-duration: 2.3s;
+}
+.duck.d8 {
+  z-index: 276;
+  top: 118px;
+  --size: 1.0832;
+  --start: 86cqw;
+  animation-duration: 380s;
+  --flip: -1;
+  animation-direction: reverse;
+  animation-delay: -326.8s;
+}
+.duck.d8::before {
+  animation-duration: 1.7s;
+}
+.duck::after {
+  left: 0;
+  width: 170%;
+  background-image: radial-gradient(ellipse at 30%, rgba(176, 202, 216, 0.55), transparent 70%);
+}
+.duck::before {
+  top: 0;
+  left: 0;
+  width: 31px;
+  height: 19.5px;
+  background-image: linear-gradient(rgb(222, 184, 62), rgb(222, 184, 62)), linear-gradient(rgb(34, 98, 74), rgb(24, 74, 62)), linear-gradient(rgb(236, 238, 234), rgb(236, 238, 234)), linear-gradient(to right, rgb(112, 70, 50) 32%, rgb(168, 166, 160) 44%, rgb(142, 140, 136) 80%, rgb(44, 44, 50) 88%);
+  background-size: 3.5px 7px, 13px 8px, 13px 9px, auto;
+  background-repeat: no-repeat;
+  clip-path: polygon(evenodd, 0px 5px, 3.5px 3px, 5.5px 0.5px, 8.5px 0px, 11px 2px, 11.5px 5.5px, 10.5px 9px, 14px 9.5px, 21px 8.5px, 27px 9px, 31px 6.5px, 30px 12px, 27px 16.5px, 21px 19.5px, 10px 19.5px, 5px 16.5px, 4px 12.5px, 6px 8.5px, 4.5px 6px);
+}
+.duck.brown::before {
+  background-image: linear-gradient(rgb(196, 122, 58), rgb(196, 122, 58)), repeating-linear-gradient(115deg, rgb(146, 116, 86) 0, rgb(122, 94, 68) 2px, rgb(146, 116, 86) 3.5px);
+  background-size: 3.5px 7px, auto;
+}
+
+@keyframes bob {
+  from {
+    translate: 0 -1px;
+  }
+  to {
+    translate: 0 1px;
+  }
+}
+@keyframes swim {
+  from {
+    translate: calc(100cqw + 35px) 0;
+  }
+  to {
+    translate: -70px 0;
   }
 }
 .debug-photo {

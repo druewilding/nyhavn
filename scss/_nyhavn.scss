@@ -29,7 +29,35 @@ body {
   margin: 0;
   padding: $pagePadding $pagePadding 0;
 
-  background-image: linear-gradient(
+  // Cobbles: rows of stones that get bigger towards us, each row starting somewhere else
+  $cobbles: ();
+  $sizes: ();
+  $positions: ();
+  @each $top, $height, $width, $start in (1434px, 8px, 17px, 3px), (1442px, 10px, 21px, 12px),
+    (1452px, 12px, 25px, 5px), (1464px, 15px, 30px, 17px), (1479px, 18px, 36px, 8px), (1497px, 21px, 43px, 26px)
+  {
+    $cobbles: append(
+      $cobbles,
+      linear-gradient(to right, rgba(14, 16, 20, 0.34) 2px * $zoom, transparent 2px * $zoom),
+      comma
+    );
+    $sizes: append($sizes, ($width * $zoom) ($height * $zoom), comma);
+    $positions: append($positions, ($start * $zoom) ($top * $zoom), comma);
+    $cobbles: append(
+      $cobbles,
+      linear-gradient(
+        to bottom,
+        rgba(214, 220, 226, 0.1) 2px * $zoom,
+        transparent 2px * $zoom,
+        transparent calc(100% - #{2px * $zoom}),
+        rgba(14, 16, 20, 0.34) 0
+      ),
+      comma
+    );
+    $sizes: append($sizes, 100% ($height * $zoom), comma);
+    $positions: append($positions, 0 ($top * $zoom), comma);
+  }
+  $street: linear-gradient(
     to bottom,
     rgb(89, 152, 254),
     rgb(135, 205, 246) 1426px * $zoom,
@@ -37,6 +65,11 @@ body {
     rgb(69, 75, 81) 1456px * $zoom,
     rgb(89, 95, 101) 1504px * $zoom
   );
+  background-image: $cobbles, $street;
+  background-size: $sizes, auto;
+  background-position:
+    $positions,
+    0 0;
   background-repeat: repeat-x;
 }
 

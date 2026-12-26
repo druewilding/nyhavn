@@ -7,7 +7,6 @@ $house13chimney: rgb(98, 104, 106);
 $house13green: rgb(34, 62, 58);
 $house13inside: rgb(18, 22, 29);
 $house13copper: rgb(82, 132, 114);
-$house13skyglass: rgb(166, 177, 187);
 
 #house13 {
   width: $house13width * $zoom;
@@ -119,7 +118,7 @@ $house13skyglass: rgb(166, 177, 187);
       box-shadow:
         0 0 0 1px * $zoom darken($house13white, 30%),
         0 0 0 4px * $zoom rgb(48, 40, 44);
-      background-color: rgb(124, 153, 178);
+      background-color: $glassHigh;
       background-image:
         linear-gradient(to right, transparent 43%, $house13white 43%, $house13white 57%, transparent 57%),
         linear-gradient(to bottom, transparent 49%, $house13white 49%, $house13white 53%, transparent 53%);
@@ -348,18 +347,18 @@ $house13skyglass: rgb(166, 177, 187);
         left: 461px * $zoom;
       }
 
-      // Top row, reflecting the clouds
+      // Top row
       &:nth-child(-n + 4) {
         top: 2px * $zoom;
         height: 104px * $zoom;
-        background-color: $house13skyglass;
+        background-color: $glassHigh;
       }
 
-      // Second row, reflecting the blue sky
+      // Second row
       &:nth-child(n + 5):nth-child(-n + 8) {
         top: 205px * $zoom;
         height: 110px * $zoom;
-        background-color: rgb(116, 153, 188);
+        background-color: $glassHigh;
 
         // Sills
         &::after {
@@ -375,7 +374,7 @@ $house13skyglass: rgb(166, 177, 187);
       &:nth-child(n + 9):nth-child(-n + 12) {
         top: 410px * $zoom;
         height: 116px * $zoom;
-        background-color: rgb(98, 112, 115);
+        background-color: $glassMiddle;
       }
 
       // The slanted joints above the second and third rows
@@ -399,7 +398,7 @@ $house13skyglass: rgb(166, 177, 187);
         width: 78px * $zoom;
         height: 122px * $zoom;
         margin-left: -2px * $zoom;
-        background-color: rgb(60, 67, 70);
+        background-color: $glassLow;
       }
 
       // Smaller window above the front door
@@ -439,7 +438,7 @@ $house13skyglass: rgb(166, 177, 187);
       width: 28px * $zoom;
       height: 62px * $zoom;
       border: 5px * $zoom solid $house13white;
-      background-color: rgb(74, 86, 90);
+      background-color: lighten($glassMiddle, 6%);
       background-image: linear-gradient(
         to bottom,
         transparent 48%,
@@ -599,11 +598,11 @@ $house13skyglass: rgb(166, 177, 187);
         rgb(58, 63, 72) 34%,
         rgb(92, 98, 104) 34%,
         rgb(92, 98, 104) 36%,
-        $house13inside 36%,
-        $house13inside 60%,
+        $glassStreet 36%,
+        $glassStreet 60%,
         rgb(54, 60, 66) 60%,
         rgb(54, 60, 66) 63%,
-        $house13inside 63%
+        $glassStreet 63%
       );
 
       &.right {
