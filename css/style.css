@@ -5888,6 +5888,16 @@ body {
   background-image: linear-gradient(to bottom, transparent 59px, rgb(173.9173913043, 159.6086956522, 116.6826086957) 59px, rgb(173.9173913043, 159.6086956522, 116.6826086957) 61.5px, transparent 61.5px), linear-gradient(to right, rgb(211.6130434783, 203.9565217391, 180.9869565217), rgb(238, 235, 226) 22%, rgb(215.3826086957, 208.3913043478, 187.4173913043) 38%, rgb(238, 235, 226) 42%, rgb(232.3456521739, 228.347826087, 216.3543478261) 62%, rgb(204.0739130435, 195.0869565217, 168.1260869565) 66%, rgb(226.6913043478, 221.6956521739, 206.7086956522) 72%, rgb(192.7652173913, 181.7826086957, 148.8347826087));
   clip-path: polygon(evenodd, 6.5px 1px, 8px 0px, 9.5px 1px, 12.5px 30px, 13px 59px, 16px 86px, 12.5px 88px, 10px 85px, 7px 88px, 4px 85px, 0px 86.5px, 3px 59px, 3.5px 30px);
 }
+.terrace .lights::after {
+  top: 40.5px;
+  left: 0;
+  width: 125px;
+  height: 18px;
+  background-image: radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%), linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%), radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%), linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%), radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%), linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%), radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%), linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%), radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%), linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%), radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%), linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%), radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%), linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%), radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%), linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%);
+  background-position: 5.5px 3.5px, 7.5px 0, 1.5px 0px, 20px 6.5px, 22px 0, 16px 3px, 34.5px 4px, 36.5px 0, 30.5px 0.5px, 48px 7px, 50px 0, 44px 3.5px, 72px 4.5px, 74px 0, 68px 1px, 85.5px 7px, 87.5px 0, 81.5px 3.5px, 100px 4px, 102px 0, 96px 0.5px, 114.5px 6px, 116.5px 0, 110.5px 2.5px;
+  background-size: 5px 6.5px, 1px 5px, 13px 13px, 5px 6.5px, 1px 8px, 13px 13px, 5px 6.5px, 1px 5.5px, 13px 13px, 5px 6.5px, 1px 8.5px, 13px 13px, 5px 6.5px, 1px 6px, 13px 13px, 5px 6.5px, 1px 8.5px, 13px 13px, 5px 6.5px, 1px 5.5px, 13px 13px, 5px 6.5px, 1px 7.5px, 13px 13px;
+  background-repeat: no-repeat;
+}
 .terrace .table {
   top: 95px;
   left: 45px;
@@ -5897,6 +5907,40 @@ body {
   background-size: 100% 3px, 3px 35px, 19px 2.5px;
   background-position: 0 0, 50% 3px, 50% 100%;
   background-repeat: no-repeat;
+}
+.terrace .flowers {
+  --petal: rgb(226, 110, 146);
+  --shade: rgb(190, 70, 112);
+  top: -15px;
+  left: 2px;
+  width: 12px;
+  height: 15px;
+}
+.terrace .flowers::before {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background-image: radial-gradient(circle 1.9px at 6px 2px, rgb(250, 224, 130) 22%, var(--petal) 32%, var(--shade) 84%, transparent), radial-gradient(circle 1.9px at 2.5px 4px, rgb(250, 224, 130) 22%, var(--petal) 32%, var(--shade) 84%, transparent), radial-gradient(circle 1.9px at 9.5px 4px, rgb(250, 224, 130) 22%, var(--petal) 32%, var(--shade) 84%, transparent), radial-gradient(circle 1.9px at 6px 5.5px, rgb(250, 224, 130) 22%, var(--petal) 32%, var(--shade) 84%, transparent), radial-gradient(circle 1.9px at 3.5px 7px, rgb(250, 224, 130) 22%, var(--petal) 32%, var(--shade) 84%, transparent), radial-gradient(circle 1.9px at 9px 7px, rgb(250, 224, 130) 22%, var(--petal) 32%, var(--shade) 84%, transparent), radial-gradient(ellipse at 50% 65%, rgb(72, 108, 58) 45%, rgb(52, 84, 46) 66%, transparent 70%);
+}
+.terrace .flowers::after {
+  top: 8px;
+  left: 1.5px;
+  width: 9px;
+  height: 7px;
+  background-image: linear-gradient(to bottom, transparent 28%, rgba(70, 24, 12, 0.35) 28%, transparent 44%), linear-gradient(to right, rgb(168, 88, 60), rgb(206, 122, 88) 40%, rgb(142, 70, 48));
+  clip-path: polygon(evenodd, 0px 0px, 9px 0px, 9px 2px, 8px 2px, 7px 7px, 2px 7px, 1px 2px, 0px 2px);
+}
+.terrace .flowers.right {
+  left: 21px;
+}
+.terrace .flowers.yellow {
+  --petal: rgb(246, 208, 84);
+  --shade: rgb(222, 164, 48);
+}
+.terrace .flowers.white {
+  --petal: rgb(248, 246, 240);
+  --shade: rgb(208, 210, 222);
 }
 .terrace .chair {
   top: 88px;
@@ -6259,6 +6303,177 @@ body {
   }
   to {
     translate: -70px 0;
+  }
+}
+.gull {
+  position: absolute;
+  left: 0;
+  width: 33px;
+  height: 30px;
+  translate: var(--start) 0;
+  scale: calc(var(--size) * var(--flip, 1)) var(--size);
+  animation: swim linear infinite, soar linear infinite;
+}
+.gull.g1 {
+  top: 59px;
+  --size: 1;
+  --start: 23cqw;
+  --flap: 9.6s;
+  --wait: -2.9s;
+  animation-duration: 130s, 23.9s;
+  animation-delay: -100.1s, -4.1s;
+}
+.gull.g2 {
+  top: 24px;
+  --size: 0.7;
+  --start: 41cqw;
+  --flap: 12.2s;
+  --wait: -5.8s;
+  animation-duration: 170s, 19.3s;
+  animation-delay: -100.3s, -8.2s;
+}
+.gull.g3 {
+  top: 95px;
+  --size: 0.85;
+  --start: 18cqw;
+  --flap: 8.3s;
+  --wait: -8.7s;
+  animation-duration: 150s, 26.2s;
+  --flip: -1;
+  animation-direction: reverse, normal;
+  animation-delay: -27s, -12.3s;
+}
+.gull.g4 {
+  top: 42px;
+  --size: 0.9;
+  --start: 62cqw;
+  --flap: 10.9s;
+  --wait: -11.6s;
+  animation-duration: 115s, 21.6s;
+  --flip: -1;
+  animation-direction: reverse, normal;
+  animation-delay: -71.3s, -16.4s;
+}
+.gull.g5 {
+  top: 75px;
+  --size: 0.7;
+  --start: 87cqw;
+  --flap: 7s;
+  --wait: -14.5s;
+  animation-duration: 190s, 17s;
+  animation-delay: -24.7s, -20.5s;
+}
+.gull .body,
+.gull .wing {
+  position: absolute;
+}
+.gull .body {
+  top: 17px;
+  left: 0;
+  width: 31px;
+  height: 8.5px;
+  background-image: radial-gradient(circle 0.65px at 5.5px 2.75px, rgb(30, 32, 38) 80%, transparent), linear-gradient(to right, rgb(236, 178, 62) 2.75px, transparent 2.75px), linear-gradient(to bottom, rgb(250, 251, 252) 50%, rgb(196, 206, 218));
+  clip-path: polygon(evenodd, 0px 4.5px, 2.5px 3px, 4px 1.5px, 6.5px 0.5px, 9.5px 1px, 12.5px 2px, 19px 2px, 24.5px 3.5px, 31px 3.5px, 30.5px 6px, 25px 6px, 19.5px 7.5px, 13px 8px, 7.5px 6.5px, 4.5px 5px, 2.5px 4.5px);
+}
+.gull .wing {
+  top: 0;
+  left: 10px;
+  width: 20px;
+  height: 20px;
+  background-image: linear-gradient(to bottom, rgb(38, 42, 50) 4.5px, rgb(168, 180, 194) 5.5px, rgb(197.9797297297, 205.8445945946, 215.0202702703) 75%, rgb(250, 251, 252));
+  clip-path: polygon(evenodd, 1px 20px, 2px 14px, 6px 7.5px, 12.5px 2.5px, 20px 0px, 16.5px 5.5px, 13px 12px, 10.5px 20px);
+  transform-origin: bottom;
+  transform: scaleY(0.75);
+  animation: flap var(--flap) ease-in-out var(--wait) infinite;
+}
+.gull .wing.far {
+  left: 6.5px;
+  filter: brightness(0.86);
+}
+@media (prefers-reduced-motion: reduce) {
+  .gull,
+  .gull .wing {
+    animation: none;
+  }
+}
+
+@keyframes soar {
+  0% {
+    transform: translateY(4.75px) rotate(-7.4deg);
+  }
+  5% {
+    transform: translateY(9.5px) rotate(-4.5deg);
+  }
+  10% {
+    transform: translateY(11.75px) rotate(-1.3deg);
+  }
+  15% {
+    transform: translateY(11.65px) rotate(1.2deg);
+  }
+  20% {
+    transform: translateY(10.15px) rotate(2.4deg);
+  }
+  25% {
+    transform: translateY(8.25px) rotate(2.2deg);
+  }
+  30% {
+    transform: translateY(6.9px) rotate(1.1deg);
+  }
+  35% {
+    transform: translateY(6.45px) rotate(0.1deg);
+  }
+  40% {
+    transform: translateY(6.5px) rotate(-0.1deg);
+  }
+  45% {
+    transform: translateY(6.25px) rotate(0.9deg);
+  }
+  50% {
+    transform: translateY(4.75px) rotate(3deg);
+  }
+  55% {
+    transform: translateY(1.45px) rotate(5.4deg);
+  }
+  60% {
+    transform: translateY(-3.55px) rotate(7.2deg);
+  }
+  65% {
+    transform: translateY(-9.35px) rotate(7.4deg);
+  }
+  70% {
+    transform: translateY(-14.6px) rotate(5.6deg);
+  }
+  75% {
+    transform: translateY(-17.75px) rotate(2.2deg);
+  }
+  80% {
+    transform: translateY(-17.85px) rotate(-2.1deg);
+  }
+  85% {
+    transform: translateY(-14.6px) rotate(-6deg);
+  }
+  90% {
+    transform: translateY(-8.8px) rotate(-8.5deg);
+  }
+  95% {
+    transform: translateY(-1.8px) rotate(-9deg);
+  }
+  100% {
+    transform: translateY(4.75px) rotate(-7.4deg);
+  }
+}
+@keyframes flap {
+  0%, 12%, 24%, 36% {
+    transform: scaleY(1);
+  }
+  6%, 18%, 30% {
+    transform: scaleY(-0.65);
+  }
+  44%, 100% {
+    transform: scaleY(0.75);
+  }
+  72% {
+    transform: scaleY(0.62);
   }
 }
 .debug-photo {

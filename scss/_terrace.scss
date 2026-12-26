@@ -136,6 +136,41 @@ $rattan: rgb(206, 170, 112);
     }
   }
 
+  // Fairy lights hanging under the edge, some lower than others
+  .lights::after {
+    top: 81px * $zoom;
+    left: 0;
+    width: 250px * $zoom;
+    height: 36px * $zoom;
+    $images: ();
+    $positions: ();
+    $sizes: ();
+    @each $x, $y in (16px 7px, 45px 13px, 74px 8px, 101px 14px, 149px 9px, 176px 14px, 205px 8px, 234px 12px) {
+      // The bulb, its glow, and the wire it hangs from
+      $images: append(
+        $images,
+        radial-gradient(ellipse at 50% 60%, rgb(255, 250, 222) 30%, rgb(255, 206, 104) 62%, transparent 70%),
+        comma
+      );
+      $images: append($images, linear-gradient(rgb(48, 44, 42), rgb(48, 44, 42)), comma);
+      $images: append(
+        $images,
+        radial-gradient(circle, rgba(255, 214, 120, 0.55), rgba(255, 206, 104, 0.18) 45%, transparent 70%),
+        comma
+      );
+      $positions: append($positions, (($x - 5px) * $zoom) ($y * $zoom), comma);
+      $positions: append($positions, (($x - 1px) * $zoom) 0, comma);
+      $positions: append($positions, (($x - 13px) * $zoom) (($y - 7px) * $zoom), comma);
+      $sizes: append($sizes, (10px * $zoom) (13px * $zoom), comma);
+      $sizes: append($sizes, (2px * $zoom) (($y + 3px) * $zoom), comma);
+      $sizes: append($sizes, (26px * $zoom) (26px * $zoom), comma);
+    }
+    background-image: $images;
+    background-position: $positions;
+    background-size: $sizes;
+    background-repeat: no-repeat;
+  }
+
   // Round table with a dark top
   .table {
     top: 190px * $zoom;
@@ -155,6 +190,65 @@ $rattan: rgb(206, 170, 112);
       50% (6px * $zoom),
       50% 100%;
     background-repeat: no-repeat;
+  }
+
+  // A pot of flowers on the table, next to the parasol's pole
+  .flowers {
+    --petal: rgb(226, 110, 146);
+    --shade: rgb(190, 70, 112);
+    top: -30px * $zoom;
+    left: 4px * $zoom;
+    width: 24px * $zoom;
+    height: 30px * $zoom;
+
+    // Leaves, with the flowers on top
+    &::before {
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 20px * $zoom;
+      $images: ();
+      @each $x, $y in (12px 4px, 5px 8px, 19px 8px, 12px 11px, 7px 14px, 18px 14px) {
+        $at: ($x * $zoom) ($y * $zoom);
+        $images: append(
+          $images,
+          radial-gradient(
+            circle (3.8px * $zoom) at $at,
+            rgb(250, 224, 130) 22%,
+            var(--petal) 32%,
+            var(--shade) 84%,
+            transparent
+          ),
+          comma
+        );
+      }
+      background-image:
+        $images, radial-gradient(ellipse at 50% 65%, rgb(72, 108, 58) 45%, rgb(52, 84, 46) 66%, transparent 70%);
+    }
+
+    // The pot
+    &::after {
+      top: 16px * $zoom;
+      left: 3px * $zoom;
+      width: 18px * $zoom;
+      height: 14px * $zoom;
+      background-image:
+        linear-gradient(to bottom, transparent 28%, rgba(70, 24, 12, 0.35) 28%, transparent 44%),
+        linear-gradient(to right, rgb(168, 88, 60), rgb(206, 122, 88) 40%, rgb(142, 70, 48));
+      @include shape(((0, 0), (18, 0), (18, 4), (16, 4), (14, 14), (4, 14), (2, 4), (0, 4)));
+    }
+
+    &.right {
+      left: 42px * $zoom;
+    }
+    &.yellow {
+      --petal: rgb(246, 208, 84);
+      --shade: rgb(222, 164, 48);
+    }
+    &.white {
+      --petal: rgb(248, 246, 240);
+      --shade: rgb(208, 210, 222);
+    }
   }
 
   // Rattan armchair with a pale cushion, seen from the side

@@ -1,0 +1,153 @@
+@use "sass:math";
+
+$gullwhite: rgb(250, 251, 252);
+$gullgrey: rgb(168, 180, 194);
+
+// Seagulls flying across the sky, behind the houses and in front of the clouds. They go off one edge
+// and come back in at the other, like the ducks
+.gull {
+  position: absolute;
+  left: 0;
+  width: 66px * $zoom;
+  height: 60px * $zoom;
+  translate: var(--start) 0;
+  // They face left, so the ones that fly to the right are flipped
+  scale: calc(var(--size) * var(--flip, 1)) var(--size);
+  animation:
+    swim linear infinite,
+    soar linear infinite;
+
+  // Which one, how far down, how big, which way, seconds to cross, and how far from the left it starts
+  @each $n, $y, $size, $way, $time, $start in (1, 118, 1, left, 130s, 0.23), (2, 48, 0.7, left, 170s, 0.41),
+    (3, 190, 0.85, right, 150s, 0.18), (4, 84, 0.9, right, 115s, 0.62), (5, 150, 0.7, left, 190s, 0.87)
+  {
+    &.g#{$n} {
+      top: $y * 1px * $zoom;
+      --size: #{$size};
+      --start: #{$start * 100cqw};
+      --flap: #{7s + 1.3s * ($n * 2 % 5)};
+      --wait: #{-2.9s * $n};
+      // Rising and sinking at its own pace on the way
+      $soar: 17s + 2.3s * ($n * 3 % 5);
+      animation-duration: $time, $soar;
+
+      @if $way == right {
+        --flip: -1;
+        animation-direction: reverse, normal;
+        animation-delay:
+          -$time * $start,
+          -4.1s * $n;
+      } @else {
+        animation-delay:
+          -$time * (1 - $start),
+          -4.1s * $n;
+      }
+    }
+  }
+
+  .body,
+  .wing {
+    position: absolute;
+  }
+
+  // Yellow beak, white head and body, and a short tail
+  .body {
+    top: 34px * $zoom;
+    left: 0;
+    width: 62px * $zoom;
+    height: 17px * $zoom;
+    background-image:
+      radial-gradient(circle (1.3px * $zoom) at (11px * $zoom) (5.5px * $zoom), rgb(30, 32, 38) 80%, transparent),
+      linear-gradient(to right, rgb(236, 178, 62) 5.5px * $zoom, transparent 5.5px * $zoom),
+      linear-gradient(to bottom, $gullwhite 50%, rgb(196, 206, 218));
+    @include shape(
+      (
+        (0, 9),
+        (5, 6),
+        (8, 3),
+        (13, 1),
+        (19, 2),
+        (25, 4),
+        (38, 4),
+        (49, 7),
+        (62, 7),
+        (61, 12),
+        (50, 12),
+        (39, 15),
+        (26, 16),
+        (15, 13),
+        (9, 10),
+        (5, 9)
+      )
+    );
+  }
+
+  // Long wings with black tips, raised a little when it glides
+  .wing {
+    top: 0;
+    left: 20px * $zoom;
+    width: 40px * $zoom;
+    height: 40px * $zoom;
+    background-image: linear-gradient(
+      to bottom,
+      rgb(38, 42, 50) 9px * $zoom,
+      $gullgrey 11px * $zoom,
+      lighten($gullgrey, 10%) 75%,
+      $gullwhite
+    );
+    @include shape(((2, 40), (4, 28), (12, 15), (25, 5), (40, 0), (33, 11), (26, 24), (21, 40)));
+    transform-origin: bottom;
+    transform: scaleY(0.75);
+    animation: flap var(--flap) ease-in-out var(--wait) infinite;
+
+    // The one on the other side of the body
+    &.far {
+      left: 13px * $zoom;
+      filter: brightness(0.86);
+    }
+  }
+
+  &,
+  .wing {
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
+  }
+}
+
+// Up and down in uneven waves, with the beak pointing up a little on the way up and down on the way down
+@keyframes soar {
+  @for $i from 0 through 20 {
+    $turn: 18deg * $i;
+    $down: 26 * math.sin($turn) + 11 * math.sin(2 * $turn + 60deg);
+    $steep: 26 * math.cos($turn) + 22 * math.cos(2 * $turn + 60deg);
+    #{$i * 5%} {
+      transform: translateY(math.round($down * 10) * 0.1px * $zoom) rotate(math.round($steep * -2) * 0.1deg);
+    }
+  }
+}
+
+// A few flaps, then a long glide
+@keyframes flap {
+  0%,
+  12%,
+  24%,
+  36% {
+    transform: scaleY(1);
+  }
+
+  6%,
+  18%,
+  30% {
+    transform: scaleY(-0.65);
+  }
+
+  44%,
+  100% {
+    transform: scaleY(0.75);
+  }
+
+  72% {
+    transform: scaleY(0.62);
+  }
+}
