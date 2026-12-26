@@ -1320,5 +1320,38 @@ body {
     transform: translateX(17.5px);
   }
 }
+.debug-photo {
+  z-index: 10;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.debug-panel {
+  position: fixed;
+  z-index: 20;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background-color: rgba(20, 24, 30, 0.88);
+  color: white;
+  font: 14px system-ui, sans-serif;
+}
+.debug-panel input {
+  width: 260px;
+  max-width: 40vw;
+}
+.debug-panel output {
+  width: 40px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
 
 /*# sourceMappingURL=style.css.map */

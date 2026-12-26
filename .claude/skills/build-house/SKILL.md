@@ -42,6 +42,9 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 
        .claude/skills/build-house/scripts/screenshot.sh /tmp/page.png
        .claude/skills/build-house/scripts/screenshot.sh /tmp/close.png 1500 1200 2
+       .claude/skills/build-house/scripts/screenshot.sh /tmp/overlay.png 1500 1200 2 50
+
+   The last one has the CSS at 50% over the photos, to check that everything lines up. In the browser, `?debug` gives a slider for it.
 
    `$zoom` is normally `0.5`. Set it to `1` in `scss/style.scss` to see small details, then set it back and rebuild.
 
