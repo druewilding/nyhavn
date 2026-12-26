@@ -15,7 +15,7 @@ body {
   margin-left: 25px;
   height: 744px;
   font-weight: bold;
-  width: 2121px;
+  width: 2545px;
 }
 
 .clouds {
@@ -23,7 +23,7 @@ body {
   top: 0;
   left: 0;
   width: 100%;
-  min-width: calc(2146px + 16px);
+  min-width: calc(2570px + 16px);
   height: 713px;
   overflow: hidden;
   container-type: inline-size;
@@ -141,7 +141,655 @@ body {
 
 #house5 {
   width: 424px;
-  background-image: url("../images/house5.png");
+}
+#house5 .roof {
+  top: 79px;
+  width: 424px;
+  height: 108px;
+}
+#house5 .roof .tiles {
+  top: -2px;
+  left: 0;
+  width: 100%;
+  height: 110px;
+  background-image: repeating-linear-gradient(to right, rgb(122, 82, 68) 0, rgb(150, 98, 80) 12px, rgb(74, 50, 46) 13px);
+  clip-path: polygon(evenodd, 0px 110px, 0px 94px, 29px 79px, 54px 61px, 74px 43px, 102px 16px, 125px 0px, 424px 0px, 424px 110px);
+}
+#house5 .roof .tiles::before {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(170, 82, 62);
+  background-image: linear-gradient(to right, rgb(117.6810344828, 56.7637931034, 42.9189655172) 0, rgb(117.6810344828, 56.7637931034, 42.9189655172) 1px, transparent 1px, transparent 8px), radial-gradient(circle at top, rgb(151.3146551724, 72.9870689655, 55.1853448276) 0, rgb(187.5215517241, 91.7456896552, 69.9784482759) 1px, rgb(155.0517241379, 74.7896551724, 56.5482758621) 5px, rgb(95.2586206897, 45.9482758621, 34.7413793103) 5.5px, rgb(95.2586206897, 45.9482758621, 34.7413793103) 6.5px, transparent 6.5px);
+  background-size: 8px 7px;
+  clip-path: polygon(evenodd, 0px 110px, 0px 98.5px, 31px 83px, 56.5px 64.5px, 76.5px 46px, 104px 19.5px, 126px 4px, 424px 4px, 424px 110px);
+}
+#house5 .roof .window {
+  top: 29px;
+  left: 89.5px;
+  width: 70px;
+  height: 70px;
+}
+#house5 .roof .window::before {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(to bottom, rgb(39.5783783784, 65.0216216216, 65.0216216216), rgb(14.4918918919, 23.8081081081, 23.8081081081) 13px, rgb(14.4918918919, 23.8081081081, 23.8081081081));
+  clip-path: polygon(evenodd, 0px 11px, 35px 0px, 70px 11px, 70px 17px, 69px 36px, 64.5px 38px, 64.5px 68.5px, 5.5px 68.5px, 5.5px 38px, 1px 36px, 0px 17px);
+}
+#house5 .roof .window::after {
+  top: 4.5px;
+  left: 4.5px;
+  width: 61px;
+  height: 64px;
+  background-color: rgb(28, 46, 46);
+  background-image: linear-gradient(to right, rgb(222, 226, 232) 1.25px, transparent 1.25px, transparent 12.75px, rgb(222, 226, 232) 12.75px), linear-gradient(to bottom, rgb(222, 226, 232) 1.25px, transparent 1.25px, transparent 12.5px, rgb(28, 46, 46) 12.5px, rgb(28, 46, 46) 13.5px, transparent 13.5px, transparent 26px, rgb(28, 46, 46) 26px, rgb(28, 46, 46) 27px, transparent 27px, transparent 38.5px, rgb(222, 226, 232) 38.5px), linear-gradient(rgb(142, 174, 200), rgb(142, 174, 200)), linear-gradient(to right, rgb(222, 226, 232) 1.25px, transparent 1.25px, transparent 12.75px, rgb(222, 226, 232) 12.75px), linear-gradient(to bottom, rgb(222, 226, 232) 1.25px, transparent 1.25px, transparent 12.5px, rgb(28, 46, 46) 12.5px, rgb(28, 46, 46) 13.5px, transparent 13.5px, transparent 26px, rgb(28, 46, 46) 26px, rgb(28, 46, 46) 27px, transparent 27px, transparent 38.5px, rgb(222, 226, 232) 38.5px), linear-gradient(rgb(142, 174, 200), rgb(142, 174, 200)), linear-gradient(to right, rgb(222, 226, 232) 1.25px, transparent 1.25px, transparent 12.75px, rgb(222, 226, 232) 12.75px), linear-gradient(to bottom, rgb(222, 226, 232) 1.25px, transparent 1.25px, transparent 12.5px, rgb(28, 46, 46) 12.5px, rgb(28, 46, 46) 13.5px, transparent 13.5px, transparent 26px, rgb(28, 46, 46) 26px, rgb(28, 46, 46) 27px, transparent 27px, transparent 38.5px, rgb(222, 226, 232) 38.5px), linear-gradient(rgb(142, 174, 200), rgb(142, 174, 200)), linear-gradient(rgb(12.5621621622, 20.6378378378, 20.6378378378), rgb(12.5621621622, 20.6378378378, 20.6378378378)), linear-gradient(rgb(12.5621621622, 20.6378378378, 20.6378378378), rgb(12.5621621622, 20.6378378378, 20.6378378378));
+  background-size: 14px 40px, 14px 40px, 14px 40px, 14px 40px, 14px 40px, 14px 40px, 14px 40px, 14px 40px, 14px 40px, 100% 1px, 100% 1px;
+  background-position: 5px 21.5px, 5px 21.5px, 5px 21.5px, 23.5px 21.5px, 23.5px 21.5px, 23.5px 21.5px, 42px 21.5px, 42px 21.5px, 42px 21.5px, 0 12px, 0 17.5px;
+  background-repeat: no-repeat;
+  clip-path: polygon(evenodd, 0px 9.5px, 30.5px 0px, 61px 9.5px, 61px 64px, 0px 64px);
+}
+#house5 .roof .window {
+  background-image: repeating-linear-gradient(to right, rgb(110.5811320755, 119.5169811321, 126.2188679245) 0, rgb(158.3103773585, 165.1556603774, 170.2896226415) 3px, rgb(110.5811320755, 119.5169811321, 126.2188679245) 6px);
+  background-size: 66px 6px;
+  background-position: 50% 100%;
+  background-repeat: no-repeat;
+}
+#house5 .roof .window:nth-child(5) {
+  left: 200.5px;
+}
+#house5 .roof .window:nth-child(6) {
+  left: 316px;
+}
+#house5 .roof .seagull {
+  top: 16px;
+  left: 230px;
+  width: 7px;
+  height: 14px;
+  background-image: linear-gradient(to right, rgb(250, 250, 248) 45%, rgb(186, 194, 202));
+  clip-path: polygon(78% 8%, 62% 0, 46% 5%, 40% 24%, 14% 48%, 4% 74%, 12% 92%, 34% 90%, 38% 100%, 48% 100%, 50% 91%, 60% 91%, 62% 100%, 72% 100%, 76% 88%, 92% 70%, 92% 44%, 76% 24%, 78% 14%, 98% 12%);
+}
+#house5 .roof .chimney,
+#house5 .roof .big-chimney {
+  background-color: rgb(112, 106, 98);
+  background-image: linear-gradient(transparent, transparent), linear-gradient(to right, rgba(30, 30, 32, 0.25), transparent 25%, transparent 75%, rgba(30, 30, 32, 0.25)), repeating-linear-gradient(to bottom, rgba(46, 44, 42, 0.32) 0, rgba(46, 44, 42, 0.32) 0.75px, transparent 0.75px, transparent 3px), conic-gradient(from 270deg at 0.75px 50%, rgba(46, 44, 42, 0.32) 90deg, transparent 0), conic-gradient(from 270deg at 0.75px 50%, rgba(46, 44, 42, 0.32) 90deg, transparent 0);
+  background-size: auto, auto, auto, 7px 6px, 7px 6px;
+  background-position: 0 0, 0 0, 0 0, 0 0, 3.5px 3px;
+}
+#house5 .roof .chimney {
+  top: -37px;
+  left: 223px;
+  width: 26px;
+  height: 38px;
+}
+#house5 .roof .chimney::before {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: rgb(78, 78, 76);
+}
+#house5 .roof .chimney::after {
+  top: 33px;
+  left: -1.5px;
+  width: 29px;
+  height: 5px;
+  background-image: linear-gradient(to bottom, rgb(142, 136, 126), rgb(98, 94, 88));
+}
+#house5 .roof .big-chimney {
+  top: -49px;
+  left: 384px;
+  width: 39px;
+  height: 50px;
+  clip-path: polygon(evenodd, 8.5px 0px, 30.5px 0px, 36.5px 26.5px, 39px 27.5px, 39px 30.5px, 37px 31.5px, 37px 50px, 2px 50px, 2px 31.5px, 0px 30.5px, 0px 27.5px, 2.5px 26.5px);
+}
+#house5 .roof .big-chimney::before {
+  top: 26.5px;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background-image: linear-gradient(to bottom, rgb(148, 142, 132), rgb(120, 114, 106) 60%, rgb(58, 56, 54));
+}
+#house5 .roof .big-chimney::after {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2.5px;
+  background-color: rgb(86, 82, 78);
+}
+#house5 .roof::before {
+  top: -71px;
+  left: 392.5px;
+  width: 22px;
+  height: 23px;
+  background-image: linear-gradient(to bottom, rgba(20, 20, 22, 0.55) 2.5px, transparent 2.5px), linear-gradient(to right, rgb(74, 62, 58) 0, rgb(130, 110, 100) 3px, rgb(66, 56, 54) 6.5px, transparent 6.5px);
+  background-size: auto, 7.75px 100%;
+  mask-image: linear-gradient(to right, black 6.5px, transparent 6.5px);
+  mask-size: 7.75px 100%;
+}
+#house5 .gutter {
+  z-index: 1;
+  top: 186.5px;
+  width: 424px;
+  height: 4.5px;
+  background-image: linear-gradient(to bottom, rgb(92, 100, 108), rgb(56, 62, 70) 60%, rgb(28, 32, 38));
+}
+#house5 .cornice {
+  top: 191px;
+  width: 424px;
+  height: 13px;
+  background-image: linear-gradient(to bottom, rgb(120, 126, 134) 0, rgb(168, 174, 182) 2px, rgb(176, 182, 190) 7.5px, rgb(120, 126, 136) 8px, rgb(214, 218, 224) 8.5px, rgb(196, 202, 210) 12.5px, rgb(112, 120, 136) 13px);
+}
+#house5 .cornice::before {
+  top: 3px;
+  left: 4.5px;
+  width: 416px;
+  height: 3.5px;
+  background-image: linear-gradient(to right, rgb(230, 232, 234) 6px, rgb(104, 112, 122) 6px, rgb(104, 112, 122) 7px, transparent 7px);
+  background-size: 14.15px 100%;
+}
+#house5 .wall {
+  top: 204px;
+  width: 424px;
+  height: 505px;
+  background-image: linear-gradient(to bottom, rgb(92, 119, 163) 282.5px, rgb(107, 161, 227) 282.5px, rgb(107, 161, 227) 444px, rgb(92, 141, 203) 444px, rgb(92, 141, 203) 445px, rgb(107, 161, 227) 445px, rgb(107, 161, 227) 463px, rgb(92, 141, 203) 463px, rgb(92, 141, 203) 464px, rgb(107, 161, 227) 464px, rgb(107, 161, 227) 482px, rgb(92, 141, 203) 482px, rgb(92, 141, 203) 483px, rgb(107, 161, 227) 483px);
+}
+#house5 .wall .window {
+  top: 2px;
+  width: 37px;
+  height: 55px;
+  border: 3px solid rgb(222, 226, 232);
+  box-shadow: 0 0 0 0.5px rgb(137.85, 152.05, 173.35), 0 -1px 0 0.5px rgb(52, 62, 84);
+  background-color: rgb(142, 174, 200);
+  background-image: linear-gradient(to right, transparent 15px, rgb(222, 226, 232) 15px, rgb(222, 226, 232) 18px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 18px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 19px, rgb(222, 226, 232) 19px, rgb(222, 226, 232) 22px, transparent 22px), linear-gradient(to bottom, transparent 17px, rgb(222, 226, 232) 17px, rgb(222, 226, 232) 19px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 19px, rgb(155.8821428571, 167.8964285714, 185.9178571429) 20px, rgb(222, 226, 232) 20px, rgb(222, 226, 232) 22.5px, transparent 22.5px, transparent 38.5px, rgb(222, 226, 232) 38.5px, rgb(222, 226, 232) 39.75px, transparent 39.75px);
+}
+#house5 .wall .window::after {
+  top: 58px;
+  left: -6.5px;
+  width: 50px;
+  height: 4px;
+  background-image: linear-gradient(to bottom, rgb(237.0267857143, 239.2053571429, 242.4732142857) 40%, rgb(185.9357142857, 194.3071428571, 206.8642857143));
+  box-shadow: 0 1px 0 rgba(36, 48, 76, 0.55);
+}
+#house5 .wall .window:nth-child(5n+1) {
+  left: 64.5px;
+}
+#house5 .wall .window:nth-child(5n+2) {
+  left: 136px;
+}
+#house5 .wall .window:nth-child(5n+3) {
+  left: 207.5px;
+}
+#house5 .wall .window:nth-child(5n+4) {
+  left: 279px;
+}
+#house5 .wall .window:nth-child(5n+5) {
+  left: 350.5px;
+}
+#house5 .wall .window:nth-child(n+6) {
+  top: 105.5px;
+}
+#house5 .wall .window:nth-child(7)::after, #house5 .wall .window:nth-child(8)::after {
+  display: none;
+}
+#house5 .wall .window:nth-child(9) {
+  height: 81px;
+}
+#house5 .wall .window:nth-child(9)::after {
+  display: none;
+}
+#house5 .wall .window:nth-child(n+11) {
+  top: 218px;
+  background-color: rgb(48, 60, 72);
+}
+#house5 .wall .window:nth-child(n+11)::after {
+  display: none;
+}
+#house5 .wall .window .railing {
+  top: 55.5px;
+  left: -3.5px;
+  width: 42px;
+  height: 27.5px;
+  border: 1px solid rgb(66, 76, 88);
+  border-top-width: 2px;
+  background-image: repeating-linear-gradient(to right, rgba(66, 76, 88, 0.85) 0, rgba(66, 76, 88, 0.85) 0.75px, transparent 0.75px, transparent 3px);
+}
+#house5 .wall .window .opening {
+  top: 22.5px;
+  left: 0;
+  width: 15px;
+  height: 32.5px;
+  background-color: rgb(18, 24, 34);
+}
+#house5 .wall .window .casement {
+  top: 21.5px;
+  left: -1.5px;
+  width: 12.5px;
+  height: 30.5px;
+  border: 2.5px solid rgb(222, 226, 232);
+  background-color: rgb(48, 60, 72);
+  background-image: linear-gradient(to bottom, transparent 14.5px, rgb(222, 226, 232) 14.5px, rgb(222, 226, 232) 16px, transparent 16px);
+  transform-origin: left;
+  transform: perspective(150px) rotateY(-42deg);
+}
+#house5 .wall .ledge,
+#house5 .wall .band {
+  background-image: linear-gradient(to bottom, rgb(237.0267857143, 239.2053571429, 242.4732142857) 40%, rgb(185.9357142857, 194.3071428571, 206.8642857143));
+  box-shadow: 0 1px 0 rgba(36, 48, 76, 0.55);
+}
+#house5 .wall .ledge {
+  top: 166.5px;
+  left: 129.5px;
+  width: 149.5px;
+  height: 4px;
+}
+#house5 .wall .band {
+  top: 279px;
+  left: 0;
+  width: 100%;
+  height: 5.5px;
+}
+#house5 .wall .spotlight {
+  top: 295.5px;
+  width: 8px;
+  height: 6px;
+  border-radius: 0.5px;
+  background-image: linear-gradient(to bottom, rgb(82, 86, 96), rgb(42, 46, 56));
+}
+#house5 .wall .spotlight::before {
+  top: -3.5px;
+  left: 2px;
+  width: 3.5px;
+  height: 4px;
+  border-radius: 1.5px 1.5px 0 0;
+  background-color: rgb(34, 38, 46);
+}
+#house5 .wall .spotlight:nth-child(18) {
+  left: 80.5px;
+}
+#house5 .wall .spotlight:nth-child(19) {
+  left: 133px;
+}
+#house5 .wall .spotlight:nth-child(20) {
+  left: 185.5px;
+}
+#house5 .wall .spotlight:nth-child(21) {
+  left: 238px;
+}
+#house5 .wall .spotlight:nth-child(22) {
+  left: 290.5px;
+}
+#house5 .wall .spotlight:nth-child(23) {
+  left: 343px;
+}
+#house5 .wall .sign {
+  top: 303px;
+  left: 0;
+  width: 100%;
+  height: 35px;
+  filter: drop-shadow(0.5px 1px 0.5px rgba(24, 48, 96, 0.55));
+}
+#house5 .wall .sign .letter {
+  top: 1.5px;
+  width: 32px;
+  height: 42px;
+  background-color: rgb(36, 46, 54);
+}
+#house5 .wall .sign .letter:nth-child(1) {
+  left: 49.5px;
+}
+#house5 .wall .sign .letter:nth-child(2) {
+  left: 79.5px;
+}
+#house5 .wall .sign .letter:nth-child(3) {
+  left: 99.5px;
+}
+#house5 .wall .sign .letter:nth-child(4) {
+  left: 121px;
+}
+#house5 .wall .sign .letter:nth-child(5) {
+  left: 142px;
+}
+#house5 .wall .sign .letter:nth-child(6) {
+  left: 163.5px;
+}
+#house5 .wall .sign .letter:nth-child(7) {
+  left: 185.5px;
+}
+#house5 .wall .sign .letter:nth-child(8) {
+  left: 210.5px;
+}
+#house5 .wall .sign .letter:nth-child(9) {
+  left: 238.5px;
+}
+#house5 .wall .sign .letter:nth-child(10) {
+  left: 263px;
+}
+#house5 .wall .sign .letter:nth-child(11) {
+  left: 281px;
+}
+#house5 .wall .sign .letter:nth-child(12) {
+  left: 301.5px;
+}
+#house5 .wall .sign .letter:nth-child(13) {
+  left: 319.5px;
+}
+#house5 .wall .sign .letter:nth-child(14) {
+  left: 340px;
+}
+#house5 .wall .sign .letter:nth-child(15) {
+  left: 362px;
+}
+#house5 .wall .sign .letter.big-n {
+  top: -10px;
+  clip-path: path("M6.05 14.25L7.55 11.25L4.45 13.75L2.95 16.75ZM4.8 15.85L6.3 12.85L5.7 12.15L4.2 15.15ZM4.45 13.75L7.95 13.75L11.05 11.25L7.55 11.25ZM6.3 12.85L9.8 12.85L9.2 12.15L5.7 12.15ZM7.95 13.75L10.95 16.75L14.05 14.25L11.05 11.25ZM9.8 12.85L12.8 15.85L12.2 15.15L9.2 12.15ZM10.95 16.75L11.95 22.25L15.05 19.75L14.05 14.25ZM12.2 15.15L13.2 20.65L13.8 21.35L12.8 15.85ZM11.95 22.25L9.95 26.75L13.05 24.25L15.05 19.75ZM13.2 20.65L11.2 25.15L11.8 25.85L13.8 21.35ZM13.05 24.25L8.05 26.75L4.95 29.25L9.95 26.75ZM11.2 25.15L6.2 27.65L6.8 28.35L11.8 25.85ZM4.95 29.25L2.95 32.75L6.05 30.25L8.05 26.75ZM6.2 27.65L4.2 31.15L4.8 31.85L6.8 28.35ZM2.95 32.75L3.95 36.75L7.05 34.25L6.05 30.25ZM4.2 31.15L5.2 35.15L5.8 35.85L4.8 31.85ZM3.95 36.75L7.45 37.75L10.55 35.25L7.05 34.25ZM5.8 35.85L9.3 36.85L8.7 36.15L5.2 35.15ZM10.55 35.25L12.55 32.75L9.45 35.25L7.45 37.75ZM9.3 36.85L11.3 34.35L10.7 33.65L8.7 36.15ZM12.55 32.75L10.55 31.25L7.45 33.75L9.45 35.25ZM10.7 33.65L8.7 32.15L9.3 32.85L11.3 34.35ZM14.05 15.75L18.55 11.75L15.45 14.25L10.95 18.25ZM12.8 17.35L17.3 13.35L16.7 12.65L12.2 16.65ZM15.45 14.25L18.95 13.75L22.05 11.25L18.55 11.75ZM17.3 13.35L20.8 12.85L20.2 12.15L16.7 12.65ZM18.95 13.75L21.45 17.25L24.55 14.75L22.05 11.25ZM20.2 12.15L22.7 15.65L23.3 16.35L20.8 12.85ZM21.45 17.25L21.45 31.75L24.55 29.25L24.55 14.75ZM22.7 15.65L22.7 30.15L23.3 30.85L23.3 16.35ZM21.45 31.75L24.95 35.25L28.05 32.75L24.55 29.25ZM23.3 30.85L26.8 34.35L26.2 33.65L22.7 30.15ZM15.95 16.25L15.95 33.25L19.05 30.75L19.05 13.75ZM17.2 14.65L17.2 31.65L17.8 32.35L17.8 15.35Z");
+}
+#house5 .wall .sign .letter.big-f {
+  top: -10px;
+  clip-path: path("M20.45 12.25L20.45 14.75L23.55 12.25L23.55 9.75ZM21.7 10.65L21.7 13.15L22.3 13.85L22.3 11.35ZM23.55 12.25L20.55 13.25L17.45 15.75L20.45 14.75ZM21.7 13.15L18.7 14.15L19.3 14.85L22.3 13.85ZM20.55 13.25L14.55 12.25L11.45 14.75L17.45 15.75ZM18.7 14.15L12.7 13.15L13.3 13.85L19.3 14.85ZM14.55 12.25L9.05 13.25L5.95 15.75L11.45 14.75ZM12.7 13.15L7.2 14.15L7.8 14.85L13.3 13.85ZM5.95 15.75L2.95 18.75L6.05 16.25L9.05 13.25ZM7.2 14.15L4.2 17.15L4.8 17.85L7.8 14.85ZM2.95 18.75L2.95 21.75L6.05 19.25L6.05 16.25ZM4.2 17.15L4.2 20.15L4.8 20.85L4.8 17.85ZM2.95 21.75L4.95 23.75L8.05 21.25L6.05 19.25ZM4.8 20.85L6.8 22.85L6.2 22.15L4.2 20.15ZM4.95 23.75L7.45 22.75L10.55 20.25L8.05 21.25ZM6.8 22.85L9.3 21.85L8.7 21.15L6.2 22.15ZM10.55 20.25L10.55 17.75L7.45 20.25L7.45 22.75ZM9.3 21.85L9.3 19.35L8.7 18.65L8.7 21.15ZM10.55 17.75L9.05 17.75L5.95 20.25L7.45 20.25ZM8.7 18.65L7.2 18.65L7.8 19.35L9.3 19.35ZM12.45 15.75L13.45 20.25L16.55 17.75L15.55 13.25ZM13.7 14.15L14.7 18.65L15.3 19.35L14.3 14.85ZM13.45 20.25L13.45 24.75L16.55 22.25L16.55 17.75ZM14.7 18.65L14.7 23.15L15.3 23.85L15.3 19.35ZM13.45 24.75L16.95 27.75L20.05 25.25L16.55 22.25ZM15.3 23.85L18.8 26.85L18.2 26.15L14.7 23.15ZM16.95 27.75L18.95 30.25L22.05 27.75L20.05 25.25ZM18.2 26.15L20.2 28.65L20.8 29.35L18.8 26.85ZM18.95 30.25L18.45 33.25L21.55 30.75L22.05 27.75ZM20.2 28.65L19.7 31.65L20.3 32.35L20.8 29.35ZM21.55 30.75L19.05 32.25L15.95 34.75L18.45 33.25ZM19.7 31.65L17.2 33.15L17.8 33.85L20.3 32.35ZM16.55 20.75L20.05 17.75L16.95 20.25L13.45 23.25ZM15.3 22.35L18.8 19.35L18.2 18.65L14.7 21.65ZM16.95 20.25L19.95 22.25L23.05 19.75L20.05 17.75ZM18.8 19.35L21.8 21.35L21.2 20.65L18.2 18.65ZM21.05 30.25L16.05 28.75L12.95 31.25L17.95 32.75ZM19.2 31.15L14.2 29.65L14.8 30.35L19.8 31.85ZM16.05 28.75L12.05 29.75L8.95 32.25L12.95 31.25ZM14.2 29.65L10.2 30.65L10.8 31.35L14.8 30.35ZM8.95 32.25L6.95 35.25L10.05 32.75L12.05 29.75ZM10.2 30.65L8.2 33.65L8.8 34.35L10.8 31.35ZM6.95 35.25L7.45 38.25L10.55 35.75L10.05 32.75ZM8.2 33.65L8.7 36.65L9.3 37.35L8.8 34.35ZM7.45 38.25L10.45 40.25L13.55 37.75L10.55 35.75ZM9.3 37.35L12.3 39.35L11.7 38.65L8.7 36.65ZM10.45 40.25L13.45 38.75L16.55 36.25L13.55 37.75ZM12.3 39.35L15.3 37.85L14.7 37.15L11.7 38.65ZM16.55 36.25L16.55 34.25L13.45 36.75L13.45 38.75ZM15.3 37.85L15.3 35.85L14.7 35.15L14.7 37.15Z");
+}
+#house5 .wall .sign .letter.y {
+  clip-path: path("M1.95 13.25L3.95 14.25L7.05 11.75L5.05 10.75ZM3.8 12.35L5.8 13.35L5.2 12.65L3.2 11.65ZM3.95 14.25L3.95 20.75L7.05 18.25L7.05 11.75ZM5.2 12.65L5.2 19.15L5.8 19.85L5.8 13.35ZM3.95 20.75L6.95 23.25L10.05 20.75L7.05 18.25ZM5.8 19.85L8.8 22.35L8.2 21.65L5.2 19.15ZM6.95 23.25L10.45 20.75L13.55 18.25L10.05 20.75ZM8.8 22.35L12.3 19.85L11.7 19.15L8.2 21.65ZM10.45 12.75L10.45 22.75L13.55 20.25L13.55 10.25ZM11.7 11.15L11.7 21.15L12.3 21.85L12.3 11.85ZM10.45 22.75L8.95 26.75L12.05 24.25L13.55 20.25ZM11.7 21.15L10.2 25.15L10.8 25.85L12.3 21.85ZM8.95 26.75L5.95 29.25L9.05 26.75L12.05 24.25ZM10.2 25.15L7.2 27.65L7.8 28.35L10.8 25.85ZM9.05 26.75L6.05 26.25L2.95 28.75L5.95 29.25ZM7.2 27.65L4.2 27.15L4.8 27.85L7.8 28.35ZM6.05 26.25L5.55 24.25L2.45 26.75L2.95 28.75ZM4.8 27.85L4.3 25.85L3.7 25.15L4.2 27.15Z");
+}
+#house5 .wall .sign .letter.h {
+  clip-path: path("M2.45 4.25L4.45 5.75L7.55 3.25L5.55 1.75ZM4.3 3.35L6.3 4.85L5.7 4.15L3.7 2.65ZM4.45 5.75L4.45 21.75L7.55 19.25L7.55 3.25ZM5.7 4.15L5.7 20.15L6.3 20.85L6.3 4.85ZM4.45 21.75L6.45 23.75L9.55 21.25L7.55 19.25ZM6.3 20.85L8.3 22.85L7.7 22.15L5.7 20.15ZM4.45 15.75L8.95 12.75L12.05 10.25L7.55 13.25ZM6.3 14.85L10.8 11.85L10.2 11.15L5.7 14.15ZM8.95 12.75L11.45 14.75L14.55 12.25L12.05 10.25ZM10.8 11.85L13.3 13.85L12.7 13.15L10.2 11.15ZM11.45 14.75L11.45 21.75L14.55 19.25L14.55 12.25ZM12.7 13.15L12.7 20.15L13.3 20.85L13.3 13.85ZM11.45 21.75L9.95 25.25L13.05 22.75L14.55 19.25ZM12.7 20.15L11.2 23.65L11.8 24.35L13.3 20.85ZM13.05 22.75L10.55 24.75L7.45 27.25L9.95 25.25ZM11.2 23.65L8.7 25.65L9.3 26.35L11.8 24.35Z");
+}
+#house5 .wall .sign .letter.a {
+  clip-path: path("M13.05 11.75L10.05 9.75L6.95 12.25L9.95 14.25ZM11.2 12.65L8.2 10.65L8.8 11.35L11.8 13.35ZM6.95 12.25L3.45 15.25L6.55 12.75L10.05 9.75ZM8.2 10.65L4.7 13.65L5.3 14.35L8.8 11.35ZM3.45 15.25L3.45 21.25L6.55 18.75L6.55 12.75ZM4.7 13.65L4.7 19.65L5.3 20.35L5.3 14.35ZM3.45 21.25L5.95 23.75L9.05 21.25L6.55 18.75ZM5.3 20.35L7.8 22.85L7.2 22.15L4.7 19.65ZM9.05 21.25L13.05 17.75L9.95 20.25L5.95 23.75ZM7.8 22.85L11.8 19.35L11.2 18.65L7.2 22.15ZM9.95 13.25L9.95 21.75L13.05 19.25L13.05 10.75ZM11.2 11.65L11.2 20.15L11.8 20.85L11.8 12.35ZM9.95 21.75L12.45 23.75L15.55 21.25L13.05 19.25ZM11.8 20.85L14.3 22.85L13.7 22.15L11.2 20.15Z");
+}
+#house5 .wall .sign .letter.v {
+  clip-path: path("M1.95 13.25L3.95 14.25L7.05 11.75L5.05 10.75ZM3.8 12.35L5.8 13.35L5.2 12.65L3.2 11.65ZM3.95 14.25L3.95 21.25L7.05 18.75L7.05 11.75ZM5.2 12.65L5.2 19.65L5.8 20.35L5.8 13.35ZM3.95 21.25L6.95 23.75L10.05 21.25L7.05 18.75ZM5.8 20.35L8.8 22.85L8.2 22.15L5.2 19.65ZM6.95 23.75L10.95 20.75L14.05 18.25L10.05 21.25ZM8.8 22.85L12.8 19.85L12.2 19.15L8.2 22.15ZM14.05 18.25L14.05 12.75L10.95 15.25L10.95 20.75ZM12.8 19.85L12.8 14.35L12.2 13.65L12.2 19.15ZM14.05 12.75L11.05 9.75L7.95 12.25L10.95 15.25ZM12.2 13.65L9.2 10.65L9.8 11.35L12.8 14.35ZM7.95 12.25L4.45 15.25L7.55 12.75L11.05 9.75ZM9.2 10.65L5.7 13.65L6.3 14.35L9.8 11.35Z");
+}
+#house5 .wall .sign .letter.n {
+  clip-path: path("M1.95 13.25L3.95 14.25L7.05 11.75L5.05 10.75ZM3.8 12.35L5.8 13.35L5.2 12.65L3.2 11.65ZM3.95 14.25L3.95 21.75L7.05 19.25L7.05 11.75ZM5.2 12.65L5.2 20.15L5.8 20.85L5.8 13.35ZM3.95 21.75L5.95 23.75L9.05 21.25L7.05 19.25ZM5.8 20.85L7.8 22.85L7.2 22.15L5.2 20.15ZM3.95 15.75L8.45 12.75L11.55 10.25L7.05 13.25ZM5.8 14.85L10.3 11.85L9.7 11.15L5.2 14.15ZM8.45 12.75L10.95 14.75L14.05 12.25L11.55 10.25ZM10.3 11.85L12.8 13.85L12.2 13.15L9.7 11.15ZM10.95 14.75L10.95 21.75L14.05 19.25L14.05 12.25ZM12.2 13.15L12.2 20.15L12.8 20.85L12.8 13.85ZM10.95 21.75L13.45 23.75L16.55 21.25L14.05 19.25ZM12.8 20.85L15.3 22.85L14.7 22.15L12.2 20.15Z");
+}
+#house5 .wall .sign .letter.s {
+  clip-path: path("M13.55 12.75L10.55 9.75L7.45 12.25L10.45 15.25ZM11.7 13.65L8.7 10.65L9.3 11.35L12.3 14.35ZM10.55 9.75L6.55 12.25L3.45 14.75L7.45 12.25ZM8.7 10.65L4.7 13.15L5.3 13.85L9.3 11.35ZM3.45 14.75L3.95 17.25L7.05 14.75L6.55 12.25ZM4.7 13.15L5.2 15.65L5.8 16.35L5.3 13.85ZM3.95 17.25L9.95 19.25L13.05 16.75L7.05 14.75ZM5.8 16.35L11.8 18.35L11.2 17.65L5.2 15.65ZM9.95 19.25L10.45 21.25L13.55 18.75L13.05 16.75ZM11.2 17.65L11.7 19.65L12.3 20.35L11.8 18.35ZM13.55 18.75L9.55 21.25L6.45 23.75L10.45 21.25ZM11.7 19.65L7.7 22.15L8.3 22.85L12.3 20.35ZM9.55 21.25L6.05 18.75L2.95 21.25L6.45 23.75ZM7.7 22.15L4.2 19.65L4.8 20.35L8.3 22.85Z");
+}
+#house5 .wall .sign .letter.ae {
+  clip-path: path("M12.55 11.75L10.05 9.75L6.95 12.25L9.45 14.25ZM10.7 12.65L8.2 10.65L8.8 11.35L11.3 13.35ZM6.95 12.25L3.45 15.25L6.55 12.75L10.05 9.75ZM8.2 10.65L4.7 13.65L5.3 14.35L8.8 11.35ZM3.45 15.25L3.45 21.25L6.55 18.75L6.55 12.75ZM4.7 13.65L4.7 19.65L5.3 20.35L5.3 14.35ZM3.45 21.25L5.95 23.75L9.05 21.25L6.55 18.75ZM5.3 20.35L7.8 22.85L7.2 22.15L4.7 19.65ZM9.05 21.25L13.05 17.75L9.95 20.25L5.95 23.75ZM7.8 22.85L11.8 19.35L11.2 18.65L7.2 22.15ZM9.95 13.25L9.95 21.25L13.05 18.75L13.05 10.75ZM11.2 11.65L11.2 19.65L11.8 20.35L11.8 12.35ZM9.95 21.25L13.45 23.75L16.55 21.25L13.05 18.75ZM11.8 20.35L15.3 22.85L14.7 22.15L11.2 19.65ZM13.45 23.75L18.45 20.75L21.55 18.25L16.55 21.25ZM15.3 22.85L20.3 19.85L19.7 19.15L14.7 22.15ZM9.95 15.25L14.45 12.25L17.55 9.75L13.05 12.75ZM11.8 14.35L16.3 11.35L15.7 10.65L11.2 13.65ZM14.45 12.25L17.45 15.75L20.55 13.25L17.55 9.75ZM16.3 11.35L19.3 14.85L18.7 14.15L15.7 10.65ZM20.55 13.25L13.55 16.25L10.45 18.75L17.45 15.75ZM18.7 14.15L11.7 17.15L12.3 17.85L19.3 14.85Z");
+}
+#house5 .wall .sign .letter.r {
+  clip-path: path("M1.95 13.25L4.45 14.25L7.55 11.75L5.05 10.75ZM3.8 12.35L6.3 13.35L5.7 12.65L3.2 11.65ZM4.45 14.25L4.45 21.75L7.55 19.25L7.55 11.75ZM5.7 12.65L5.7 20.15L6.3 20.85L6.3 13.35ZM4.45 21.75L6.95 23.75L10.05 21.25L7.55 19.25ZM6.3 20.85L8.8 22.85L8.2 22.15L5.7 20.15ZM1.95 24.25L4.45 22.25L7.55 19.75L5.05 21.75ZM3.8 23.35L6.3 21.35L5.7 20.65L3.2 22.65ZM4.45 15.75L8.95 12.75L12.05 10.25L7.55 13.25ZM6.3 14.85L10.8 11.85L10.2 11.15L5.7 14.15ZM8.95 12.75L11.95 14.75L15.05 12.25L12.05 10.25ZM10.8 11.85L13.8 13.85L13.2 13.15L10.2 11.15Z");
+}
+#house5 .wall .sign .letter.g {
+  clip-path: path("M13.05 11.75L10.05 9.75L6.95 12.25L9.95 14.25ZM11.2 12.65L8.2 10.65L8.8 11.35L11.8 13.35ZM6.95 12.25L3.45 15.25L6.55 12.75L10.05 9.75ZM8.2 10.65L4.7 13.65L5.3 14.35L8.8 11.35ZM3.45 15.25L3.45 20.25L6.55 17.75L6.55 12.75ZM4.7 13.65L4.7 18.65L5.3 19.35L5.3 14.35ZM3.45 20.25L5.95 22.75L9.05 20.25L6.55 17.75ZM5.3 19.35L7.8 21.85L7.2 21.15L4.7 18.65ZM5.95 22.75L9.95 19.75L13.05 17.25L9.05 20.25ZM7.8 21.85L11.8 18.85L11.2 18.15L7.2 21.15ZM9.95 13.25L9.95 25.25L13.05 22.75L13.05 10.75ZM11.2 11.65L11.2 23.65L11.8 24.35L11.8 12.35ZM9.95 25.25L7.95 28.25L11.05 25.75L13.05 22.75ZM11.2 23.65L9.2 26.65L9.8 27.35L11.8 24.35ZM11.05 25.75L7.55 25.75L4.45 28.25L7.95 28.25ZM9.2 26.65L5.7 26.65L6.3 27.35L9.8 27.35ZM4.45 28.25L2.95 30.25L6.05 27.75L7.55 25.75ZM5.7 26.65L4.2 28.65L4.8 29.35L6.3 27.35ZM2.95 30.25L4.95 31.75L8.05 29.25L6.05 27.75ZM4.8 29.35L6.8 30.85L6.2 30.15L4.2 28.65ZM8.05 29.25L9.55 27.75L6.45 30.25L4.95 31.75ZM6.8 30.85L8.3 29.35L7.7 28.65L6.2 30.15Z");
+}
+#house5 .wall .sign .letter.e {
+  clip-path: path("M3.45 18.75L9.95 15.75L13.05 13.25L6.55 16.25ZM5.3 17.85L11.8 14.85L11.2 14.15L4.7 17.15ZM13.05 13.25L10.55 9.75L7.45 12.25L9.95 15.75ZM11.8 14.85L9.3 11.35L8.7 10.65L11.2 14.15ZM10.55 9.75L6.55 12.75L3.45 15.25L7.45 12.25ZM8.7 10.65L4.7 13.65L5.3 14.35L9.3 11.35ZM3.45 15.25L3.45 21.25L6.55 18.75L6.55 12.75ZM4.7 13.65L4.7 19.65L5.3 20.35L5.3 14.35ZM3.45 21.25L6.45 23.75L9.55 21.25L6.55 18.75ZM5.3 20.35L8.3 22.85L7.7 22.15L4.7 19.65ZM6.45 23.75L10.95 20.75L14.05 18.25L9.55 21.25ZM8.3 22.85L12.8 19.85L12.2 19.15L7.7 22.15Z");
+}
+#house5 .wall .sign .letter.k {
+  clip-path: path("M2.45 4.25L4.45 5.75L7.55 3.25L5.55 1.75ZM4.3 3.35L6.3 4.85L5.7 4.15L3.7 2.65ZM4.45 5.75L4.45 21.75L7.55 19.25L7.55 3.25ZM5.7 4.15L5.7 20.15L6.3 20.85L6.3 4.85ZM4.45 21.75L6.45 23.75L9.55 21.25L7.55 19.25ZM6.3 20.85L8.3 22.85L7.7 22.15L5.7 20.15ZM7.55 13.75L11.55 10.25L8.45 12.75L4.45 16.25ZM6.3 15.35L10.3 11.85L9.7 11.15L5.7 14.65ZM8.45 12.75L11.45 14.75L14.55 12.25L11.55 10.25ZM10.3 11.85L13.3 13.85L12.7 13.15L9.7 11.15ZM14.55 12.25L8.55 15.75L5.45 18.25L11.45 14.75ZM12.7 13.15L6.7 16.65L7.3 17.35L13.3 13.85ZM6.45 17.75L9.95 19.25L13.05 16.75L9.55 15.25ZM8.3 16.85L11.8 18.35L11.2 17.65L7.7 16.15ZM9.95 19.25L10.45 22.25L13.55 19.75L13.05 16.75ZM11.2 17.65L11.7 20.65L12.3 21.35L11.8 18.35ZM10.45 22.25L13.45 23.75L16.55 21.25L13.55 19.75ZM12.3 21.35L15.3 22.85L14.7 22.15L11.7 20.65Z");
+}
+#house5 .wall .sign .letter.o {
+  clip-path: path("M3.45 15.25L3.45 21.25L6.55 18.75L6.55 12.75ZM4.7 13.65L4.7 19.65L5.3 20.35L5.3 14.35ZM3.45 21.25L6.45 23.75L9.55 21.25L6.55 18.75ZM5.3 20.35L8.3 22.85L7.7 22.15L4.7 19.65ZM6.45 23.75L10.45 20.75L13.55 18.25L9.55 21.25ZM8.3 22.85L12.3 19.85L11.7 19.15L7.7 22.15ZM13.55 18.25L13.55 12.25L10.45 14.75L10.45 20.75ZM12.3 19.85L12.3 13.85L11.7 13.15L11.7 19.15ZM13.55 12.25L10.55 9.75L7.45 12.25L10.45 14.75ZM11.7 13.15L8.7 10.65L9.3 11.35L12.3 13.85ZM10.55 9.75L6.55 12.75L3.45 15.25L7.45 12.25ZM8.7 10.65L4.7 13.65L5.3 14.35L9.3 11.35Z");
+}
+#house5 .wall .lantern {
+  top: 312px;
+  left: 24.5px;
+  width: 10px;
+  height: 11px;
+  border: 1.5px solid rgb(30, 36, 38);
+  background-color: rgb(72, 68, 62);
+  background-image: linear-gradient(to bottom, transparent 60%, rgb(132, 168, 146) 60%);
+}
+#house5 .wall .lantern::before {
+  top: -7.5px;
+  left: 1.5px;
+  width: 7px;
+  height: 6px;
+  background-image: linear-gradient(to right, rgb(58.5959183673, 96.6040816327, 82.3510204082), rgb(97.6448979592, 159.5551020408, 136.3387755102) 45%, rgb(54.7448979592, 90.2551020408, 76.9387755102));
+  clip-path: polygon(35% 0, 65% 0, 65% 45%, 100% 100%, 0 100%, 35% 45%);
+}
+#house5 .wall .lantern::after {
+  top: 12.5px;
+  left: 2px;
+  width: 6px;
+  height: 2px;
+  border-radius: 0 0 2px 2px;
+  background-color: rgb(30, 36, 38);
+}
+#house5 .wall .lantern.right {
+  left: 391.5px;
+}
+#house5 .wall .alarm {
+  top: 331px;
+  left: 406px;
+  width: 3px;
+  height: 3.5px;
+  border-radius: 1px;
+  background-color: rgb(176, 40, 62);
+}
+#house5 .wall .camera {
+  top: 434px;
+  left: 410px;
+  width: 3.5px;
+  height: 3.5px;
+  border: 1.5px solid rgb(228, 230, 232);
+  border-radius: 50%;
+  background-color: rgb(26, 30, 38);
+}
+#house5 .wall .tall-window {
+  top: 337px;
+  left: 65px;
+  width: 38px;
+  height: 88px;
+  border: 2.5px solid rgb(28, 46, 46);
+  box-shadow: 0 0 0 0.5px rgb(10.6324324324, 17.4675675676, 17.4675675676);
+  background-color: rgb(18, 24, 34);
+  background-image: linear-gradient(to bottom, transparent 7px, rgb(47.2972972973, 77.7027027027, 77.7027027027) 7px, rgb(28, 46, 46) 9px, transparent 9px);
+}
+#house5 .wall .tall-window::after {
+  top: 90.5px;
+  left: -4px;
+  width: 46px;
+  height: 4.5px;
+  background-image: linear-gradient(to bottom, rgb(70, 82, 94), rgb(38, 46, 56));
+}
+#house5 .wall .tall-window:nth-child(30) {
+  left: 137.5px;
+}
+#house5 .wall .tall-window:nth-child(31) {
+  left: 210px;
+}
+#house5 .wall .tall-window:nth-child(32) {
+  left: 281px;
+}
+#house5 .wall .tall-window .pendant {
+  top: 9px;
+  left: 18.5px;
+  width: 0.75px;
+  height: 26px;
+  background-color: rgb(74, 74, 78);
+}
+#house5 .wall .tall-window .pendant::before {
+  top: 25px;
+  left: -4px;
+  width: 9px;
+  height: 6.5px;
+  background-image: linear-gradient(to bottom, rgb(206, 200, 188), rgb(250, 242, 220));
+  clip-path: polygon(40% 0, 60% 0, 100% 80%, 100% 100%, 0 100%, 0 80%);
+}
+#house5 .wall .tall-window .flowers {
+  z-index: 1;
+  top: 68px;
+  left: -4.5px;
+  width: 47px;
+  height: 24px;
+}
+#house5 .wall .tall-window .flowers::before {
+  top: 7px;
+  bottom: 0;
+  left: 6px;
+  right: 6px;
+  border-radius: 50% 50% 0 0/45% 45% 0 0;
+  background-color: rgb(38, 54, 40);
+}
+#house5 .wall .tall-window .flowers::after {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(ellipse 4px 3px at 47.4534% 4%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 48.6009163636% 6.1763636364%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 59.1332792727% 8.3527272727%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 53.2930647273% 10.5290909091%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 37.5913570909% 12.7054545455%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 65.17656% 14.8818181818%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 64.1537149091% 17.0581818182%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 41.4087447273% 19.2345454545%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 59.0861781818% 21.4109090909%, rgb(42, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 28.4233221818% 23.5872727273%, rgb(42, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 72.6957818182% 25.7636363636%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 36.762048% 27.94%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 52.7689047273% 30.1163636364%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 78.9658167273% 32.2927272727%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 65.1059083636% 34.4690909091%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 24.8221963636% 36.6454545455%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 49.9964007273% 38.8218181818%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 12.6327272727% 40.9981818182%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 87.9924% 43.1745454545%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 60.3588% 45.3509090909%, rgb(42, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 29.271% 47.5272727273%, rgb(42, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 15.4542% 49.7036363636%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 39.6336% 51.88%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 43.0878% 54.0563636364%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 46.542% 56.2327272727%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 70.7214% 58.4090909091%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 56.9046% 60.5854545455%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 25.8168% 62.7618181818%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 77.6298% 64.9381818182%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 74.1756% 67.1145454545%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 36.1794% 69.2909090909%, rgb(42, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 63.813% 71.4672727273%, rgb(42, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 18.9084% 73.6436363636%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 81.084% 75.82%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 32.7252% 77.9963636364%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 53.4504% 80.1727272727%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 84.5382% 82.3490909091%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 67.2672% 84.5254545455%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 22.3626% 86.7018181818%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 49.9962% 88.8781818182%, rgb(78, 100, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 12% 91.0545454545%, rgb(112, 128, 86) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 87.9924% 93.2309090909%, rgb(42, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 60.3588% 95.4072727273%, rgb(42, 62, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 29.271% 97.5836363636%, rgb(112, 128, 86) 82%, transparent 92%);
+}
+#house5 .wall .low-window {
+  top: 440px;
+  left: 66.5px;
+  width: 36px;
+  height: 53px;
+  border: 2.5px solid rgb(28, 46, 46);
+  box-shadow: 0 0 0 0.5px rgb(10.6324324324, 17.4675675676, 17.4675675676);
+  background-color: rgb(18, 24, 34);
+  background-image: linear-gradient(to bottom, rgb(52, 62, 72) 13px, rgb(28, 46, 46) 13px, rgb(28, 46, 46) 15px, transparent 15px);
+}
+#house5 .wall .low-window:nth-child(34) {
+  left: 139px;
+}
+#house5 .wall .low-window:nth-child(35) {
+  left: 211.5px;
+}
+#house5 .wall .low-window:nth-child(36) {
+  left: 283px;
+}
+#house5 .wall .chalkboard {
+  top: 429.5px;
+  left: 257px;
+  width: 22px;
+  height: 42px;
+  background-color: rgb(26, 32, 38);
+  background-image: linear-gradient(rgba(206, 214, 216, 0.75), rgba(206, 214, 216, 0.75)), linear-gradient(rgba(206, 214, 216, 0.75), rgba(206, 214, 216, 0.75)), linear-gradient(rgba(206, 214, 216, 0.75), rgba(206, 214, 216, 0.75)), linear-gradient(rgba(206, 214, 216, 0.75), rgba(206, 214, 216, 0.75)), linear-gradient(rgba(206, 214, 216, 0.75), rgba(206, 214, 216, 0.75));
+  background-size: 15px 1.25px, 10px 1.25px, 12px 1.25px, 8px 1.25px, 11px 1.25px;
+  background-position: 50% 9px, 50% 15px, 50% 21px, 50% 27px, 50% 33px;
+  background-repeat: no-repeat;
+  clip-path: polygon(0 12%, 16% 9%, 30% 2%, 50% 0, 70% 2%, 84% 9%, 100% 12%, 100% 100%, 0 100%);
+}
+#house5 .wall .front-door {
+  top: 335.5px;
+  left: 352.5px;
+  width: 44px;
+  height: 145.5px;
+  background-color: rgb(26, 52, 50);
+  box-shadow: 0 0 0 0.5px rgb(10.6324324324, 17.4675675676, 17.4675675676);
+  background-image: linear-gradient(to bottom, rgb(28, 46, 46) 27px, rgb(43.4378378378, 71.3621621622, 71.3621621622) 27.5px, rgb(28, 46, 46) 30.5px, rgb(12, 20, 22) 31px, transparent 39px), linear-gradient(to right, rgb(28, 46, 46) 3px, rgb(14, 26, 26) 3px, transparent 4px, transparent 21px, rgb(34.5, 69, 66.3461538462) 21px, rgb(12, 24, 24) 22px, rgb(34.5, 69, 66.3461538462) 23px, transparent 23px, transparent 40px, rgb(14, 26, 26) 41px, rgb(28, 46, 46) 41px);
+}
+#house5 .wall .front-door::before {
+  top: 3.5px;
+  left: 3.5px;
+  width: 37px;
+  height: 22px;
+  background-color: rgb(58, 70, 74);
+  background-image: radial-gradient(circle at 50% 100%, rgb(43.4378378378, 71.3621621622, 71.3621621622) 4px, rgb(28, 46, 46) 4.5px, rgb(28, 46, 46) 6px, transparent 6px), repeating-conic-gradient(from -92deg at 50% 100%, rgb(28, 46, 46) 0deg 4deg, transparent 4deg 22.5deg);
+}
+#house5 .wall .front-door::after {
+  top: 41px;
+  left: 6.5px;
+  width: 31px;
+  height: 101px;
+  background-image: linear-gradient(to bottom, rgb(12, 28, 28) 1px, transparent 1px, transparent 94%, rgb(41.3, 82.6, 79.4230769231) 94%), linear-gradient(to right, rgb(12, 28, 28) 1px, rgb(31.1, 62.2, 59.8076923077) 1px, rgb(31.1, 62.2, 59.8076923077) 12px, rgb(41.3, 82.6, 79.4230769231) 12px);
+  background-size: 13px 21px;
+  background-repeat: space;
+}
+#house5 .wall .steps {
+  top: 481px;
+  left: 345px;
+  width: 59px;
+  height: 33px;
+  background-image: linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px), linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px), linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px);
+  background-size: 45px 11px, 52px 11px, 59px 11px;
+  background-position: 50% 0px, 50% 11px, 50% 22px;
+  background-repeat: no-repeat;
+  filter: drop-shadow(0 1.5px 1px rgba(10, 12, 16, 0.45));
+}
+#house5 .wall .drainpipe {
+  z-index: 1;
+  top: -14px;
+  left: 4.5px;
+  width: 3.5px;
+  height: 519px;
+  background-image: linear-gradient(to right, rgb(70, 82, 98), rgb(130, 142, 156) 45%, rgb(60, 70, 86));
+}
+#house5 .wall .drainpipe::before {
+  top: 45px;
+  left: -0.75px;
+  width: 5px;
+  height: 1.5px;
+  background-color: rgb(150, 160, 172);
+  box-shadow: 0 150px 0 rgb(150, 160, 172), 0 300px 0 rgb(150, 160, 172), 0 425px 0 rgb(150, 160, 172);
+}
+#house5 .wall .drainpipe.right {
+  left: 417.5px;
+}
+#house5 .flagpole {
+  z-index: 2;
+  top: 451px;
+  left: 397px;
+  width: 2px;
+  height: 53px;
+  background-image: linear-gradient(to right, rgb(250, 250, 248), rgb(178, 184, 192));
+  transform: rotate(14deg);
+  transform-origin: bottom;
+}
+#house5 .flagpole::before {
+  top: -3px;
+  left: -0.75px;
+  width: 3.5px;
+  height: 3.5px;
+  border-radius: 50%;
+  background-image: radial-gradient(circle at 35% 35%, rgb(244, 214, 130), rgb(176, 130, 48));
+}
+#house5 .flagpole::after {
+  bottom: -1.5px;
+  left: -1px;
+  width: 4px;
+  height: 6px;
+  border-radius: 1px;
+  background-color: rgb(40, 46, 54);
+}
+#house5 .flagpole .flag {
+  top: 0.5px;
+  left: 2px;
+  width: 30px;
+  height: 26.5px;
+  filter: drop-shadow(0.5px 1px 0.75px rgba(20, 26, 44, 0.4));
+}
+#house5 .flagpole .flag::before, #house5 .flagpole .flag::after {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(to right, rgba(40, 10, 30, 0.28) 0, transparent 22%, transparent 38%, rgba(40, 10, 30, 0.28) 54%, transparent 76%, transparent 90%, rgba(40, 10, 30, 0.28));
+}
+#house5 .flagpole .flag::before {
+  background-color: rgb(248, 248, 246);
+  clip-path: path("M0 2L2.5 1.0277777778L5 0.4444444444L7.5 0.25L10 0.4444444444L12.5 1.0277777778L15 2L17.5 2.9722222222L20 3.5555555556L22.5 3.75L25 3.5555555556L27.5 2.9722222222L30 2L30 24.5L27.5 25.4722222222L25 26.0555555556L22.5 26.25L20 26.0555555556L17.5 25.4722222222L15 24.5L12.5 23.5277777778L10 22.9444444444L7.5 22.75L5 22.9444444444L2.5 23.5277777778L0 24.5Z");
+}
+#house5 .flagpole .flag::after {
+  background-color: rgb(204, 22, 46);
+  clip-path: path("M0 2L0.7916666667 1.6500540123L1.5833333333 1.3391049383L2.375 1.0671527778L3.1666666667 0.8341975309L3.9583333333 0.6402391975L4.75 0.4852777778L5.5416666667 0.3693132716L6.3333333333 0.292345679L7.125 0.254375L7.9166666667 0.2554012346L8.7083333333 0.2954243827L9.5 0.3744444444L9.5 9.8744444444L8.7083333333 9.7954243827L7.9166666667 9.7554012346L7.125 9.754375L6.3333333333 9.792345679L5.5416666667 9.8693132716L4.75 9.9852777778L3.9583333333 10.1402391975L3.1666666667 10.3341975309L2.375 10.5671527778L1.5833333333 10.8391049383L0.7916666667 11.1500540123L0 11.5ZM13 1.1911111111L14.4166666667 1.7383641975L15.8333333333 2.3672839506L17.25 2.8925L18.6666666667 3.2928395062L20.0833333333 3.5683024691L21.5 3.7188888889L22.9166666667 3.7445987654L24.3333333333 3.6454320988L25.75 3.4213888889L27.1666666667 3.0724691358L28.5833333333 2.5986728395L30 2L30 11.5L28.5833333333 12.0986728395L27.1666666667 12.5724691358L25.75 12.9213888889L24.3333333333 13.1454320988L22.9166666667 13.2445987654L21.5 13.2188888889L20.0833333333 13.0683024691L18.6666666667 12.7928395062L17.25 12.3925L15.8333333333 11.8672839506L14.4166666667 11.2383641975L13 10.6911111111ZM0 15L0.7916666667 14.6500540123L1.5833333333 14.3391049383L2.375 14.0671527778L3.1666666667 13.8341975309L3.9583333333 13.6402391975L4.75 13.4852777778L5.5416666667 13.3693132716L6.3333333333 13.292345679L7.125 13.254375L7.9166666667 13.2554012346L8.7083333333 13.2954243827L9.5 13.3744444444L9.5 22.8744444444L8.7083333333 22.7954243827L7.9166666667 22.7554012346L7.125 22.754375L6.3333333333 22.792345679L5.5416666667 22.8693132716L4.75 22.9852777778L3.9583333333 23.1402391975L3.1666666667 23.3341975309L2.375 23.5671527778L1.5833333333 23.8391049383L0.7916666667 24.1500540123L0 24.5ZM13 14.1911111111L14.4166666667 14.7383641975L15.8333333333 15.3672839506L17.25 15.8925L18.6666666667 16.2928395062L20.0833333333 16.5683024691L21.5 16.7188888889L22.9166666667 16.7445987654L24.3333333333 16.6454320988L25.75 16.4213888889L27.1666666667 16.0724691358L28.5833333333 15.5986728395L30 15L30 24.5L28.5833333333 25.0986728395L27.1666666667 25.5724691358L25.75 25.9213888889L24.3333333333 26.1454320988L22.9166666667 26.2445987654L21.5 26.2188888889L20.0833333333 26.0683024691L18.6666666667 25.7928395062L17.25 25.3925L15.8333333333 24.8672839506L14.4166666667 24.2383641975L13 23.6911111111Z");
+}
+#house5 .bush {
+  z-index: 2;
+  top: 652px;
+  left: 406px;
+  width: 31px;
+  height: 57px;
+}
+#house5 .bush::before {
+  top: 7px;
+  bottom: 0;
+  left: 6.5px;
+  right: 6.5px;
+  border-radius: 50% 50% 0 0/45% 45% 0 0;
+  background-color: rgb(44, 64, 42);
+}
+#house5 .bush::after {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(ellipse 4px 3px at 47.4534% 4%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 48.59496% 6.28%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 59.204664% 8.56%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 53.328744% 10.84%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 37.424736% 13.12%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 65.41452% 15.4%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 64.403568% 17.68%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 41.242104% 19.96%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 59.27652% 22.24%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 27.941328% 24.52%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 73.2312% 26.8%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 36.434736% 29.08%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 52.840224% 31.36%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 79.739208% 33.64%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 65.522304% 35.92%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 24.10812% 38.2%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 49.996296% 40.48%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 12% 42.76%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 87.9924% 45.04%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 60.3588% 47.32%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 29.271% 49.6%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 15.4542% 51.88%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 39.6336% 54.16%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 43.0878% 56.44%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 46.542% 58.72%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 70.7214% 61%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 56.9046% 63.28%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 25.8168% 65.56%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 77.6298% 67.84%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 74.1756% 70.12%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 36.1794% 72.4%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 63.813% 74.68%, rgb(46, 68, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 18.9084% 76.96%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 81.084% 79.24%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 32.7252% 81.52%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 53.4504% 83.8%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 84.5382% 86.08%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 67.2672% 88.36%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 22.3626% 90.64%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 49.9962% 92.92%, rgb(84, 108, 64) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 12% 95.2%, rgb(112, 132, 80) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 87.9924% 97.48%, rgb(46, 68, 42) 82%, transparent 92%);
 }
 
 #house7 {
@@ -689,7 +1337,7 @@ body {
   height: 44px;
   background-image: linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px), linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px), linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px), linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px);
   background-size: 43.5px 11px, 50.5px 11px, 57.5px 11px, 64.5px 11px;
-  background-position: 50% 0, 50% 11px, 50% 22px, 50% 33px;
+  background-position: 50% 0px, 50% 11px, 50% 22px, 50% 33px;
   background-repeat: no-repeat;
   filter: drop-shadow(0 1.5px 1px rgba(10, 12, 16, 0.45));
 }
@@ -3354,7 +4002,7 @@ body {
   flex-shrink: 0;
   height: 150px;
   margin: 0 -8px;
-  min-width: calc(2146px + 16px);
+  min-width: calc(2570px + 16px);
   background-color: rgb(84, 86, 88);
   background-image: linear-gradient(to bottom, rgb(26, 28, 30) 25px, rgba(26, 28, 30, 0.75) 39px, transparent 75px), repeating-linear-gradient(to bottom, rgb(49.1302325581, 50.3, 51.4697674419) 0, rgb(49.1302325581, 50.3, 51.4697674419) 1.5px, rgb(96.4534883721, 98.75, 101.0465116279) 2px, rgb(84, 86, 88) 13px);
 }
@@ -3380,7 +4028,7 @@ body {
   flex: 1 0 auto;
   height: 230px;
   margin: 0 -8px;
-  min-width: calc(2146px + 16px);
+  min-width: calc(2570px + 16px);
   background-image: linear-gradient(to bottom, rgb(6, 9, 12) 0, rgb(13, 23, 31) 20px, rgb(13, 23, 31) 55px, rgb(36, 60, 76) 230px);
 }
 .canal::before, .canal::after {
@@ -3390,9 +4038,9 @@ body {
 .canal::before {
   top: 45px;
   left: calc(25px + 8px);
-  width: 1974px;
+  width: 2398px;
   height: 165px;
-  background-image: linear-gradient(to right, rgba(212, 179, 114, 0) 0, rgb(212, 179, 114) 30px, rgb(212, 179, 114) 372.5px, rgb(99, 122, 159) 384.5px, rgb(99, 122, 159) 661.5px, rgb(118, 66, 76) 673.5px, rgb(118, 66, 76) 1024px, rgb(210, 194, 148) 1036px, rgb(210, 194, 148) 1317.5px, rgb(92, 130, 90) 1329.5px, rgb(92, 130, 90) 1577px, rgb(180, 140, 73) 1589px, rgb(180, 140, 73) 1944px, rgba(180, 140, 73, 0) 1974px);
+  background-image: linear-gradient(to right, rgba(92, 119, 163, 0) 0, rgb(92, 119, 163) 30px, rgb(92, 119, 163) 418px, rgb(212, 179, 114) 430px, rgb(212, 179, 114) 796.5px, rgb(99, 122, 159) 808.5px, rgb(99, 122, 159) 1085.5px, rgb(118, 66, 76) 1097.5px, rgb(118, 66, 76) 1448px, rgb(210, 194, 148) 1460px, rgb(210, 194, 148) 1741.5px, rgb(92, 130, 90) 1753.5px, rgb(92, 130, 90) 2001px, rgb(180, 140, 73) 2013px, rgb(180, 140, 73) 2368px, rgba(180, 140, 73, 0) 2398px);
   opacity: 0.32;
   filter: blur(7px);
   mask-image: linear-gradient(to bottom, transparent, black 35%, black 55%, transparent);
