@@ -201,7 +201,7 @@ $house11inside: rgb(22, 29, 40);
         0 0,
         0 0,
         8px * $zoom 7px * $zoom;
-      clip-path: polygon(8% 0, 82% 0, 100% 22%, 100% 100%, 0 100%, 0 56%, 8% 48%);
+      clip-path: polygon(8% 0, 92% 0, 92% 48%, 100% 56%, 100% 100%, 0 100%, 0 56%, 8% 48%);
     }
 
     // The seagull on top of the last roof window
@@ -332,12 +332,6 @@ $house11inside: rgb(22, 29, 40);
       height: 588px * $zoom;
       background-color: $house11red;
       background-image:
-        // worn patches
-
-        radial-gradient(ellipse at 28% 34%, rgba(60, 20, 32, 0.22), transparent 24%),
-        radial-gradient(ellipse at 74% 62%, rgba(150, 84, 90, 0.22), transparent 28%),
-        radial-gradient(ellipse at 12% 78%, rgba(150, 84, 90, 0.18), transparent 22%),
-        radial-gradient(ellipse at 88% 24%, rgba(60, 20, 32, 0.2), transparent 22%),
         repeating-linear-gradient(
           to bottom,
           $mortar 0,
@@ -349,17 +343,9 @@ $house11inside: rgb(22, 29, 40);
         conic-gradient(from 270deg at (2px * $zoom) 50%, $mortar 90deg, transparent 0);
       background-size:
         auto,
-        auto,
-        auto,
-        auto,
-        auto,
         20px * $zoom 16px * $zoom,
         20px * $zoom 16px * $zoom;
       background-position:
-        0 0,
-        0 0,
-        0 0,
-        0 0,
         0 0,
         0 0,
         10px * $zoom 8px * $zoom;

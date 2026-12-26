@@ -1,11 +1,11 @@
 ---
 name: build-house
-description: Build or improve a house in the CSS Nyhavn from its reference photo. Use when asked to add, start, finish or add details to a house (house 9, "the next house", a chimney, a sign, windows), or to match something on a house to the photo.
+description: Build or improve a house in the CSS Nyhavn from its reference photo. Use when asked to add, start, finish or add details to a house (house 7, "the next house", a chimney, a sign, windows), or to match something on a house to the photo.
 ---
 
 # Build a Nyhavn house
 
-Each house is drawn in plain HTML and SCSS, with no images, and measured from its photo in `images/house<N>.png`. Houses 11, 13, 15 and 17 are finished: read `scss/_house11.scss`, `scss/_house13.scss`, `scss/_house15.scss`, `scss/_house17.scss` and their markup in `index.html` first, and match their style.
+Each house is drawn in plain HTML and SCSS, with no images, and measured from its photo in `images/house<N>.png`. Houses 9, 11, 13, 15 and 17 are finished: read `scss/_house9.scss`, `scss/_house11.scss`, `scss/_house13.scss`, `scss/_house15.scss`, `scss/_house17.scss` and their markup in `index.html` first, and match their style.
 
 ## How things fit together
 
@@ -22,8 +22,8 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 1. **Check the starting point.** Run `git status`, and leave the user's own changes and staged files alone. Run `npm ci` if `node_modules` is missing.
 2. **Look at the photo**, first whole, then zoomed in on the roof, each row of windows, the sign and the ground floor. Note the x, y, width and height of each part.
 
-       .claude/skills/build-house/scripts/photo.sh crop images/house9.png 20 670 400 300 3 /tmp/rows.png
-       .claude/skills/build-house/scripts/photo.sh colour images/house9.png 140 820
+       .claude/skills/build-house/scripts/photo.sh crop images/house7.png 20 670 400 300 3 /tmp/rows.png
+       .claude/skills/build-house/scripts/photo.sh colour images/house7.png 140 820
 
    Sample the colours, don't judge them by eye: the photos look more vivid than their pixel values.
 
@@ -58,12 +58,16 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 - **Open windows:** a dark opening in `::before`, plus a child element turned with `perspective() rotateY()` around its hinge.
 - **Signs:** real text in Times New Roman, or whatever fits the lettering. Compare the letter heights: in HEERING the H and G are bigger than the rest.
 - **Bricks:** a repeating gradient for the courses and two offset `conic-gradient` layers for the joints. Full-height joint lines make a grid instead of staggered bricks.
+- **Gables:** the outline of the wall is a `clip-path` on its `::after`, with a slightly bigger, darker copy in `::before` as the edge. See the `gable` mixin in 9.
 - **Odd outlines** (chimneys, flags, lampshades): `clip-path: polygon()`, or `mask-image` for wavy edges.
 
 ## What to include
 
 - Include what belongs to the building: signs, lamps, menu boards, drainpipes, aerials, flags.
 - Let bushes overlap the houses on both sides, as `.bush` on 13 does. Cutting one off at the edge of its house leaves a hard line.
+- Draw every house straight on, as if seen from directly in front. The photos show some sides, chimneys, blinds and window frames at an angle: make those straight and even.
+- Keep each house to its own plot. Leave out the sides and roofs of the houses next door and behind, even where the photo shows them.
+- Keep walls and roofs clean: no blotches, stains or worn paint.
 - Leave out people, umbrellas, boats and parked things.
 - Keep the glass in each row of windows the same colour, even where the photo has curtains or reflections. An open window is the exception.
 - Where something is hidden, estimate it from what is visible, and tell the user which parts are guesses. Don't make up lettering you can't read.
