@@ -13,7 +13,10 @@ cut_out() { # image x y width height out
     echo "Crop must end before the edge of the photo (${image_width}x${image_height})" >&2
     exit 1
   fi
-  sips -c "$5" "$4" --cropOffset "$3" "$2" "$1" --out "$6" >/dev/null
+  # sips ignores an offset of 0 0 and crops from the middle, so start one pixel in
+  local y=$3
+  if (($2 == 0 && $3 == 0)); then y=1; fi
+  sips -c "$5" "$4" --cropOffset "$y" "$2" "$1" --out "$6" >/dev/null
 }
 
 case "${1:-}" in
