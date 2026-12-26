@@ -1,15 +1,31 @@
 {
   "name": "nyhavn",
-  "version": "1.0.0",
+  "version": "0.0.0",
   "description": "Nyhavn in CSS",
+  "homepage": "https://www.druewilding.com/nyhavn/",
+  "bugs": {
+    "url": "https://github.com/druewilding/nyhavn/issues"
+  },
+  "license": "ISC",
+  "author": "Drue Wilding",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/druewilding/nyhavn.git"
+  },
+  "type": "module",
   "scripts": {
-    "build": "sass scss:css --style compressed --silence-deprecation=color-functions",
-    "dev": "concurrently \"sass --watch scss:css --silence-deprecation=color-functions\" \"serve .\""
+    "build": "rm -rf dist && mkdir dist && cp -R index.html images dist/ && sass scss:dist/css --style compressed --no-source-map --silence-deprecation=color-functions",
+    "dev": "concurrently \"sass --watch scss:css --silence-deprecation=color-functions\" \"serve --listen 7889\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "package:lint": "npx npm-package-json-lint ."
   },
   "devDependencies": {
-    "concurrently": "^10.0.3",
-    "sass": "^1.101.0",
-    "serve": "^14.2.6"
+    "concurrently": "10.0.3",
+    "eslint-config-plus-prettier": "6.0.1",
+    "sass": "1.101.0",
+    "serve": "14.2.6"
   },
-  "private": true
+  "private": true,
+  "prettier": "eslint-config-plus-prettier/prettier"
 }

@@ -18,7 +18,8 @@ $house15inside: rgb(24, 27, 32);
     height: 180px * $zoom;
     border-top: 3px * $zoom solid darken($house15rooftile, 20%);
     background-color: $house15rooftile;
-    background-image: linear-gradient(
+    background-image:
+      linear-gradient(
         to right,
         darken($house15rooftile, 20%) 0,
         darken($house15rooftile, 20%) 3px * $zoom,
@@ -92,7 +93,8 @@ $house15inside: rgb(24, 27, 32);
       top: 30px * $zoom;
       background-color: $house15windowpane;
       border: 6px * $zoom solid $house15windowframe;
-      background-image: linear-gradient(
+      background-image:
+        linear-gradient(
           to bottom,
           transparent 32%,
           $house15windowframe 32%,
@@ -104,13 +106,7 @@ $house15inside: rgb(24, 27, 32);
           transparent 72%,
           transparent
         ),
-        linear-gradient(
-          to right,
-          transparent 44%,
-          $house15windowframe 44%,
-          $house15windowframe 56%,
-          transparent 56%
-        );
+        linear-gradient(to right, transparent 44%, $house15windowframe 44%, $house15windowframe 56%, transparent 56%);
 
       // gable above each dormer
       &::before {
@@ -122,8 +118,12 @@ $house15inside: rgb(24, 27, 32);
         border-bottom: 20px * $zoom solid $house15windowframe;
       }
 
-      &:nth-child(1) { left: 125px * $zoom; }
-      &:nth-child(2) { left: 316px * $zoom; }
+      &:nth-child(1) {
+        left: 125px * $zoom;
+      }
+      &:nth-child(2) {
+        left: 316px * $zoom;
+      }
     }
   }
 
@@ -161,7 +161,8 @@ $house15inside: rgb(24, 27, 32);
       background-color: $house15inside;
       border: 6px * $zoom solid $house15white;
       box-shadow: 0 0 0 1px * $zoom darken($house15green, 12%);
-      background-image: linear-gradient(
+      background-image:
+        linear-gradient(
           to bottom,
           transparent 31%,
           $house15white 31%,
@@ -172,27 +173,32 @@ $house15inside: rgb(24, 27, 32);
           $house15white 72%,
           transparent 72%
         ),
-        linear-gradient(
-          to right,
-          transparent 40%,
-          $house15white 40%,
-          $house15white 60%,
-          transparent 60%
-        );
+        linear-gradient(to right, transparent 40%, $house15white 40%, $house15white 60%, transparent 60%);
 
       // Five columns
-      &:nth-child(5n + 1) { left: 27px * $zoom; }
-      &:nth-child(5n + 2) { left: 124px * $zoom; }
-      &:nth-child(5n + 3) { left: 221px * $zoom; }
-      &:nth-child(5n + 4) { left: 319px * $zoom; }
-      &:nth-child(5n + 5) { left: 418px * $zoom; }
+      &:nth-child(5n + 1) {
+        left: 27px * $zoom;
+      }
+      &:nth-child(5n + 2) {
+        left: 124px * $zoom;
+      }
+      &:nth-child(5n + 3) {
+        left: 221px * $zoom;
+      }
+      &:nth-child(5n + 4) {
+        left: 319px * $zoom;
+      }
+      &:nth-child(5n + 5) {
+        left: 418px * $zoom;
+      }
 
       // Top row, reflecting the sky, with evenly spaced thin bars
       &:nth-child(-n + 5) {
         top: 8px * $zoom;
         height: 84px * $zoom;
         background-color: $house15windowpane;
-        background-image: linear-gradient(
+        background-image:
+          linear-gradient(
             to bottom,
             transparent 32%,
             $house15white 32%,
@@ -203,13 +209,7 @@ $house15inside: rgb(24, 27, 32);
             $house15white 68%,
             transparent 68%
           ),
-          linear-gradient(
-            to right,
-            transparent 38%,
-            $house15white 38%,
-            $house15white 62%,
-            transparent 62%
-          );
+          linear-gradient(to right, transparent 38%, $house15white 38%, $house15white 62%, transparent 62%);
       }
 
       // Sills under the middle row
@@ -271,7 +271,8 @@ $house15inside: rgb(24, 27, 32);
         width: 9px * $zoom;
         height: 8px * $zoom;
         background-color: rgb(94, 108, 104);
-        box-shadow: 98px * $zoom 0 rgb(94, 108, 104),
+        box-shadow:
+          98px * $zoom 0 rgb(94, 108, 104),
           196px * $zoom 0 rgb(94, 108, 104),
           294px * $zoom 0 rgb(94, 108, 104);
       }
@@ -324,23 +325,22 @@ $house15inside: rgb(24, 27, 32);
       &:nth-child(19) {
         left: 55px * $zoom;
         width: 125px * $zoom;
-        background-image: linear-gradient(
+        background-image:
+          linear-gradient(
             to bottom,
             transparent 30%,
             $house15windowframe 30%,
             $house15windowframe 34%,
             transparent 34%
           ),
-          linear-gradient(
-            to right,
-            transparent 48%,
-            $house15windowframe 48%,
-            $house15windowframe 52%,
-            transparent 52%
-          );
+          linear-gradient(to right, transparent 48%, $house15windowframe 48%, $house15windowframe 52%, transparent 52%);
       }
-      &:nth-child(23) { left: 320px * $zoom; }
-      &:nth-child(24) { left: 418px * $zoom; }
+      &:nth-child(23) {
+        left: 320px * $zoom;
+      }
+      &:nth-child(24) {
+        left: 418px * $zoom;
+      }
     }
 
     // Menu boards on either side of the door
@@ -351,8 +351,12 @@ $house15inside: rgb(24, 27, 32);
       background-color: rgb(196, 202, 206);
       border: 4px * $zoom solid $house15inside;
 
-      &:nth-child(20) { left: 193px * $zoom; }
-      &:nth-child(22) { left: 293px * $zoom; }
+      &:nth-child(20) {
+        left: 193px * $zoom;
+      }
+      &:nth-child(22) {
+        left: 293px * $zoom;
+      }
     }
 
     .door {

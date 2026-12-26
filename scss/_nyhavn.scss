@@ -38,7 +38,5 @@ body {
   margin-left: 50px * $zoom;
   height: 1488px * $zoom;
   font-weight: bold;
-  width: (
-      $house15width + $house17width
-    ) * $zoom;
+  width: ($house15width + $house17width) * $zoom;
 }
