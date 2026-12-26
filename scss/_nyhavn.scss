@@ -1,4 +1,5 @@
-$house1width: 1108px;
+// The front of the corner house, and the bar next to it. The photo is wider, because it shows the side too
+$house1width: 995px;
 $house3width: 815px;
 $house5width: 848px;
 $house7width: 757px;
@@ -13,8 +14,8 @@ $pagePadding: 8px;
 // The sky and canal are at least as wide as the houses, so they still reach them when scrolling sideways
 $pageMinWidth: calc(
   #{(
-      50px + $house3width + $house5width + $house7width + $house9width + $house11width + $house13width + $house15width +
-        $house17width
+      50px + $house1width + $house3width + $house5width + $house7width + $house9width + $house11width + $house13width +
+        $house15width + $house17width
     ) *
     $zoom} + #{$pagePadding * 2}
 );
@@ -45,8 +46,8 @@ body {
   height: 1488px * $zoom;
   font-weight: bold;
   width: (
-      $house3width + $house5width + $house7width + $house9width + $house11width + $house13width + $house15width +
-        $house17width
+      $house1width + $house3width + $house5width + $house7width + $house9width + $house11width + $house13width +
+        $house15width + $house17width
     ) *
     $zoom;
 }
