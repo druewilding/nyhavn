@@ -11,15 +11,6 @@ $house7gold: rgb(206, 170, 116);
 $house7dragon: rgb(104, 170, 192);
 $house7aerial: rgb(66, 62, 76);
 
-// An outline made of points, measured in photo pixels
-@mixin shape($list) {
-  $points: ();
-  @each $x, $y in $list {
-    $points: append($points, ($x * 1px * $zoom) ($y * 1px * $zoom), comma);
-  }
-  clip-path: polygon(evenodd, $points);
-}
-
 // The plank behind HONG-KONG: curved shoulders at the sides and scallops along the bottom
 @mixin plank {
   $points: ();
@@ -1048,35 +1039,10 @@ $house7aerial: rgb(66, 62, 76);
       }
     }
 
-    // Four steps, each wider than the one above, coming out onto the pavement
     .steps {
       top: 706px * $zoom;
       left: 233px * $zoom;
-      width: 129px * $zoom;
-      height: 88px * $zoom;
-      // The top of each step is light, and its front is darker
-      $step: linear-gradient(
-        to bottom,
-        rgb(184, 179, 168) 0,
-        rgb(168, 163, 153) 8px * $zoom,
-        rgb(196, 191, 180) 8px * $zoom,
-        rgb(132, 128, 121) 10px * $zoom,
-        rgb(108, 105, 101) 20px * $zoom,
-        rgb(72, 70, 70) 22px * $zoom
-      );
-      background-image: $step, $step, $step, $step;
-      background-size:
-        87px * $zoom 22px * $zoom,
-        101px * $zoom 22px * $zoom,
-        115px * $zoom 22px * $zoom,
-        129px * $zoom 22px * $zoom;
-      background-position:
-        50% 0,
-        50% (22px * $zoom),
-        50% (44px * $zoom),
-        50% (66px * $zoom);
-      background-repeat: no-repeat;
-      filter: drop-shadow(0 (3px * $zoom) (2px * $zoom) rgba(10, 12, 16, 0.45));
+      @include steps(87px, 4);
     }
 
     // Cellar windows, with lettering around a white shell. The words are too small to read
