@@ -839,6 +839,49 @@ body {
 #house9 .wall .post.right {
   left: 157.5px;
 }
+#house9 .bush {
+  z-index: 2;
+  top: 648px;
+  left: -17px;
+  width: 33px;
+  height: 61px;
+}
+#house9 .bush::before {
+  top: 7px;
+  bottom: 0;
+  left: 7px;
+  right: 7px;
+  border-radius: 50% 50% 0 0/45% 45% 0 0;
+  background-color: rgb(52, 72, 40);
+}
+#house9 .bush::after {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(ellipse 4px 3px at 47.4534% 4%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 48.6009163636% 6.1763636364%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 59.1332792727% 8.3527272727%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 53.2930647273% 10.5290909091%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 37.5913570909% 12.7054545455%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 65.17656% 14.8818181818%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 64.1537149091% 17.0581818182%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 41.4087447273% 19.2345454545%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 59.0861781818% 21.4109090909%, rgb(56, 78, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 28.4233221818% 23.5872727273%, rgb(56, 78, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 72.6957818182% 25.7636363636%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 36.762048% 27.94%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 52.7689047273% 30.1163636364%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 78.9658167273% 32.2927272727%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 65.1059083636% 34.4690909091%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 24.8221963636% 36.6454545455%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 49.9964007273% 38.8218181818%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 12.6327272727% 40.9981818182%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 87.9924% 43.1745454545%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 60.3588% 45.3509090909%, rgb(56, 78, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 29.271% 47.5272727273%, rgb(56, 78, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 15.4542% 49.7036363636%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 39.6336% 51.88%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 43.0878% 54.0563636364%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 46.542% 56.2327272727%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 70.7214% 58.4090909091%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 56.9046% 60.5854545455%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 25.8168% 62.7618181818%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 77.6298% 64.9381818182%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 74.1756% 67.1145454545%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 36.1794% 69.2909090909%, rgb(56, 78, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 63.813% 71.4672727273%, rgb(56, 78, 42) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 18.9084% 73.6436363636%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 81.084% 75.82%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 32.7252% 77.9963636364%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 53.4504% 80.1727272727%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 84.5382% 82.3490909091%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 67.2672% 84.5254545455%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 22.3626% 86.7018181818%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 49.9962% 88.8781818182%, rgb(98, 118, 62) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 12% 91.0545454545%, rgb(126, 140, 78) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 87.9924% 93.2309090909%, rgb(56, 78, 42) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 60.3588% 95.4072727273%, rgb(56, 78, 42) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 29.271% 97.5836363636%, rgb(126, 140, 78) 82%, transparent 92%);
+}
+#house9 .bush.right {
+  top: 653px;
+  left: 275px;
+  width: 28px;
+  height: 56px;
+}
+#house9 .bush.right::before {
+  top: 7px;
+  bottom: 0;
+  left: 6px;
+  right: 6px;
+  border-radius: 50% 50% 0 0/45% 45% 0 0;
+  background-color: rgb(24, 38, 32);
+}
+#house9 .bush.right::after {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(ellipse 4px 3px at 47.4534% 4%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 48.5811663158% 6.52%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 59.369976% 9.04%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 53.4113696842% 11.56%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 37.0388766316% 14.08%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 65.9655852632% 16.6%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 64.9821751579% 19.12%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 40.8561991579% 21.64%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 59.7173115789% 24.16%, rgb(26, 44, 36) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 26.8251309474% 26.68%, rgb(26, 44, 36) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 74.4711157895% 29.2%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 35.6767503158% 31.72%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 53.0053844211% 34.24%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 81.5302193684% 36.76%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 66.4865886316% 39.28%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 22.4544694737% 41.8%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 49.9962% 44.32%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 12% 46.84%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 87.9924% 49.36%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 60.3588% 51.88%, rgb(26, 44, 36) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 29.271% 54.4%, rgb(26, 44, 36) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 15.4542% 56.92%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 39.6336% 59.44%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 43.0878% 61.96%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 46.542% 64.48%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 70.7214% 67%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4px at 56.9046% 69.52%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4px 4.5px at 25.8168% 72.04%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3px at 77.6298% 74.56%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3.5px at 74.1756% 77.08%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 4px 4px at 36.1794% 79.6%, rgb(26, 44, 36) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4.5px at 63.813% 82.12%, rgb(26, 44, 36) 82%, transparent 92%), radial-gradient(ellipse 5.5px 3px at 18.9084% 84.64%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 4px 3.5px at 81.084% 87.16%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4.75px 4px at 32.7252% 89.68%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 5.5px 4.5px at 53.4504% 92.2%, rgb(44, 66, 48) 82%, transparent 92%), radial-gradient(ellipse 4px 3px at 84.5382% 94.72%, rgb(62, 84, 54) 82%, transparent 92%), radial-gradient(ellipse 4.75px 3.5px at 67.2672% 97.24%, rgb(44, 66, 48) 82%, transparent 92%);
+}
 #house9 .bunting {
   z-index: 2;
   top: 445px;

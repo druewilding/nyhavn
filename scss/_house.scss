@@ -17,3 +17,43 @@
     }
   }
 }
+
+// The leaves of a bush: the shade in the middle, four leaf colours, how many leaves, and
+// how far in from the sides the shade is
+@mixin bush($shade, $colors, $count, $inset) {
+  // Shade in the middle
+  &::before {
+    top: 14px * $zoom;
+    bottom: 0;
+    left: $inset * $zoom;
+    right: $inset * $zoom;
+    border-radius: 50% 50% 0 0 / 45% 45% 0 0;
+    background-color: $shade;
+  }
+
+  // Scattered leaves, spreading out further down and sticking out past the shade
+  &::after {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    $leaves: ();
+    @for $i from 0 to $count {
+      $down: $i * 1.008 / $count;
+      $spread: if($down < 0.4, 14% + 60% * $down, 38%);
+      $x: 50% + $spread * ((($i * $i * $i + 9) % 23) * 0.0909 - 1);
+      $y: 4% + 95% * $down;
+      $color: nth($colors, ($i * $i * 5 + $i * 3) % 11 % 4 + 1);
+      $leaves: append(
+        $leaves,
+        radial-gradient(
+          ellipse ((8px + $i % 3 * 1.5) * $zoom) ((6px + $i % 4) * $zoom) at $x $y,
+          $color 82%,
+          transparent 92%
+        ),
+        comma
+      );
+    }
+    background-image: $leaves;
+  }
+}

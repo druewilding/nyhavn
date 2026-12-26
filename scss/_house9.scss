@@ -1129,6 +1129,25 @@ $house9cloth: rgb(188, 194, 198);
     }
   }
 
+  // Bushes at both corners, in front of the houses next door
+  .bush {
+    z-index: 2;
+    top: 1296px * $zoom;
+    left: -34px * $zoom;
+    width: 66px * $zoom;
+    height: 122px * $zoom;
+    @include bush(rgb(52, 72, 40), (rgb(98, 118, 62), rgb(70, 94, 50), rgb(126, 140, 78), rgb(56, 78, 42)), 44, 14px);
+
+    // Smaller and darker
+    &.right {
+      top: 1306px * $zoom;
+      left: 550px * $zoom;
+      width: 56px * $zoom;
+      height: 112px * $zoom;
+      @include bush(rgb(24, 38, 32), (rgb(44, 66, 48), rgb(32, 52, 42), rgb(62, 84, 54), rgb(26, 44, 36)), 38, 12px);
+    }
+  }
+
   // Flags on a string across the corner, in front of house 11
   .bunting {
     z-index: 2;
