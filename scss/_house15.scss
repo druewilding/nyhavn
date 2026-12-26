@@ -284,11 +284,18 @@ $house15inside: rgb(24, 27, 32);
       font-weight: bold;
       font-size: 56px * $zoom;
       line-height: 72px * $zoom;
+      letter-spacing: -1px * $zoom;
       white-space: nowrap;
       color: $house15white;
 
+      // Big H, and a G that is nearly as big
       &::first-letter {
         font-size: 67px * $zoom;
+      }
+
+      span {
+        position: static;
+        font-size: 64px * $zoom;
       }
     }
 

@@ -4,16 +4,13 @@ $quayDark: rgb(26, 28, 30);
 $canalDeep: rgb(13, 23, 31);
 $canalWater: rgb(36, 60, 76);
 
-// At least as wide as the houses, so it still reaches them when scrolling sideways
-$canalMinWidth: calc(#{(50px + $house15width + $house17width) * $zoom} + #{$pagePadding * 2});
-
 // Wooden panels along the edge of the canal
 .quay {
   position: relative;
   flex-shrink: 0;
   height: 300px * $zoom;
   margin: 0 (-$pagePadding);
-  min-width: $canalMinWidth;
+  min-width: $pageMinWidth;
 
   // Planks
   background-color: $quayPlank;
@@ -82,7 +79,7 @@ $canalMinWidth: calc(#{(50px + $house15width + $house17width) * $zoom} + #{$page
   flex: 1 0 auto;
   height: 460px * $zoom;
   margin: 0 (-$pagePadding);
-  min-width: $canalMinWidth;
+  min-width: $pageMinWidth;
   background-image: linear-gradient(
     to bottom,
     rgb(6, 9, 12) 0,
