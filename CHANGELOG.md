@@ -1,0 +1,26 @@
+# Changelog
+
+## 1.0.0 (2026-12-26)
+
+
+### Features
+
+* Build house 15, add the canal and bring house 17 to life ([#2](https://github.com/druewilding/nyhavn/issues/2)) ([812d95d](https://github.com/druewilding/nyhavn/commit/812d95d4182284a2cb9ab7e0320b2f9752c30606))
+
+
+### Bug Fixes
+
+* Fix roof 17 gap ([2fc4f75](https://github.com/druewilding/nyhavn/commit/2fc4f759bd0ca0e1b34490d1358dd5b1d1d7e559))
+* Use even numbers for house 17 roof ([233b8af](https://github.com/druewilding/nyhavn/commit/233b8af4b4fae22bb6a9daf4c2bd04b7b77b0f7c))
+
+
+### Chores
+
+* Add a package.json and update the README ([5b3498d](https://github.com/druewilding/nyhavn/commit/5b3498d4b8c4246f693c2e36cbd00b57fe6c3cb9))
+* Add a skill for building houses ([#4](https://github.com/druewilding/nyhavn/issues/4)) ([9704fff](https://github.com/druewilding/nyhavn/commit/9704ffffa4a1ed881d6dab2f83593e0add00ab8a))
+* Update CSS ([487732b](https://github.com/druewilding/nyhavn/commit/487732becde6a1d17838cf1c55043b648a350e1f))
+
+
+### Continuous Integration
+
+* Add formatting, package linting and the shared workflows ([#3](https://github.com/druewilding/nyhavn/issues/3)) ([4c23cbf](https://github.com/druewilding/nyhavn/commit/4c23cbf783441854593c34664eab45dcdc25915c))
