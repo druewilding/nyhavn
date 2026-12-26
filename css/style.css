@@ -399,8 +399,7 @@ body {
   width: 37.5px;
   height: 61.5px;
   margin-left: -0.5px;
-  background-color: rgb(58, 67, 76);
-  background-image: linear-gradient(to right, transparent 15.5px, rgb(32, 45, 47) 15.5px, rgb(32, 45, 47) 18.25px, rgb(13.4075949367, 18.8544303797, 19.6924050633) 18.25px, rgb(13.4075949367, 18.8544303797, 19.6924050633) 19.25px, rgb(32, 45, 47) 19.25px, rgb(32, 45, 47) 22px, transparent 22px), linear-gradient(to bottom, rgb(142, 174, 200) 19px, rgb(32, 45, 47) 19px, rgb(42.3291139241, 59.5253164557, 62.1708860759) 21.5px, rgb(32, 45, 47) 24px, transparent 24px, transparent 42px, rgb(32, 45, 47) 42px, rgb(32, 45, 47) 43px, transparent 43px);
+  background-image: linear-gradient(to right, transparent 15.5px, rgb(32, 45, 47) 15.5px, rgb(32, 45, 47) 18.25px, rgb(13.4075949367, 18.8544303797, 19.6924050633) 18.25px, rgb(13.4075949367, 18.8544303797, 19.6924050633) 19.25px, rgb(32, 45, 47) 19.25px, rgb(32, 45, 47) 22px, transparent 22px), linear-gradient(to bottom, transparent 19px, rgb(32, 45, 47) 19px, rgb(42.3291139241, 59.5253164557, 62.1708860759) 21.5px, rgb(32, 45, 47) 24px, transparent 24px, transparent 42px, rgb(32, 45, 47) 42px, rgb(32, 45, 47) 43px, transparent 43px);
 }
 #house7 .wall .window:nth-child(n+6)::after {
   width: 45.5px;
@@ -433,7 +432,6 @@ body {
   left: 21px;
   width: 12.5px;
   height: 33.5px;
-  background-color: rgb(172, 158, 124);
   transform-origin: right;
   transform: perspective(150px) rotateY(58deg);
 }
@@ -686,28 +684,14 @@ body {
 }
 #house7 .wall .steps {
   top: 353px;
-  left: 127px;
-  width: 43.5px;
-  height: 35px;
-  background-image: repeating-linear-gradient(to bottom, rgb(166, 160, 148) 0, rgb(138, 134, 126) 2.5px, rgb(118, 114, 110) 7.5px, rgb(78, 76, 76) 8.75px);
-}
-#house7 .wall .handrail {
-  top: 334px;
-  left: 171px;
-  width: 1.5px;
-  height: 54px;
-  background-color: rgb(44, 42, 46);
-}
-#house7 .wall .handrail::before {
-  top: 0;
-  left: -2.5px;
-  width: 4px;
-  height: 4.5px;
-  border: 1.5px solid rgb(44, 42, 46);
-  border-bottom: 0;
-  border-left: 0;
-  border-top-right-radius: 3.5px;
-  box-sizing: border-box;
+  left: 116.5px;
+  width: 64.5px;
+  height: 44px;
+  background-image: linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px), linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px), linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px), linear-gradient(to bottom, rgb(184, 179, 168) 0, rgb(168, 163, 153) 4px, rgb(196, 191, 180) 4px, rgb(132, 128, 121) 5px, rgb(108, 105, 101) 10px, rgb(72, 70, 70) 11px);
+  background-size: 43.5px 11px, 50.5px 11px, 57.5px 11px, 64.5px 11px;
+  background-position: 50% 0, 50% 11px, 50% 22px, 50% 33px;
+  background-repeat: no-repeat;
+  filter: drop-shadow(0 1.5px 1px rgba(10, 12, 16, 0.45));
 }
 #house7 .wall .low-window {
   top: 334.5px;
@@ -806,7 +790,7 @@ body {
 #house7 .wall .street-lamp {
   z-index: 2;
   top: 207.5px;
-  left: 315px;
+  left: 304px;
   width: 20px;
   height: 180.5px;
   background-image: linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40)), linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40)), linear-gradient(to right, rgb(38, 40, 46), rgb(84, 82, 88) 45%, rgb(32, 34, 40));

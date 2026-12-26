@@ -3,7 +3,6 @@ $house7rooftile: rgb(138, 76, 66);
 $house7green: rgb(32, 45, 47);
 $house7navy: rgb(32, 43, 59);
 $house7glass: rgb(142, 174, 200);
-$house7darkglass: rgb(58, 67, 76);
 $house7inside: rgb(16, 20, 26);
 $house7lead: rgb(142, 150, 156);
 $house7chimney: rgb(112, 108, 100);
@@ -513,13 +512,12 @@ $house7aerial: rgb(66, 62, 76);
         left: 648px * $zoom;
       }
 
-      // The taller windows: sky in the upper panes, the houses across the canal in the lower ones
+      // The taller windows, with a thick bar under the upper panes
       &:nth-child(n + 6) {
         top: 200px * $zoom;
         width: 75px * $zoom;
         height: 123px * $zoom;
         margin-left: -1px * $zoom;
-        background-color: $house7darkglass;
         background-image:
           linear-gradient(
             to right,
@@ -534,7 +532,7 @@ $house7aerial: rgb(66, 62, 76);
           ),
           linear-gradient(
             to bottom,
-            $house7glass 38px * $zoom,
+            transparent 38px * $zoom,
             $house7green 38px * $zoom,
             lighten($house7green, 5%) 43px * $zoom,
             $house7green 48px * $zoom,
@@ -588,7 +586,6 @@ $house7aerial: rgb(66, 62, 76);
           left: 42px * $zoom;
           width: 25px * $zoom;
           height: 67px * $zoom;
-          background-color: rgb(172, 158, 124);
           transform-origin: right;
           transform: perspective(300px * $zoom) rotateY(58deg);
         }
@@ -1051,39 +1048,35 @@ $house7aerial: rgb(66, 62, 76);
       }
     }
 
+    // Four steps, each wider than the one above, coming out onto the pavement
     .steps {
       top: 706px * $zoom;
-      left: 254px * $zoom;
-      width: 87px * $zoom;
-      height: 70px * $zoom;
-      background-image: repeating-linear-gradient(
+      left: 233px * $zoom;
+      width: 129px * $zoom;
+      height: 88px * $zoom;
+      // The top of each step is light, and its front is darker
+      $step: linear-gradient(
         to bottom,
-        rgb(166, 160, 148) 0,
-        rgb(138, 134, 126) 5px * $zoom,
-        rgb(118, 114, 110) 15px * $zoom,
-        rgb(78, 76, 76) 17.5px * $zoom
+        rgb(184, 179, 168) 0,
+        rgb(168, 163, 153) 8px * $zoom,
+        rgb(196, 191, 180) 8px * $zoom,
+        rgb(132, 128, 121) 10px * $zoom,
+        rgb(108, 105, 101) 20px * $zoom,
+        rgb(72, 70, 70) 22px * $zoom
       );
-    }
-
-    .handrail {
-      top: 668px * $zoom;
-      left: 342px * $zoom;
-      width: 3px * $zoom;
-      height: 108px * $zoom;
-      background-color: rgb(44, 42, 46);
-
-      // Fixed to the wall next to the door
-      &::before {
-        top: 0;
-        left: -5px * $zoom;
-        width: 8px * $zoom;
-        height: 9px * $zoom;
-        border: 3px * $zoom solid rgb(44, 42, 46);
-        border-bottom: 0;
-        border-left: 0;
-        border-top-right-radius: 7px * $zoom;
-        box-sizing: border-box;
-      }
+      background-image: $step, $step, $step, $step;
+      background-size:
+        87px * $zoom 22px * $zoom,
+        101px * $zoom 22px * $zoom,
+        115px * $zoom 22px * $zoom,
+        129px * $zoom 22px * $zoom;
+      background-position:
+        50% 0,
+        50% (22px * $zoom),
+        50% (44px * $zoom),
+        50% (66px * $zoom);
+      background-repeat: no-repeat;
+      filter: drop-shadow(0 (3px * $zoom) (2px * $zoom) rgba(10, 12, 16, 0.45));
     }
 
     // Cellar windows, with lettering around a white shell. The words are too small to read
@@ -1270,7 +1263,7 @@ $house7aerial: rgb(66, 62, 76);
     .street-lamp {
       z-index: 2;
       top: 415px * $zoom;
-      left: 630px * $zoom;
+      left: 608px * $zoom;
       @include street-lamp(rgb(82, 132, 114));
     }
   }
