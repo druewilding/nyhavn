@@ -755,4 +755,23 @@ $house13copper: rgb(82, 132, 114);
       @include street-lamp($house13copper);
     }
   }
+
+  // Danish flag on the pavement, in front of the bush and the edge of house 15's parasol
+  .flagpole {
+    top: 1194px * $zoom;
+    left: 568px * $zoom;
+    @include flagpole(262px);
+    z-index: 4;
+
+    // Red knob
+    &::before {
+      background-image: radial-gradient(circle at 35% 35%, rgb(226, 84, 92), rgb(160, 24, 42));
+    }
+
+    .flag {
+      top: 4px * $zoom;
+      left: 7px * $zoom;
+      @include danish-flag("flag-hanging", -1.7s);
+    }
+  }
 }
