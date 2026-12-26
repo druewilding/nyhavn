@@ -1,11 +1,11 @@
 ---
 name: build-house
-description: Build or improve a house in the CSS Nyhavn from its reference photo. Use when asked to add, start, finish or add details to a house (house 13, "the next house", a chimney, a sign, windows), or to match something on a house to the photo.
+description: Build or improve a house in the CSS Nyhavn from its reference photo. Use when asked to add, start, finish or add details to a house (house 11, "the next house", a chimney, a sign, windows), or to match something on a house to the photo.
 ---
 
 # Build a Nyhavn house
 
-Each house is drawn in plain HTML and SCSS, with no images, and measured from its photo in `images/house<N>.png`. Houses 15 and 17 are finished: read `scss/_house15.scss`, `scss/_house17.scss` and their markup in `index.html` first, and match their style.
+Each house is drawn in plain HTML and SCSS, with no images, and measured from its photo in `images/house<N>.png`. Houses 13, 15 and 17 are finished: read `scss/_house13.scss`, `scss/_house15.scss`, `scss/_house17.scss` and their markup in `index.html` first, and match their style.
 
 ## How things fit together
 
@@ -22,8 +22,8 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 1. **Check the starting point.** Run `git status`, and leave the user's own changes and staged files alone. Run `npm ci` if `node_modules` is missing.
 2. **Look at the photo**, first whole, then zoomed in on the roof, each row of windows, the sign and the ground floor. Note the x, y, width and height of each part.
 
-       .claude/skills/build-house/scripts/photo.sh crop images/house13.png 20 670 400 300 3 /tmp/rows.png
-       .claude/skills/build-house/scripts/photo.sh colour images/house13.png 140 820
+       .claude/skills/build-house/scripts/photo.sh crop images/house11.png 20 670 400 300 3 /tmp/rows.png
+       .claude/skills/build-house/scripts/photo.sh colour images/house11.png 140 820
 
    Sample the colours, don't judge them by eye: the photos look more vivid than their pixel values.
 
@@ -42,6 +42,9 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 
        .claude/skills/build-house/scripts/screenshot.sh /tmp/page.png
        .claude/skills/build-house/scripts/screenshot.sh /tmp/close.png 1500 1200 2
+       .claude/skills/build-house/scripts/screenshot.sh /tmp/overlay.png 1500 1200 2 50
+
+   The last one has the CSS at 50% over the photos, to check that everything lines up. In the browser, `?debug` gives a slider for it.
 
    `$zoom` is normally `0.5`. Set it to `1` in `scss/style.scss` to see small details, then set it back and rebuild.
 
@@ -60,6 +63,7 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 ## What to include
 
 - Include what belongs to the building: signs, lamps, menu boards, drainpipes, aerials, flags.
+- Let bushes overlap the houses on both sides, as `.bush` on 13 does. Cutting one off at the edge of its house leaves a hard line.
 - Leave out people, umbrellas, boats and parked things.
 - Keep the glass in each row of windows the same colour, even where the photo has curtains or reflections. An open window is the exception.
 - Where something is hidden, estimate it from what is visible, and tell the user which parts are guesses. Don't make up lettering you can't read.

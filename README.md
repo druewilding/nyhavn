@@ -12,6 +12,10 @@ Start the sass watcher and local server together:
 
 Open web browser to http://localhost:7889/
 
+### Compare with the photos
+
+Add `?debug` to the address, http://localhost:7889/?debug, for a slider that fades between the CSS and the photos of the houses. `?debug=40` starts with the CSS at 40%.
+
 ## Production build
 
     npm run build
