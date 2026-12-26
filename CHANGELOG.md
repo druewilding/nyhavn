@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.0](https://github.com/druewilding/nyhavn/compare/v1.0.0...v1.1.0) (2026-12-26)
+
+
+### Features
+
+* Build house 11 ([#7](https://github.com/druewilding/nyhavn/issues/7)) ([75668d3](https://github.com/druewilding/nyhavn/commit/75668d3d74869adc59275542b881be9149108243))
+* Build house 13 and add a ?debug slider to compare with the photos ([#6](https://github.com/druewilding/nyhavn/issues/6)) ([eb0c451](https://github.com/druewilding/nyhavn/commit/eb0c451fd6b2351b024152f8c6a36a792dcbf562))
+* Build house 9 ([#8](https://github.com/druewilding/nyhavn/issues/8)) ([09c8180](https://github.com/druewilding/nyhavn/commit/09c8180dc25cb73006825ff6186a970804c5b46f))
+
 ## 1.0.0 (2026-12-26)
 
 
