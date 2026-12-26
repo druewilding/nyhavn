@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/druewilding/nyhavn/compare/v1.1.0...v1.2.0) (2026-12-26)
+
+
+### Features
+
+* Add bushes outside house 9 ([#10](https://github.com/druewilding/nyhavn/issues/10)) ([c820580](https://github.com/druewilding/nyhavn/commit/c8205807573b249dddd6048097978e4cf9eb670d))
+
 ## [1.1.0](https://github.com/druewilding/nyhavn/compare/v1.0.0...v1.1.0) (2026-12-26)
 
 
