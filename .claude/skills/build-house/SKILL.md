@@ -1,11 +1,11 @@
 ---
 name: build-house
-description: Build or improve a house in the CSS Nyhavn from its reference photo. Use when asked to add, start, finish or add details to a house (house 11, "the next house", a chimney, a sign, windows), or to match something on a house to the photo.
+description: Build or improve a house in the CSS Nyhavn from its reference photo. Use when asked to add, start, finish or add details to a house (house 9, "the next house", a chimney, a sign, windows), or to match something on a house to the photo.
 ---
 
 # Build a Nyhavn house
 
-Each house is drawn in plain HTML and SCSS, with no images, and measured from its photo in `images/house<N>.png`. Houses 13, 15 and 17 are finished: read `scss/_house13.scss`, `scss/_house15.scss`, `scss/_house17.scss` and their markup in `index.html` first, and match their style.
+Each house is drawn in plain HTML and SCSS, with no images, and measured from its photo in `images/house<N>.png`. Houses 11, 13, 15 and 17 are finished: read `scss/_house11.scss`, `scss/_house13.scss`, `scss/_house15.scss`, `scss/_house17.scss` and their markup in `index.html` first, and match their style.
 
 ## How things fit together
 
@@ -22,8 +22,8 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 1. **Check the starting point.** Run `git status`, and leave the user's own changes and staged files alone. Run `npm ci` if `node_modules` is missing.
 2. **Look at the photo**, first whole, then zoomed in on the roof, each row of windows, the sign and the ground floor. Note the x, y, width and height of each part.
 
-       .claude/skills/build-house/scripts/photo.sh crop images/house11.png 20 670 400 300 3 /tmp/rows.png
-       .claude/skills/build-house/scripts/photo.sh colour images/house11.png 140 820
+       .claude/skills/build-house/scripts/photo.sh crop images/house9.png 20 670 400 300 3 /tmp/rows.png
+       .claude/skills/build-house/scripts/photo.sh colour images/house9.png 140 820
 
    Sample the colours, don't judge them by eye: the photos look more vivid than their pixel values.
 
