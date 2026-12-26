@@ -60,6 +60,7 @@ Each house is drawn in plain HTML and SCSS, with no images, and measured from it
 ## What to include
 
 - Include what belongs to the building: signs, lamps, menu boards, drainpipes, aerials, flags.
+- Let bushes overlap the houses on both sides, as `.bush` on 13 does. Cutting one off at the edge of its house leaves a hard line.
 - Leave out people, umbrellas, boats and parked things.
 - Keep the glass in each row of windows the same colour, even where the photo has curtains or reflections. An open window is the exception.
 - Where something is hidden, estimate it from what is visible, and tell the user which parts are guesses. Don't make up lettering you can't read.
