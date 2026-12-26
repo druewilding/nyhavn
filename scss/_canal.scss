@@ -94,22 +94,25 @@ $canalWater: rgb(36, 60, 76);
   &::before {
     top: 90px * $zoom;
     left: calc(#{50px * $zoom} + #{$pagePadding});
-    width: ($house9width + $house11width + $house13width + $house15width + 782px) * $zoom;
+    width: ($house7width + $house9width + $house11width + $house13width + $house15width + 782px) * $zoom;
     height: 330px * $zoom;
     background-image: linear-gradient(
       to right,
-      rgba($house9blue, 0) 0,
-      $house9blue 60px * $zoom,
-      $house9blue ($house9width - 12px) * $zoom,
-      $house11red ($house9width + 12px) * $zoom,
-      $house11red ($house9width + $house11width - 12px) * $zoom,
-      $house13yellow ($house9width + $house11width + 12px) * $zoom,
-      $house13yellow ($house9width + $house11width + $house13width - 12px) * $zoom,
-      $house15green ($house9width + $house11width + $house13width + 12px) * $zoom,
-      $house15green ($house9width + $house11width + $house13width + $house15width - 12px) * $zoom,
-      rgb(180, 140, 73) ($house9width + $house11width + $house13width + $house15width + 12px) * $zoom,
-      rgb(180, 140, 73) ($house9width + $house11width + $house13width + $house15width + 722px) * $zoom,
-      rgba(180, 140, 73, 0) ($house9width + $house11width + $house13width + $house15width + 782px) * $zoom
+      rgba($house7yellow, 0) 0,
+      $house7yellow 60px * $zoom,
+      $house7yellow ($house7width - 12px) * $zoom,
+      $house9blue ($house7width + 12px) * $zoom,
+      $house9blue ($house7width + $house9width - 12px) * $zoom,
+      $house11red ($house7width + $house9width + 12px) * $zoom,
+      $house11red ($house7width + $house9width + $house11width - 12px) * $zoom,
+      $house13yellow ($house7width + $house9width + $house11width + 12px) * $zoom,
+      $house13yellow ($house7width + $house9width + $house11width + $house13width - 12px) * $zoom,
+      $house15green ($house7width + $house9width + $house11width + $house13width + 12px) * $zoom,
+      $house15green ($house7width + $house9width + $house11width + $house13width + $house15width - 12px) * $zoom,
+      rgb(180, 140, 73) ($house7width + $house9width + $house11width + $house13width + $house15width + 12px) * $zoom,
+      rgb(180, 140, 73) ($house7width + $house9width + $house11width + $house13width + $house15width + 722px) * $zoom,
+      rgba(180, 140, 73, 0) ($house7width + $house9width + $house11width + $house13width + $house15width + 782px) *
+        $zoom
     );
     opacity: 0.32;
     filter: blur(14px * $zoom);
