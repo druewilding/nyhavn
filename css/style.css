@@ -153,6 +153,163 @@ body {
   height: 729px;
   background-color: rgb(92, 130, 90);
 }
+#house15 .wall .window {
+  width: 62px;
+  height: 98px;
+  top: 192px;
+  background-color: rgb(24, 27, 32);
+  border: 6px solid rgb(226, 231, 234);
+  box-shadow: 0 0 0 1px rgb(66.4072727273, 93.8363636364, 64.9636363636);
+  background-image: linear-gradient(to bottom, transparent 31%, rgb(226, 231, 234) 31%, rgb(226, 231, 234) 41%, transparent 41%, transparent 70%, rgb(226, 231, 234) 70%, rgb(226, 231, 234) 72%, transparent 72%), linear-gradient(to right, transparent 40%, rgb(226, 231, 234) 40%, rgb(226, 231, 234) 60%, transparent 60%);
+}
+#house15 .wall .window:nth-child(5n+1) {
+  left: 27px;
+}
+#house15 .wall .window:nth-child(5n+2) {
+  left: 124px;
+}
+#house15 .wall .window:nth-child(5n+3) {
+  left: 221px;
+}
+#house15 .wall .window:nth-child(5n+4) {
+  left: 319px;
+}
+#house15 .wall .window:nth-child(5n+5) {
+  left: 418px;
+}
+#house15 .wall .window:nth-child(-n+5) {
+  top: 8px;
+  height: 84px;
+  background-color: rgb(159, 169, 178);
+  background-image: linear-gradient(to bottom, transparent 32%, rgb(226, 231, 234) 32%, rgb(226, 231, 234) 34%, transparent 34%, transparent 66%, rgb(226, 231, 234) 66%, rgb(226, 231, 234) 68%, transparent 68%), linear-gradient(to right, transparent 38%, rgb(226, 231, 234) 38%, rgb(226, 231, 234) 62%, transparent 62%);
+}
+#house15 .wall .window:nth-child(n+6):nth-child(-n+10)::after {
+  top: 106px;
+  left: -12px;
+  width: 86px;
+  height: 6px;
+  background-image: linear-gradient(to bottom, rgb(104.7963636364, 148.0818181818, 102.5181818182), rgb(62.1418181818, 87.8090909091, 60.7909090909));
+}
+#house15 .wall .window:nth-child(n+11) {
+  top: 387px;
+}
+#house15 .wall .window:nth-child(7)::before {
+  top: 40px;
+  left: 0;
+  width: 31px;
+  height: 58px;
+  background-color: rgb(24, 27, 32);
+}
+#house15 .wall .casement {
+  top: 38px;
+  left: -4px;
+  width: 22px;
+  height: 54px;
+  border: 4px solid rgb(226, 231, 234);
+  background-color: rgb(70, 82, 84);
+  background-image: linear-gradient(to bottom, transparent 50%, rgb(226, 231, 234) 50%, rgb(226, 231, 234) 54%, transparent 54%);
+  box-shadow: 0 0 0 1px rgb(152.05, 169.8, 180.45);
+  transform-origin: left center;
+  transform: perspective(220px) rotateY(-48deg);
+}
+#house15 .wall .rail {
+  top: 146px;
+  left: 107px;
+  width: 412px;
+  height: 2px;
+  background-color: rgb(53.6109090909, 75.7545454545, 52.4454545455);
+}
+#house15 .wall .rail::before {
+  top: 0;
+  left: 0;
+  width: 9px;
+  height: 8px;
+  background-color: rgb(94, 108, 104);
+  box-shadow: 98px 0 rgb(94, 108, 104), 196px 0 rgb(94, 108, 104), 294px 0 rgb(94, 108, 104);
+}
+#house15 .wall .sign {
+  top: 313px;
+  left: 117px;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  font-size: 56px;
+  line-height: 72px;
+  white-space: nowrap;
+  color: rgb(226, 231, 234);
+}
+#house15 .wall .sign::first-letter {
+  font-size: 67px;
+}
+#house15 .wall .band {
+  top: 501px;
+  width: 519px;
+  height: 9px;
+  background-image: linear-gradient(to bottom, rgb(62, 74, 74), rgb(30, 38, 40));
+}
+#house15 .wall .shop-window {
+  top: 574px;
+  width: 64px;
+  height: 112px;
+  background-color: rgb(24, 27, 32);
+  border: 5px solid rgb(28, 45, 52);
+  background-image: linear-gradient(to bottom, transparent 30%, rgb(28, 45, 52) 30%, rgb(28, 45, 52) 34%, transparent 34%);
+}
+#house15 .wall .shop-window:nth-child(19) {
+  left: 55px;
+  width: 125px;
+  background-image: linear-gradient(to bottom, transparent 30%, rgb(28, 45, 52) 30%, rgb(28, 45, 52) 34%, transparent 34%), linear-gradient(to right, transparent 48%, rgb(28, 45, 52) 48%, rgb(28, 45, 52) 52%, transparent 52%);
+}
+#house15 .wall .shop-window:nth-child(23) {
+  left: 320px;
+}
+#house15 .wall .shop-window:nth-child(24) {
+  left: 418px;
+}
+#house15 .wall .menu {
+  top: 595px;
+  width: 15px;
+  height: 45px;
+  background-color: rgb(196, 202, 206);
+  border: 4px solid rgb(24, 27, 32);
+}
+#house15 .wall .menu:nth-child(20) {
+  left: 193px;
+}
+#house15 .wall .menu:nth-child(22) {
+  left: 293px;
+}
+#house15 .wall .door {
+  top: 574px;
+  left: 219px;
+  width: 58px;
+  height: 149px;
+  background-color: rgb(24, 27, 32);
+  border: 6px solid rgb(28, 45, 52);
+  border-bottom: 0;
+  background-image: linear-gradient(to bottom, transparent 13%, rgb(28, 45, 52) 13%, rgb(28, 45, 52) 17%, transparent 17%);
+}
+#house15 .wall .lamp {
+  top: 427px;
+  left: 208px;
+  width: 3px;
+  height: 76px;
+  background-color: rgb(38, 48, 48);
+}
+#house15 .wall .lamp::before {
+  top: -11px;
+  left: -5px;
+  width: 13px;
+  height: 12px;
+  background-image: linear-gradient(to bottom, rgb(240, 232, 206), rgb(205, 194, 160));
+  clip-path: polygon(22% 0, 78% 0, 100% 100%, 0 100%);
+}
+#house15 .wall .lamp::after {
+  top: 34px;
+  left: -6px;
+  width: 15px;
+  height: 3px;
+  background-color: rgb(38, 48, 48);
+}
 
 #house17 {
   width: 1076px;
