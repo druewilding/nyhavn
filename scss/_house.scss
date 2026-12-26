@@ -10,7 +10,8 @@
   * {
     position: absolute;
 
-    &::before, &::after {
+    &::before,
+    &::after {
       position: absolute;
       content: "";
     }

@@ -14,12 +14,8 @@ $canalWater: rgb(36, 60, 76);
 
   // Planks
   background-color: $quayPlank;
-  background-image: linear-gradient(
-      to bottom,
-      $quayDark 50px * $zoom,
-      rgba($quayDark, 0.75) 78px * $zoom,
-      transparent 150px * $zoom
-    ),
+  background-image:
+    linear-gradient(to bottom, $quayDark 50px * $zoom, rgba($quayDark, 0.75) 78px * $zoom, transparent 150px * $zoom),
     repeating-linear-gradient(
       to bottom,
       darken($quayPlank, 14%) 0,
