@@ -67,6 +67,25 @@ $house15inside: rgb(24, 27, 32);
       }
     }
 
+    // Small black chimney in the middle of the ridge
+    .small-chimney {
+      top: -17px * $zoom;
+      left: 219px * $zoom;
+      width: 12px * $zoom;
+      height: 15px * $zoom;
+      background-image: linear-gradient(to right, rgb(24, 24, 28), rgb(70, 68, 72) 45%, rgb(20, 20, 24));
+
+      // domed cap
+      &::before {
+        top: -6px * $zoom;
+        left: -4px * $zoom;
+        width: 20px * $zoom;
+        height: 8px * $zoom;
+        border-radius: 50% 50% 15% 15% / 85% 85% 15% 15%;
+        background-color: rgb(26, 26, 30);
+      }
+    }
+
     .window {
       width: 60px * $zoom;
       height: 103px * $zoom;

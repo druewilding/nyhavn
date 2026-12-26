@@ -119,6 +119,21 @@ body {
   background-color: rgb(82, 86, 87);
   background-image: linear-gradient(to right, rgb(37.4579881657, 39.2852071006, 39.7420118343) 0%, rgb(69.6272189349, 73.0236686391, 73.8727810651) 20%, rgb(106.7455621302, 111.9526627219, 113.2544378698) 55%, rgb(52.3053254438, 54.8568047337, 55.4946745562) 100%);
 }
+#house15 .roof .small-chimney {
+  top: -8.5px;
+  left: 109.5px;
+  width: 6px;
+  height: 7.5px;
+  background-image: linear-gradient(to right, rgb(24, 24, 28), rgb(70, 68, 72) 45%, rgb(20, 20, 24));
+}
+#house15 .roof .small-chimney::before {
+  top: -3px;
+  left: -2px;
+  width: 10px;
+  height: 4px;
+  border-radius: 50% 50% 15% 15%/85% 85% 15% 15%;
+  background-color: rgb(26, 26, 30);
+}
 #house15 .roof .window {
   width: 30px;
   height: 51.5px;
