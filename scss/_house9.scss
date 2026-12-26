@@ -1153,55 +1153,52 @@ $house9cloth: rgb(188, 194, 198);
 
   // Flags on a string across the corner, in front of house 11
   .bunting {
+    $width: 70px;
+    $drop: 78px;
+    $sag: 24px;
     z-index: 2;
     top: 890px * $zoom;
-    left: 556px * $zoom;
-    width: 72px * $zoom;
-    height: 140px * $zoom;
+    left: 558px * $zoom;
 
-    // The string: down along the corner, then in a loop across to house 11
+    // Hook
     &::before {
-      top: 0;
-      left: 3px * $zoom;
-      width: 30px * $zoom;
-      height: 92px * $zoom;
-      border-left: 1.5px * $zoom solid rgb(206, 190, 186);
-      border-bottom-left-radius: 100% 100%;
+      top: -4px * $zoom;
+      left: -4px * $zoom;
+      width: 6px * $zoom;
+      height: 8px * $zoom;
+      border-radius: 2px * $zoom;
+      background-color: rgb(40, 38, 40);
     }
+
     &::after {
-      top: 78px * $zoom;
-      left: 32px * $zoom;
-      width: 38px * $zoom;
-      height: 22px * $zoom;
-      border-bottom: 1.5px * $zoom solid rgb(206, 190, 186);
-      border-radius: 0 0 50% 50%;
+      @include string($width, $drop, $sag, rgb(206, 190, 186));
     }
 
     .flag {
-      width: 10px * $zoom;
-      height: 34px * $zoom;
-      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.16), transparent 50%, rgba(30, 20, 60, 0.25));
-      clip-path: polygon(0 0, 100% 0, 84% 58%, 50% 100%, 22% 62%);
+      width: 12px * $zoom;
+      height: 44px * $zoom;
+      background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), rainbow(to left);
+      box-shadow: 1px * $zoom 2px * $zoom 2px * $zoom rgba(50, 14, 24, 0.35);
 
-      // Hanging straight down, in the colours of the rainbow
-      @each $n, $x, $y, $color in (1, 2, 4, rgb(98, 82, 156)), (2, 3, 30, rgb(116, 88, 168)),
-        (3, 7, 54, rgb(204, 74, 96)), (4, 15, 76, rgb(208, 104, 82)), (5, 27, 90, rgb(200, 62, 78)),
-        (6, 37, 96, rgb(120, 86, 160)), (7, 47, 99, rgb(214, 172, 98)), (8, 57, 96, rgb(206, 72, 70))
-      {
-        &:nth-child(#{$n}) {
-          top: $y * 1px * $zoom;
-          left: $x * 1px * $zoom;
-          background-color: $color;
-          @include sway($n);
+      // Blowing a little to the left
+      @for $i from 1 through 6 {
+        $x: 11px * ($i - 1);
+        &:nth-child(#{$i}) {
+          top: string-y(($x + 9px) / $width, $drop, $sag) * $zoom;
+          left: $x * $zoom;
+          @include sway($i, $lean: -12deg - 3deg * ($i % 3), $swing: 5deg);
         }
       }
     }
   }
 
-  // The string is tied to the top of it
+  // The string is tied to the top of it. On the other side of the street, by the canal, so it looks bigger
   .pole {
-    top: 964px * $zoom;
+    top: 1086px * $zoom;
     left: 625px * $zoom;
-    @include flagpole(486px);
+    @include flagpole(408px);
+    z-index: 4;
+    transform: scale(1.3);
+    transform-origin: bottom;
   }
 }

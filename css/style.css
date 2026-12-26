@@ -133,10 +133,10 @@ body {
 
 @keyframes sway {
   from {
-    transform: rotate(var(--tilt)) skewX(calc(var(--lean) - 8deg));
+    transform: rotate(var(--tilt)) skewX(calc(var(--lean) - var(--swing)));
   }
   to {
-    transform: rotate(var(--tilt)) skewX(calc(var(--lean) + 8deg)) scaleY(0.95);
+    transform: rotate(var(--tilt)) skewX(calc(var(--lean) + var(--swing))) scaleY(0.95);
   }
 }
 @keyframes flag {
@@ -1233,7 +1233,7 @@ body {
 #house3 .bunting .flag {
   width: 8.5px;
   height: 27px;
-  background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), linear-gradient(to right, rgb(112, 62, 140) 17%, rgb(52, 92, 168) 17%, rgb(52, 92, 168) 33%, rgb(62, 140, 82) 33%, rgb(62, 140, 82) 50%, rgb(238, 206, 74) 50%, rgb(238, 206, 74) 67%, rgb(230, 126, 50) 67%, rgb(230, 126, 50) 83%, rgb(208, 50, 54) 83%);
+  background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), linear-gradient(to left, rgb(208, 50, 54) 17%, rgb(230, 126, 50) 17%, rgb(230, 126, 50) 33%, rgb(238, 206, 74) 33%, rgb(238, 206, 74) 50%, rgb(62, 140, 82) 50%, rgb(62, 140, 82) 67%, rgb(52, 92, 168) 67%, rgb(52, 92, 168) 83%, rgb(112, 62, 140) 83%);
   box-shadow: 0.5px 1px 1px rgba(50, 14, 24, 0.35);
 }
 #house3 .bunting .flag:nth-child(1) {
@@ -1241,6 +1241,7 @@ body {
   left: 13px;
   --tilt: 0deg;
   --lean: -14deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.91s ease-in-out -0.45s infinite alternate;
@@ -1255,6 +1256,7 @@ body {
   left: 30px;
   --tilt: 0deg;
   --lean: -4deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.57s ease-in-out -0.9s infinite alternate;
@@ -1269,6 +1271,7 @@ body {
   left: 47px;
   --tilt: 0deg;
   --lean: -11deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 3.08s ease-in-out -1.35s infinite alternate;
@@ -1283,6 +1286,7 @@ body {
   left: 64px;
   --tilt: 0deg;
   --lean: -18deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.74s ease-in-out -1.8s infinite alternate;
@@ -1297,6 +1301,7 @@ body {
   left: 81px;
   --tilt: 0deg;
   --lean: -6deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.4s ease-in-out -2.25s infinite alternate;
@@ -1311,6 +1316,7 @@ body {
   left: 98px;
   --tilt: 0deg;
   --lean: -13deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.91s ease-in-out -2.7s infinite alternate;
@@ -1325,6 +1331,7 @@ body {
   left: 115px;
   --tilt: 0deg;
   --lean: -8deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.57s ease-in-out -3.15s infinite alternate;
@@ -1339,6 +1346,7 @@ body {
   left: 132px;
   --tilt: 0deg;
   --lean: -14deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 3.08s ease-in-out -3.6s infinite alternate;
@@ -3468,38 +3476,36 @@ body {
 #house9 .bunting {
   z-index: 2;
   top: 445px;
-  left: 278px;
-  width: 36px;
-  height: 70px;
+  left: 279px;
 }
 #house9 .bunting::before {
-  top: 0;
-  left: 1.5px;
-  width: 15px;
-  height: 46px;
-  border-left: 0.75px solid rgb(206, 190, 186);
-  border-bottom-left-radius: 100% 100%;
+  top: -2px;
+  left: -2px;
+  width: 3px;
+  height: 4px;
+  border-radius: 1px;
+  background-color: rgb(40, 38, 40);
 }
 #house9 .bunting::after {
-  top: 39px;
-  left: 16px;
-  width: 19px;
-  height: 11px;
-  border-bottom: 0.75px solid rgb(206, 190, 186);
-  border-radius: 0 0 50% 50%;
+  top: 0px;
+  left: 0;
+  width: 35px;
+  height: 52px;
+  background-color: rgb(206, 190, 186);
+  clip-path: polygon(0px 0px, 2.1875px 5.25px, 4.375px 10.125px, 6.5625px 14.625px, 8.75px 18.75px, 10.9375px 22.5px, 13.125px 25.875px, 15.3125px 28.875px, 17.5px 31.5px, 19.6875px 33.75px, 21.875px 35.625px, 24.0625px 37.125px, 26.25px 38.25px, 28.4375px 39px, 30.625px 39.375px, 32.8125px 39.375px, 35px 39px, 35px 40px, 32.8125px 40.375px, 30.625px 40.375px, 28.4375px 40px, 26.25px 39.25px, 24.0625px 38.125px, 21.875px 36.625px, 19.6875px 34.75px, 17.5px 32.5px, 15.3125px 29.875px, 13.125px 26.875px, 10.9375px 23.5px, 8.75px 19.75px, 6.5625px 15.625px, 4.375px 11.125px, 2.1875px 6.25px, 0px 1px);
 }
 #house9 .bunting .flag {
-  width: 5px;
-  height: 17px;
-  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.16), transparent 50%, rgba(30, 20, 60, 0.25));
-  clip-path: polygon(0 0, 100% 0, 84% 58%, 50% 100%, 22% 62%);
+  width: 6px;
+  height: 22px;
+  background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), linear-gradient(to left, rgb(208, 50, 54) 17%, rgb(230, 126, 50) 17%, rgb(230, 126, 50) 33%, rgb(238, 206, 74) 33%, rgb(238, 206, 74) 50%, rgb(62, 140, 82) 50%, rgb(62, 140, 82) 67%, rgb(52, 92, 168) 67%, rgb(52, 92, 168) 83%, rgb(112, 62, 140) 83%);
+  box-shadow: 0.5px 1px 1px rgba(50, 14, 24, 0.35);
 }
 #house9 .bunting .flag:nth-child(1) {
-  top: 2px;
-  left: 1px;
-  background-color: rgb(98, 82, 156);
+  top: 10.392244898px;
+  left: 0px;
   --tilt: 0deg;
-  --lean: 0deg;
+  --lean: -15deg;
+  --swing: 5deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.91s ease-in-out -0.45s infinite alternate;
@@ -3510,11 +3516,11 @@ body {
   }
 }
 #house9 .bunting .flag:nth-child(2) {
-  top: 15px;
-  left: 1.5px;
-  background-color: rgb(116, 88, 168);
+  top: 20.9387755102px;
+  left: 5.5px;
   --tilt: 0deg;
-  --lean: 0deg;
+  --lean: -18deg;
+  --swing: 5deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.57s ease-in-out -0.9s infinite alternate;
@@ -3525,11 +3531,11 @@ body {
   }
 }
 #house9 .bunting .flag:nth-child(3) {
-  top: 27px;
-  left: 3.5px;
-  background-color: rgb(204, 74, 96);
+  top: 29.1146938776px;
+  left: 11px;
   --tilt: 0deg;
-  --lean: 0deg;
+  --lean: -12deg;
+  --swing: 5deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 3.08s ease-in-out -1.35s infinite alternate;
@@ -3540,11 +3546,11 @@ body {
   }
 }
 #house9 .bunting .flag:nth-child(4) {
-  top: 38px;
-  left: 7.5px;
-  background-color: rgb(208, 104, 82);
+  top: 34.92px;
+  left: 16.5px;
   --tilt: 0deg;
-  --lean: 0deg;
+  --lean: -15deg;
+  --swing: 5deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.74s ease-in-out -1.8s infinite alternate;
@@ -3555,11 +3561,11 @@ body {
   }
 }
 #house9 .bunting .flag:nth-child(5) {
-  top: 45px;
-  left: 13.5px;
-  background-color: rgb(200, 62, 78);
+  top: 38.3546938776px;
+  left: 22px;
   --tilt: 0deg;
-  --lean: 0deg;
+  --lean: -18deg;
+  --swing: 5deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.4s ease-in-out -2.25s infinite alternate;
@@ -3570,11 +3576,11 @@ body {
   }
 }
 #house9 .bunting .flag:nth-child(6) {
-  top: 48px;
-  left: 18.5px;
-  background-color: rgb(120, 86, 160);
+  top: 39.4187755102px;
+  left: 27.5px;
   --tilt: 0deg;
-  --lean: 0deg;
+  --lean: -12deg;
+  --swing: 5deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.91s ease-in-out -2.7s infinite alternate;
@@ -3584,42 +3590,12 @@ body {
     animation: none;
   }
 }
-#house9 .bunting .flag:nth-child(7) {
-  top: 49.5px;
-  left: 23.5px;
-  background-color: rgb(214, 172, 98);
-  --tilt: 0deg;
-  --lean: 0deg;
-  transform-origin: top;
-  transform: rotate(var(--tilt)) skewX(var(--lean));
-  animation: sway 2.57s ease-in-out -3.15s infinite alternate;
-}
-@media (prefers-reduced-motion: reduce) {
-  #house9 .bunting .flag:nth-child(7) {
-    animation: none;
-  }
-}
-#house9 .bunting .flag:nth-child(8) {
-  top: 48px;
-  left: 28.5px;
-  background-color: rgb(206, 72, 70);
-  --tilt: 0deg;
-  --lean: 0deg;
-  transform-origin: top;
-  transform: rotate(var(--tilt)) skewX(var(--lean));
-  animation: sway 3.08s ease-in-out -3.6s infinite alternate;
-}
-@media (prefers-reduced-motion: reduce) {
-  #house9 .bunting .flag:nth-child(8) {
-    animation: none;
-  }
-}
 #house9 .pole {
-  top: 482px;
+  top: 543px;
   left: 312.5px;
   z-index: 2;
   width: 4px;
-  height: 243px;
+  height: 204px;
   background-image: linear-gradient(to right, rgb(206, 210, 214), rgb(250, 250, 248) 40%, rgb(160, 166, 174));
 }
 #house9 .pole::before {
@@ -3638,6 +3614,11 @@ body {
   border-radius: 1.5px 1.5px 0 0;
   background-image: linear-gradient(to right, rgb(70, 74, 80), rgb(128, 132, 138) 40%, rgb(52, 56, 62));
   box-shadow: 0 1px 1.5px rgba(10, 12, 16, 0.5);
+}
+#house9 .pole {
+  z-index: 4;
+  transform: scale(1.3);
+  transform-origin: bottom;
 }
 
 #house11 {
@@ -4729,6 +4710,203 @@ body {
   background-image: linear-gradient(to bottom, transparent 90%, rgb(36, 38, 42) 90%), linear-gradient(to right, rgb(36, 38, 42) 14%, transparent 22%, transparent 78%, rgb(36, 38, 42) 86%), radial-gradient(ellipse at 50% 40%, rgb(248, 226, 178), rgb(196, 186, 168) 70%);
   clip-path: polygon(0 0, 100% 0, 80% 100%, 20% 100%);
 }
+#house13 .bunting {
+  z-index: 3;
+  top: 503px;
+  left: 164px;
+}
+#house13 .bunting::before {
+  top: -2px;
+  left: -2px;
+  width: 3px;
+  height: 4px;
+  border-radius: 1px;
+  background-color: rgb(40, 38, 40);
+}
+#house13 .bunting::after {
+  top: -66.5px;
+  left: 0;
+  width: 100px;
+  height: 71.5px;
+  background-color: rgb(214, 206, 196);
+  clip-path: polygon(0px 66.5px, 6.25px 63.28125px, 12.5px 59.9375px, 18.75px 56.46875px, 25px 52.875px, 31.25px 49.15625px, 37.5px 45.3125px, 43.75px 41.34375px, 50px 37.25px, 56.25px 33.03125px, 62.5px 28.6875px, 68.75px 24.21875px, 75px 19.625px, 81.25px 14.90625px, 87.5px 10.0625px, 93.75px 5.09375px, 100px 0px, 100px 1px, 93.75px 6.09375px, 87.5px 11.0625px, 81.25px 15.90625px, 75px 20.625px, 68.75px 25.21875px, 62.5px 29.6875px, 56.25px 34.03125px, 50px 38.25px, 43.75px 42.34375px, 37.5px 46.3125px, 31.25px 50.15625px, 25px 53.875px, 18.75px 57.46875px, 12.5px 60.9375px, 6.25px 64.28125px, 0px 67.5px);
+}
+#house13 .bunting .flag {
+  width: 8.5px;
+  height: 27px;
+  background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), linear-gradient(to right, rgb(208, 50, 54) 17%, rgb(230, 126, 50) 17%, rgb(230, 126, 50) 33%, rgb(238, 206, 74) 33%, rgb(238, 206, 74) 50%, rgb(62, 140, 82) 50%, rgb(62, 140, 82) 67%, rgb(52, 92, 168) 67%, rgb(52, 92, 168) 83%, rgb(112, 62, 140) 83%);
+}
+#house13 .bunting .flag:nth-child(1) {
+  top: -1.0164px;
+  left: 2px;
+  --tilt: -30deg;
+  --lean: 24deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.91s ease-in-out -0.45s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(1) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(1) {
+  transform-origin: top left;
+}
+#house13 .bunting .flag:nth-child(2) {
+  top: -6.5625px;
+  left: 12.5px;
+  --tilt: -30deg;
+  --lean: 30deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.57s ease-in-out -0.9s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(2) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(2) {
+  transform-origin: top left;
+}
+#house13 .bunting .flag:nth-child(3) {
+  top: -12.4614px;
+  left: 23px;
+  --tilt: -30deg;
+  --lean: 21deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 3.08s ease-in-out -1.35s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(3) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(3) {
+  transform-origin: top left;
+}
+#house13 .bunting .flag:nth-child(4) {
+  top: -18.7131px;
+  left: 33.5px;
+  --tilt: -30deg;
+  --lean: 27deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.74s ease-in-out -1.8s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(4) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(4) {
+  transform-origin: top left;
+}
+#house13 .bunting .flag:nth-child(5) {
+  top: -25.3176px;
+  left: 44px;
+  --tilt: -30deg;
+  --lean: 18deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.4s ease-in-out -2.25s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(5) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(5) {
+  transform-origin: top left;
+}
+#house13 .bunting .flag:nth-child(6) {
+  top: -32.2749px;
+  left: 54.5px;
+  --tilt: -30deg;
+  --lean: 24deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.91s ease-in-out -2.7s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(6) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(6) {
+  transform-origin: top left;
+}
+#house13 .bunting .flag:nth-child(7) {
+  top: -39.585px;
+  left: 65px;
+  --tilt: -30deg;
+  --lean: 30deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.57s ease-in-out -3.15s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(7) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(7) {
+  transform-origin: top left;
+}
+#house13 .bunting .flag:nth-child(8) {
+  top: -47.2479px;
+  left: 75.5px;
+  --tilt: -30deg;
+  --lean: 21deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 3.08s ease-in-out -3.6s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(8) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(8) {
+  transform-origin: top left;
+}
+#house13 .bunting .flag:nth-child(9) {
+  top: -55.2636px;
+  left: 86px;
+  --tilt: -30deg;
+  --lean: 27deg;
+  --swing: 5deg;
+  transform-origin: top;
+  transform: rotate(var(--tilt)) skewX(var(--lean));
+  animation: sway 2.74s ease-in-out -4.05s infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #house13 .bunting .flag:nth-child(9) {
+    animation: none;
+  }
+}
+#house13 .bunting .flag:nth-child(9) {
+  transform-origin: top left;
+}
+#house13 .post {
+  z-index: 4;
+  top: 426.5px;
+  left: 263px;
+  width: 4.5px;
+  height: 310.5px;
+  background-image: linear-gradient(to right, rgb(74, 42, 38), rgb(122, 76, 68) 40%, rgb(62, 36, 34));
+  box-shadow: 0 1px 1.5px rgba(10, 12, 16, 0.5);
+}
 #house13 .flagpole {
   top: 597px;
   left: 284px;
@@ -5466,6 +5644,7 @@ body {
   left: 3.1691px;
   --tilt: -2.0910848deg;
   --lean: 0deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.91s ease-in-out -0.45s infinite alternate;
@@ -5480,6 +5659,7 @@ body {
   left: 27.5073px;
   --tilt: -6.2732544deg;
   --lean: 0deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.57s ease-in-out -0.9s infinite alternate;
@@ -5494,6 +5674,7 @@ body {
   left: 51.8455px;
   --tilt: -10.455424deg;
   --lean: 0deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 3.08s ease-in-out -1.35s infinite alternate;
@@ -5508,6 +5689,7 @@ body {
   left: 76.1837px;
   --tilt: -14.6375936deg;
   --lean: 0deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.74s ease-in-out -1.8s infinite alternate;
@@ -5522,6 +5704,7 @@ body {
   left: 100.5219px;
   --tilt: -18.8197632deg;
   --lean: 0deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.4s ease-in-out -2.25s infinite alternate;
@@ -5536,6 +5719,7 @@ body {
   left: 124.8601px;
   --tilt: -23.0019328deg;
   --lean: 0deg;
+  --swing: 8deg;
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   animation: sway 2.91s ease-in-out -2.7s infinite alternate;

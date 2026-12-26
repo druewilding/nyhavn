@@ -696,19 +696,7 @@ $house17inside: rgb(18, 19, 21);
       width: 36px * $zoom;
       height: 33px * $zoom;
       clip-path: polygon(0 0, 100% 0, 50% 100%);
-      background-image: linear-gradient(
-        to bottom,
-        rgb(208, 50, 54) 17%,
-        rgb(230, 126, 50) 17%,
-        rgb(230, 126, 50) 33%,
-        rgb(238, 206, 74) 33%,
-        rgb(238, 206, 74) 50%,
-        rgb(62, 140, 82) 50%,
-        rgb(62, 140, 82) 67%,
-        rgb(52, 92, 168) 67%,
-        rgb(52, 92, 168) 83%,
-        rgb(112, 62, 140) 83%
-      );
+      background-image: rainbow(to bottom);
 
       // Each one follows the slope of the string
       @for $i from 1 through 6 {

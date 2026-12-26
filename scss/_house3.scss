@@ -632,21 +632,7 @@ $house3lead: rgb(150, 156, 160);
     .flag {
       width: 17px * $zoom;
       height: 54px * $zoom;
-      background-image:
-        linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)),
-        linear-gradient(
-          to right,
-          rgb(112, 62, 140) 17%,
-          rgb(52, 92, 168) 17%,
-          rgb(52, 92, 168) 33%,
-          rgb(62, 140, 82) 33%,
-          rgb(62, 140, 82) 50%,
-          rgb(238, 206, 74) 50%,
-          rgb(238, 206, 74) 67%,
-          rgb(230, 126, 50) 67%,
-          rgb(230, 126, 50) 83%,
-          rgb(208, 50, 54) 83%
-        );
+      background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), rainbow(to left);
       box-shadow: 1px * $zoom 2px * $zoom 2px * $zoom rgba(50, 14, 24, 0.35);
 
       // Blowing a little to the left, some more than others

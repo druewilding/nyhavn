@@ -272,11 +272,29 @@ $blind: linear-gradient(
   clip-path: polygon($points);
 }
 
+// The stripes of a pride flag, from red to purple
+@function rainbow($direction) {
+  @return linear-gradient(
+    $direction,
+    rgb(208, 50, 54) 17%,
+    rgb(230, 126, 50) 17%,
+    rgb(230, 126, 50) 33%,
+    rgb(238, 206, 74) 33%,
+    rgb(238, 206, 74) 50%,
+    rgb(62, 140, 82) 50%,
+    rgb(62, 140, 82) 67%,
+    rgb(52, 92, 168) 67%,
+    rgb(52, 92, 168) 83%,
+    rgb(112, 62, 140) 83%
+  );
+}
+
 // Flag number $i on a string, swaying in the wind. The top edge stays on the string: --tilt follows
-// its slope, and --lean is how far the flag blows to one side when it's still
-@mixin sway($i, $tilt: 0deg, $lean: 0deg) {
+// its slope, --lean is how far the flag blows to one side when it's still, and --swing is how much it moves
+@mixin sway($i, $tilt: 0deg, $lean: 0deg, $swing: 8deg) {
   --tilt: #{$tilt};
   --lean: #{$lean};
+  --swing: #{$swing};
   transform-origin: top;
   transform: rotate(var(--tilt)) skewX(var(--lean));
   // Each flag is a little behind the one before it, and not quite as fast
@@ -289,11 +307,11 @@ $blind: linear-gradient(
 
 @keyframes sway {
   from {
-    transform: rotate(var(--tilt)) skewX(calc(var(--lean) - 8deg));
+    transform: rotate(var(--tilt)) skewX(calc(var(--lean) - var(--swing)));
   }
 
   to {
-    transform: rotate(var(--tilt)) skewX(calc(var(--lean) + 8deg)) scaleY(0.95);
+    transform: rotate(var(--tilt)) skewX(calc(var(--lean) + var(--swing))) scaleY(0.95);
   }
 }
 

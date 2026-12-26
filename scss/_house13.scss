@@ -756,6 +756,58 @@ $house13copper: rgb(82, 132, 114);
     }
   }
 
+  // Rainbow flags on a string, from a hook on the wall up to a tall post by the canal
+  .bunting {
+    $width: 200px;
+    $drop: -133px;
+    $sag: 8px;
+    z-index: 3;
+    top: 1006px * $zoom;
+    left: 328px * $zoom;
+
+    // Hook
+    &::before {
+      top: -4px * $zoom;
+      left: -4px * $zoom;
+      width: 6px * $zoom;
+      height: 8px * $zoom;
+      border-radius: 2px * $zoom;
+      background-color: rgb(40, 38, 40);
+    }
+
+    &::after {
+      @include string($width, $drop, $sag, rgb(214, 206, 196));
+    }
+
+    .flag {
+      width: 17px * $zoom;
+      height: 54px * $zoom;
+      background-image: linear-gradient(to bottom, transparent 60%, rgba(60, 10, 40, 0.18)), rainbow(to right);
+
+      // Blowing to the right, some more than others
+      @for $i from 1 through 9 {
+        $x: 4px + 21px * ($i - 1);
+        &:nth-child(#{$i}) {
+          top: string-y($x / $width, $drop, $sag) * $zoom;
+          left: $x * $zoom;
+          @include sway($i, $tilt: -30deg, $lean: 18deg + 3deg * ($i * 2 % 5), $swing: 5deg);
+          transform-origin: top left;
+        }
+      }
+    }
+  }
+
+  // Closer to us than the houses
+  .post {
+    z-index: 4;
+    top: 853px * $zoom;
+    left: 526px * $zoom;
+    width: 9px * $zoom;
+    height: 621px * $zoom;
+    background-image: linear-gradient(to right, rgb(74, 42, 38), rgb(122, 76, 68) 40%, rgb(62, 36, 34));
+    box-shadow: 0 2px * $zoom 3px * $zoom rgba(10, 12, 16, 0.5);
+  }
+
   // Danish flag on the pavement, in front of the bush and the edge of house 15's parasol
   .flagpole {
     top: 1194px * $zoom;
